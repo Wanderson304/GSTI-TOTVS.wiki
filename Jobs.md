@@ -2,6 +2,7 @@
 
 **Tags:**
 
+**Analista I de Suporte Técnico Totvs** <br>
 **Analista de Suporte Totvs** <br>
 **Analista de Suporte Técnico Protheus** <br>
 **_Analista de Suporte a Sistemas Junior Protheus_**<br>
