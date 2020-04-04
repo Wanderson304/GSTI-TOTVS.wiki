@@ -11,4 +11,4 @@
 [Academia ERP](http://www.academiaerp.com.br/) <br>
 [Totvs Developers](https://developers.totvs.com/) <br>
 [fbsolutions](http://www.fbsolutions.com.br/categoria/treinamentos/) - Treinamentos<br>
-[supeerp](http://www.supeerp.com/)** <br>
+[Supeerp](http://www.supeerp.com/)** <br>
