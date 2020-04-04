@@ -1,1 +1,9 @@
 **Erros cronológicos**
+
+[Ao uniciar o App server somos notificados que a posta já está sendo usada](http://helpfacil.com/forum/display_topic_threads.asp?ForumID=1&TopicID=30443&PagePosition=2) <br>
+
+Abra o Prompt de comando em modo administrador e execute o seguinte comando **net stat -a**. Serão exibida 
+todas as portas que estão rodando. Verifique qual está livre e adicione ao aquivo **appserver.txt**                        na linha Port= 'coloque a porta livre aqui'
+
+Você pode criar ma regra no **Firewall** do Windows para que o **Appserver** sempre use uma porta especifica para 
+se comunicar com o banco. 
