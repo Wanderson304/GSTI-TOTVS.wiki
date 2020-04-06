@@ -12,3 +12,4 @@
 [Totvs Developers](https://developers.totvs.com/) <br>
 [fbsolutions](http://www.fbsolutions.com.br/categoria/treinamentos/) - Treinamentos<br>
 [Helpfacil](http://www.helpfacil.com.br/) <br>
+[ERP Enterprise Resource Planning](https://www.youtube.com/channel/UC3MeI-lTBmwcJJ7AJ2n-gRw/featured) - How To<br>
