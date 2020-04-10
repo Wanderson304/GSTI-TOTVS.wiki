@@ -8,3 +8,12 @@ todas as portas que estão rodando. Verifique qual está livre e adicione ao aqu
 
 Você pode criar ma regra no **Firewall** do Windows para que o **Appserver** sempre use uma porta especifica para 
 se comunicar com o banco. 
+
+Após escolher o modulo e tentar logar Erro: <br>
+TOPConnect - Falha de conexão <br>
+
+**Erro** -35([Tipo do banco];[Nme da conexão];Wanderson) <br>
+
+**Exe:** Erro -35(MSSQL;PROTHEUS_12;[Nome do Servior]) <br>
+
+**Solução:** Verificar se o serviço Agente do banco está rodando <br>
