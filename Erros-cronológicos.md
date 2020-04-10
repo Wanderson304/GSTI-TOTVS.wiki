@@ -16,4 +16,6 @@ TOPConnect - Falha de conexão <br>
 
 **Exe:** Erro -35(MSSQL;PROTHEUS_12;[Nome do Servior]) <br>
 
-**Solução:** Verificar se o serviço Agente do banco está rodando <br>
+**Solução:** 
+- Verificar se o serviço Agente do banco está rodando <br>
+- Verifique se o banco está  rodando <br>
