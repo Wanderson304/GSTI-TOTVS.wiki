@@ -14,3 +14,4 @@
 [Helpfacil](http://www.helpfacil.com.br/) <br>
 [ERP Enterprise Resource Planning](https://www.youtube.com/channel/UC3MeI-lTBmwcJJ7AJ2n-gRw/featured) - How To<br>
 [Universo ADVPL](https://www.universoadvpl.com.br/) <br>
+[siga0984](siga0984.wordpress.com/tag/troubleshooting/) <br>
