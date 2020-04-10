@@ -19,3 +19,4 @@ TOPConnect - Falha de conexão <br>
 **Solução:** 
 - Verificar se o serviço Agente do banco está rodando <br>
 - Verifique se o banco está  rodando <br>
+- Verificar se TOPALIAS está correto no aqrquivo AppServer <br>
