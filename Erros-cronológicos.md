@@ -20,3 +20,14 @@ TOPConnect - Falha de conexão <br>
 - Verificar se o serviço Agente do banco está rodando <br>
 - Verifique se o banco está  rodando <br>
 - Verificar se TOPALIAS está correto no aqrquivo AppServer <br>
+
+**Erro:** Rebuild - Ctree Error 12 - IO Error: 5 - Could not open file:  [Base](https://tdn.totvs.com.br/display/public/TAF/TAF0006_Memo_Field_value_greater_than_65535)<br>
+
+**Exe:** THREAD ERROR (LAB-01, WANDERSON)   13/04/2020 05:25:39
+c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree Error 12 - IO Error: 5 - Could not open file: not found or locked  File: c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc on MSOPENDBF(APLIB070.PRW) 19/12/2014 17:10:32 line : 59 <br>
+
+**Solução:** 
+- Apague o arquivo **sc657370.dtc** 
+- Acesse o caminho> "[UNIDADE]:\protheus10\protheus_data\system\" e remova o arquivo "sc657370.dtc" <br>
+- Saia do Appserver em modo console <br>
+- Apaga os **cdx** e os **idx** da pasta system. Remova a pasta **ctreeint** que fica dentro do **system** e os arquivos .FCS que estão na pasta do ctree. <br>
