@@ -7,7 +7,7 @@
 **Formação** <br>
 
 **_Básico_**<br>
-0 - [Curso Básico de Lógica de Programação em ADVPL](https://www.youtube.com/watch?v=BYqgzna0aBY&list=PLAWoayiqLMTylcT28yOAuqKA30ZWI3HI3&index=2) - Aula 01 - OK <br>
+0 - [Curso Básico de Lógica de Programação em ADVPL](https://www.youtube.com/watch?v=BYqgzna0aBY&list=PLAWoayiqLMTylcT28yOAuqKA30ZWI3HI3&index=2) - Aula 02 - OK <br>
 1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - 02 - 12:00<br>
 2 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
 3 - [ADVPL Para Leigos 1.0](https://www.udemy.com/course/advpl-para-leigos-10/) <br>
