@@ -31,3 +31,5 @@ c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree
 - Acesse o caminho> "[UNIDADE]:\protheus10\protheus_data\system\" e remova o arquivo "sc657370.dtc" <br>
 - Saia do Appserver em modo console <br>
 - Apaga os **cdx** e os **idx** da pasta system. Remova a pasta **ctreeint** que fica dentro do **system** e os arquivos .FCS que estão na pasta do ctree. <br>
+- Atualizar o RPO. <br>
+
