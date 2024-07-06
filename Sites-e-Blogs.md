@@ -18,3 +18,4 @@
 [Universo ADVPL](https://www.universoadvpl.com.br/) <br>
 [siga0984](siga0984.wordpress.com/tag/troubleshooting/) <br>
 [Masteradvpl](http://www.masteradvpl.com.br/index.php/forum/2-advpl/10762-it-wasnat-possible-to-obtain-exclusive-access-to-the-objects-repository) <br>
+[Jal Developer](https://www.youtube.com/@jaldeveloper6215) - [[Curso ADVPL]]<br>
