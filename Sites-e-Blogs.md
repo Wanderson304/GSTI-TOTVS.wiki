@@ -1,6 +1,7 @@
 
 **Sites e Blogs**
 
+[Jal Developer](https://www.youtube.com/@jaldeveloper6215) - [[Curso ADVPL]]<br>
 [Rei do apsdu](https://www.youtube.com/@reidoapsdu) <br>
 [Userfunction](https://userfunction.com.br/) - Treinamentos<br>
 [Universidade TOTVS](https://www.youtube.com/watch?v=u41W-ihat40&list=PL22BuVvWohArVEcqw2RInIkzEfaNf5027&index=3) - Treinamentos<br>
@@ -18,4 +19,3 @@
 [Universo ADVPL](https://www.universoadvpl.com.br/) <br>
 [siga0984](siga0984.wordpress.com/tag/troubleshooting/) <br>
 [Masteradvpl](http://www.masteradvpl.com.br/index.php/forum/2-advpl/10762-it-wasnat-possible-to-obtain-exclusive-access-to-the-objects-repository) <br>
-[Jal Developer](https://www.youtube.com/@jaldeveloper6215) - [[Curso ADVPL]]<br>
