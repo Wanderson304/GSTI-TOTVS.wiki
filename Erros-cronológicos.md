@@ -33,4 +33,4 @@ c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree
 - Apaga os **cdx** e os **idx** da pasta system. Remova a pasta **ctreeint** que fica dentro do **system** e os arquivos .FCS que estão na pasta do ctree. <br>
 - Atualizar o RPO. <br>
 
-[Falha de conexão com o banco de dados](https://terminaldeinformacao.com/2022/09/28/resolvendo-a-falha-de-conexao-com-banco-de-dados-ao-abrir-o-sistema-dbapi-dll/) <br>
+[Falha de conexão com o banco de dados](https://www.youtube.com/watch?v=p-6MjuG8DHA) - [[TOP]] <br>
