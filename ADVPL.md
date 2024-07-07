@@ -26,3 +26,4 @@
 
 10 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
 
+
