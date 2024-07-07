@@ -23,5 +23,5 @@
 9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>
 
 **_Avançado_** <br>
-11 - [Compras Sem Complicação 1.0](https://www.udemy.com/course/compras-sem-complicacao-10/) <br>
-12 - [Estoque Sem Complicação 1.0](https://www.udemy.com/course/estoque-sem-complicacao-10/) <br>
+10 - [Otimizar consultas SQL no Protheus com AdvPL+MVC](https://www.udemy.com/course/otimizar-consultas-sql-no-protheus-com-advplmvc/?couponCode=LETSLEARNNOWPP) <br>
+
