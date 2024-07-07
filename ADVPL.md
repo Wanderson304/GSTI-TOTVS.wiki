@@ -16,9 +16,7 @@
 2 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
 3 - [ADVPL Para Leigos 1.0](https://www.udemy.com/course/advpl-para-leigos-10/) <br>
 4 - [ADVPL Sem Complicação 1.0](https://www.udemy.com/course/advpl-sem-complicacao-10/) <br>
-5 - [Relatório através de Consultas Genéricas.](http://www.academiaerp.com.br/relatorio-atraves-de-consultas-genericas/) <br>
-6 - [Banco de dados + SQL + TReports ADVPL +Bônus APSDU](https://www.sistematizei.com/treinamentoprotheus-bancodedadossql) <br>
-
+5 - [Criando relatórios com ADVPL](https://www.udemy.com/course/criando-relatorios-com-advpl/?couponCode=LETSLEARNNOWPP) <br>
 
 **_Intermediário_**<br>
 7 - [MVC Para Leigos 1.0](https://www.udemy.com/course/mvc-para-leigos-10/) <br>
