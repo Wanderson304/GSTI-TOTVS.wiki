@@ -14,7 +14,6 @@
 [[Ajustar a rota abaixo]]
 
 2 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
-3 - [ADVPL Para Leigos 1.0](https://www.udemy.com/course/advpl-para-leigos-10/) <br>
 4 - [ADVPL Sem Complicação 1.0](https://www.udemy.com/course/advpl-sem-complicacao-10/) <br>
 5 - [Criando relatórios com ADVPL](https://www.udemy.com/course/criando-relatorios-com-advpl/?couponCode=LETSLEARNNOWPP) <br>
 
@@ -24,6 +23,5 @@
 9 - [MVC Sem Enrolação 1.0](https://www.udemy.com/course/mvc-sem-enrolacao-10/) <br>
 
 **_Avançado_** <br>
-10 - [MVC Para Ninja 1.0](https://www.udemy.com/course/mvc-para-ninja-10/) <br>
 11 - [Compras Sem Complicação 1.0](https://www.udemy.com/course/compras-sem-complicacao-10/) <br>
 12 - [Estoque Sem Complicação 1.0](https://www.udemy.com/course/estoque-sem-complicacao-10/) <br>
