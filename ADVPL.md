@@ -7,7 +7,7 @@
 **Formação** <br>
 
 **_Básico_**<br>
-0 - [Curso Básico de Lógica de Programação em ADVPL](https://www.youtube.com/watch?v=BYqgzna0aBY&list=PLAWoayiqLMTylcT28yOAuqKA30ZWI3HI3&index=2) - Aula 05 - **OK** <br>
+
 1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - 01 - 20:00<br>
 1.2 - [Formação Desenvolvedor ADVPL e SQL](https://www.youtube.com/watch?v=uPiNKWZDQX4&list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 
