@@ -1,5 +1,6 @@
 **DBaccess**
 
+[Doc DBAccess](https://tdn.totvs.com/display/tec/DBAccess) <br>
 [Doc DBAccess](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995511-DBAccess) <br>
 
 [PROTHEUS :: TOP (DBACCESS) :: MACETES E BRINCADEIRAS](https://www.blacktdn.com.br/2011/12/protheus-top-dbaccess-macetes-e.html#google_vignette) <br>
