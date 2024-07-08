@@ -1,0 +1,7 @@
+**AppServer**
+
+[Doc AppServer](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001996172-AppServer) <br>
+
+[AppServer – Compilação e desfragmentação por linha de comando](https://sempreju.com.br/appserver-compilacao-e-desfmentacao-por-linha-de-comando/)<br>
+[RH - Linha Protheus - GPE - Como configurar a execução do LogProfiler através do appserver.ini](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046967894-RH-Linha-Protheus-GPE-Como-configurar-a-execu%C3%A7%C3%A3o-do-LogProfiler-atrav%C3%A9s-do-appserver-ini)<br>
+[TDS-CLI (LS)](https://github.com/totvs/tds-ls/blob/master/TDS-CLi.md)<br>
