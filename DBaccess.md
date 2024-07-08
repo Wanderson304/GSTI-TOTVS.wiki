@@ -3,7 +3,7 @@
 [Doc DBAccess](https://tdn.totvs.com/display/tec/DBAccess) <br>
 [Doc DBAccess](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995511-DBAccess) <br>
 
-[Instalação e Configuração do TOTVS Protheus 12.1.2210 - Parte 6 - Como Instalar o TOTVS DBAccess](https://www.youtube.com/watch?v=qPU41MC0MXQ&list=PLEmgtFlL9D1M0CifyPF4WwEhpmDr-KpDI&index=4) <br>
+[Instalação e Configuração do TOTVS Protheus 12.1.2210 - Parte 6 - Como Instalar o TOTVS DBAccess](https://www.youtube.com/watch?v=qPU41MC0MXQ&list=PLEmgtFlL9D1M0CifyPF4WwEhpmDr-KpDI&index=4) - [[TOP]]<br>
 [PROTHEUS :: TOP (DBACCESS) :: MACETES E BRINCADEIRAS](https://www.blacktdn.com.br/2011/12/protheus-top-dbaccess-macetes-e.html#google_vignette) <br>
 [Cross Segmentos - TOTVS Backoffice (Linha RM) - Doc. Eletrônicos - Instalação e configuração do DBAccess](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360021005972-Cross-Segmentos-TOTVS-Backoffice-Linha-RM-Doc-Eletr%C3%B4nicos-Instala%C3%A7%C3%A3o-e-configura%C3%A7%C3%A3o-do-DBAccess) <br>
 [Acesso a dados – DBAccess](https://siga0984.wordpress.com/2015/12/10/acesso-a-dados-dbaccess/) <br>
