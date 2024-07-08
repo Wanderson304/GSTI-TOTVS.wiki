@@ -1,6 +1,7 @@
 **Troubleshooting**
 
-[Base de Conhecimento](https://totvscst.zendesk.com/hc/pt-br/categories/115002257328-Documenta%C3%A7%C3%B5es) <br>
+[Base de Conhecimento I](https://help.totvs.com/?productLine=PROTHEUS&idSegment=5&version=12_1_221&module=Configurador&codModule=SIGACFG&country=BRA&lang=pt&serie=T) <br>
+[Base de Conhecimento II](https://totvscst.zendesk.com/hc/pt-br/categories/115002257328-Documenta%C3%A7%C3%B5es) <br>
 [Central de Diagnóstico - Protheus](https://tdn.totvs.com/pages/viewpage.action?pageId=776533163) <br>
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
 
