@@ -2,7 +2,7 @@
 
 Descrição e ferramentas e Aplicações que formam a arquitetura do Protheus. <br>
 
-[Doc Plataforma TOTVSTEC GERAL](https://tdn.totvs.com/display/tec/TOTVSTEC) <BR>
+[Doc Plataforma TOTVSTEC GERAL](https://tdn.totvs.com/display/tec/TOTVSTEC) - [[Tem tudo Aqui]]<BR>
 [Doc Plataforma TOTVSTEC](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000596461-Plataforma-TOTVSTEC) <br>
 [**APSDU**](http://www.academiaerp.com.br/copy-append-e-replace-apsdu/) <br>
 
