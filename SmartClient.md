@@ -1,6 +1,8 @@
 **SmartClient**
 
+[Doc SmartClient](https://tdn.totvs.com/display/tec/SmartClient) <br>
 [Doc SmartClient](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995531-SmartClient) <br>
+
 []()<br>
 []()<br>
 []()<br>
