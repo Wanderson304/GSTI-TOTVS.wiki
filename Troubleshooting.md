@@ -10,6 +10,8 @@ _protheus\protheus_data\system\error.log_
 Log de erro do DBAccess <br>
 _TOTVSDBAccess\windows\dbaccess_
 
+[Novidade 2310: Central de Diagnóstico Protheus](https://www.youtube.com/watch?v=YGIBvQdEZ1I) <br>
+[A Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
+
 **Outros**
 
-[A Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
