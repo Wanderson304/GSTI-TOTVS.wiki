@@ -1,0 +1,12 @@
+**SmartClient**
+
+[Doc SmartClient](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995531-SmartClient) <br>
+[]()<br>
+[]()<br>
+[]()<br>
+[]()<br>
+
+
+**SmartClient HTML**
+
+[Doc SmartClient HTML](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360002319731-SmartClient-HTML) <br>
