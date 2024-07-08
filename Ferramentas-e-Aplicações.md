@@ -2,6 +2,7 @@
 
 Descrição e ferramentas e Aplicações que formam a arquitetura do Protheus. <br>
 
+[Doc Plataforma TOTVSTEC](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000596461-Plataforma-TOTVSTEC) <br>
 [**APSDU**](http://www.academiaerp.com.br/copy-append-e-replace-apsdu/) <br>
 
 É uma ferramenta de gerenciamento de base de dados para o TOTVS Protheus, tanto para tabelas em arquivos DBF/CTREE/BTRIEVE quanto para tabelas na base de dados SQL.
