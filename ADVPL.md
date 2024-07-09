@@ -11,7 +11,8 @@
 1 - [Curso Básico de AdvPL](https://www.youtube.com/watch?v=l5xoi3Gi02w&list=PLAWoayiqLMTw1EuqgI1Hjia9sGhHtu46j) - 02 - 00:00 Precida criar a tabela ZZ9<br>
 1.2 - [Formação Desenvolvedor ADVPL e SQL](https://www.youtube.com/watch?v=uPiNKWZDQX4&list=PLs_U_6Y_fR8F01aetROoi-xCZQQ9PJjyz) <br>
 
-2 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
+2.1 - [Programando em ADVPL - Aprenda do Zero](https://www.udemy.com/course/programando-em-advpl-aprenda-do-zero/) <br>
+2.2 - [Maratona de Exemplos](https://www.youtube.com/playlist?list=PLmZqxxAAT-tFKbvfDHWCmZ2NzhaawoTlO) <br>
 4 - [ADVPL Sem Complicação 1.0](https://www.udemy.com/course/advpl-sem-complicacao-10/) <br>
 5 - [Criando relatórios com ADVPL](https://www.udemy.com/course/criando-relatorios-com-advpl/?couponCode=LETSLEARNNOWPP) <br>
 6 - [Power BI + Dashboard DRE + Dados do Protheus TOTVS](https://www.udemy.com/course/dashboard-dre-com-dados-dos-protheus-totvs/?couponCode=LETSLEARNNOWPP) <br>
