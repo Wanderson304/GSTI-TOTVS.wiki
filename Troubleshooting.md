@@ -5,12 +5,6 @@
 [Central de Diagnóstico - Protheus](https://tdn.totvs.com/pages/viewpage.action?pageId=776533163) <br>
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
 
-Local do log de erro e instalação do Protheus <br>
-_protheus\protheus_data\system\error.log_
-
-Log de erro do DBAccess <br>
-_TOTVSDBAccess\windows\dbaccess_
-
 [Novidade 2310: Central de Diagnóstico Protheus](https://www.youtube.com/watch?v=YGIBvQdEZ1I) <br>
 [A Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
 [LOGs no Totvs Protheus Embedded Audit Trail](https://www.youtube.com/watch?v=RjhzKlZvn1M&list=PL4oHrOPCBYzbTxR0WIEth-aNURpRbv6pI&index=5) - [[Muito Importante]] <br>
@@ -18,4 +12,10 @@ _TOTVSDBAccess\windows\dbaccess_
 [????]() <br>
 
 **Outros**
+
+Local do log de erro e instalação do Protheus <br>
+_protheus\protheus_data\system\error.log_
+
+Log de erro do DBAccess <br>
+_TOTVSDBAccess\windows\dbaccess_
 
