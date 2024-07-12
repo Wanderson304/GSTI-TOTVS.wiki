@@ -13,4 +13,6 @@
 
 **Ferramentas**
 
+[Appfacil](https://docs.appfacile.com.br/xmle/) <br>
+[Guardião XML](https://guardiaoxml.com.br/sobre-o-guardiao/) <br>
 [Conexão NF-e](https://atendimento.conexaonfe.com.br/importador-de-xml-protheus) <br>
