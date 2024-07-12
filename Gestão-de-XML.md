@@ -1,5 +1,6 @@
 **Gestão de XML**
 
+[Doc geral SIGACOM - Importador XML](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026658994-Cross-Segmentos-Totvs-Backoffice-Protheus-SIGACOM-Importador-XML) <br>
 [ Doc. Eletrônicos - Exportação de XML](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360052081154--Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Exporta%C3%A7%C3%A3o-de-XML) <br>
 [Doc. Eletrônicos - Como gerar Lote no XML e no Danfe](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360045163554--Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-gerar-Lote-no-XML-e-no-Danfe) <br>
 
