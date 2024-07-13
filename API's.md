@@ -1,6 +1,8 @@
 **API's**
 
 [Web Services | SOAP REST |TOTVS](https://www.youtube.com/playlist?list=PLxc8RRHPfc_eEO8sKF0Qqo-ZHZSqoSl9E) <br>
+[Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs&list=WL&index=97) <br>
+
 [Webservice REST no Protheus](https://www.youtube.com/watch?v=EbSAtpfoWL8&list=PLSrgXlVR8yVUSj35TRZleQOgJ6s3YXnJu) <br>
 [API Rest com ADVPL](https://www.youtube.com/watch?v=PRObT4TL2KQ&list=PLHNIpGW5QDwKTQ7BItRM44k8jgGUMyOx6) <br>
 [Api Rest no Protheus Funciona Perfeito. Exemplo Simples e fácil entendimento](https://www.youtube.com/watch?v=BMpqNP5PFyw) <br>
