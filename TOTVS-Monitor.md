@@ -4,3 +4,4 @@
 [Instalador Totvs Monitor Eletron](https://github.com/totvs/tds-monitor-standalone/releases) <br>
 
 [Monitor curso 1](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/8591406#overview) - OK <br>
+[Testando o Totvs Monitor Electron(download, instalação e configuração](https://www.youtube.com/watch?v=T5C1ZEM6Mow) <br>
