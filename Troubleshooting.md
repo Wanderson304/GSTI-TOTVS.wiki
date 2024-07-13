@@ -5,8 +5,10 @@
 [Central de Diagnóstico - Protheus](https://tdn.totvs.com/pages/viewpage.action?pageId=776533163) <br>
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
 
+
 [Novidade 2310: Central de Diagnóstico Protheus](https://www.youtube.com/watch?v=YGIBvQdEZ1I) <br>
-[A Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
+[Central de Diagnóstico Protheus: Versão antiga](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787066#overview) <br>
+[Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
 [LOGs no Totvs Protheus Embedded Audit Trail](https://www.youtube.com/watch?v=RjhzKlZvn1M&list=PL4oHrOPCBYzbTxR0WIEth-aNURpRbv6pI&index=5) - [[Muito Importante]] <br>
 
 [????]() <br>
