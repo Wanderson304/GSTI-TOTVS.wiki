@@ -9,5 +9,8 @@
 
 **SmartClient HTML**
 
-[SmartClient HTML](https://tdn.totvs.com/display/tec/SmartClient+HTML) <br>
+[Doc SmartClient HTML](https://tdn.totvs.com/display/tec/SmartClient+HTML) <br>
 [Doc SmartClient HTML](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360002319731-SmartClient-HTML) <br>
+
+[Webapp – Acessar o Protheus pelo navegador ficou mais fácil! II](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787016#overview) <br>
+[Webapp – Acessar o Protheus pelo navegador ficou mais fácil!](https://userfunction.com.br/infraestrutura/webapp/) <br>
