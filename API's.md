@@ -1,5 +1,7 @@
 **API's**
 
+[Doc de referencia de API](https://tdn.totvs.com/display/public/PROT/ADV0001_REST_WebService_REST_Protheus) <br>
+
 [Web Services | SOAP REST |TOTVS](https://www.youtube.com/playlist?list=PLxc8RRHPfc_eEO8sKF0Qqo-ZHZSqoSl9E) <br>
 [Consumindo uma API básica via PROTHEUS](https://www.youtube.com/watch?v=AjQ-YbR9vvs&list=WL&index=97) <br>
 
