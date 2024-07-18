@@ -20,5 +20,3 @@ _protheus\protheus_data\system\error.log_
 
 Log de erro do DBAccess <br>
 _TOTVSDBAccess\windows\dbaccess_
-
-**Erros cronológico** 
