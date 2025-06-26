@@ -1,7 +1,7 @@
 
 **Sites e Blogs**
 
-[Jal Developer](https://www.youtube.com/@jaldeveloper6215) - [[Curso ADVPL]]<br>
+[Jal Developer](https://www.youtube.com/@jaldeveloper6215) - [[Curso ADVPL]] - Você já tem a assinatura <br>
 [Rei do apsdu](https://www.youtube.com/@reidoapsdu) <br>
 [Userfunction](https://userfunction.com.br/) - Treinamentos e Youtube<br>
 [terminaldeinformacao](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) - Vários cursos Tops e Baratos<br>
