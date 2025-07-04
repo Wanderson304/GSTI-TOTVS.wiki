@@ -13,6 +13,9 @@ Associado a [Erros cronológicos](https://github.com/Wanderson304/GSTI-TOTVS/wik
 [Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
 [LOGs no Totvs Protheus Embedded Audit Trail](https://www.youtube.com/watch?v=RjhzKlZvn1M&list=PL4oHrOPCBYzbTxR0WIEth-aNURpRbv6pI&index=5) - [[Muito Importante]] <br>
 
+**Erros do dia a dia**
+
+[????]() <br>
 [????]() <br>
 
 **Outros**
