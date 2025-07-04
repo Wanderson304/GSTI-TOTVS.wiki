@@ -1,7 +1,7 @@
 **DBaccess**
 
-[Doc DBAccess](https://tdn.totvs.com/display/tec/DBAccess) <br>
-[Doc DBAccess](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995511-DBAccess) <br>
+[Doc DBAccess I](https://tdn.totvs.com/display/tec/DBAccess) <br>
+[Doc DBAccess II](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995511-DBAccess) <br>
 
 [Instalação e Configuração do TOTVS Protheus 12.1.2210 - Parte 6 - Como Instalar o TOTVS DBAccess](https://www.youtube.com/watch?v=qPU41MC0MXQ&list=PLEmgtFlL9D1M0CifyPF4WwEhpmDr-KpDI&index=4) - [[TOP]]<br>
 [PROTHEUS :: TOP (DBACCESS) :: MACETES E BRINCADEIRAS](https://www.blacktdn.com.br/2011/12/protheus-top-dbaccess-macetes-e.html#google_vignette) <br>
