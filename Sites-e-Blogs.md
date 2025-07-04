@@ -6,7 +6,9 @@
 [Userfunction](https://userfunction.com.br/) - Treinamentos e Youtube<br>
 [Terminaldeinformacao](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) - Vários cursos Tops e Baratos<br>
 [Universidade TOTVS](https://www.youtube.com/watch?v=u41W-ihat40&list=PL22BuVvWohArVEcqw2RInIkzEfaNf5027&index=3) - Treinamentos<br>
+
 [Rogerio Onishi Candisani - Ninja protheus](https://www.youtube.com/@RogerioOnishiCandisani) - Treinamentos - [[TOP]] <br>
+[Rogerio Onishi Candisani - Lista de cursos ](https://protheusdozeroaninja.bitrix24.site/formacao_protheus/) <br>
 
 
 [Blog userfunction](https://userfunction.com.br/blog/) <br>
