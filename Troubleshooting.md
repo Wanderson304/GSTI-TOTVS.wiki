@@ -15,6 +15,7 @@ Associado a [Erros cronológicos](https://github.com/Wanderson304/GSTI-TOTVS/wik
 
 **Erros do dia a dia**
 
+- [códigos de erros do TOTVS SmartClient – Microsiga Protheus](https://www.2fconsultoria.com.br/2017/09/conhea-os-cdigos-de-erros-totvs-smartclient-microsiga-protheus/#google_vignette) <br>
 - [ERR0002: Não foi possível estabelecer conexão com TOTVS Application Server. Verifique suas configurações (rede ou TOTVS SmartClient ou contate o administrador do sistema.](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360028339672-Framework-Linha-Protheus-ERRO-002-Conex%C3%A3o) <br>
 [????]() <br>
 
