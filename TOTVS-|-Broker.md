@@ -4,5 +4,8 @@
 
 [O fim do Load Balance - Utilize o Broker no Protheus](https://www.youtube.com/watch?v=Fz16Ov6iAtk) <br>
 [Como configurar o Broker HTTP](https://www.youtube.com/watch?v=XB0KeYAHsBk) <br>
+[Como configurar o Broker Monitor?](https://www.youtube.com/watch?v=WyAkA2YenLM) <br>
+[Como configurar o Broker Webservices](https://www.youtube.com/watch?v=E2e3WBWLjtA) <br>
+[Totvs Broker: Como configurar o balanceamento de carga no Protheus](https://www.youtube.com/watch?v=ZxRhmG4Lhss) - [[TOP]] <br>
 
 
