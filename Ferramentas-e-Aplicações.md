@@ -18,3 +18,6 @@ O TOTVS | SmartClient é uma aplicação desenvolvida em C++ e é responsável p
 
 [Conheça os principais códigos de erros do SmartClient – TOTVS  Microsiga Protheus](https://www.2fconsultoria.com.br/2017/09/conhea-os-cdigos-de-erros-totvs-smartclient-microsiga-protheus/) <br>
  
+**Outros**
+
+[ERP--solutions](https://github.com/ftvernier/erp-solutions) - Varias ferramentas TOP <br>
