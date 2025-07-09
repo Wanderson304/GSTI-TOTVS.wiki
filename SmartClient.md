@@ -2,6 +2,7 @@
 
 [Doc SmartClient](https://tdn.totvs.com/display/tec/SmartClient) <br>
 [Doc SmartClient](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001995531-SmartClient) <br>
+[Códigos de erros do TOTVS SmartClient](https://tdn.totvs.com/pages/viewpage.action?pageId=6066071) <br>
 
 [Parameetros de de ultilização do SmartClient](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/8581952#overview)<br>
 
