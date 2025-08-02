@@ -6,17 +6,13 @@
 
 [Parameetros de de ultilização do SmartClient](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/8581952#overview)<br>
 
-
 **SmartClient Web**
 
 [Doc SmartClient HTML](https://tdn.totvs.com/display/tec/SmartClient+HTML) <br>
 [Doc SmartClient HTML](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360002319731-SmartClient-HTML) <br>
 [Doc WebApP WebAgent](https://tdn.totvs.com/display/tec/2.+WebApp+-+WebAgent) <br>
 
-[Webapp – Acessar o Protheus pelo navegador ficou mais fácil! II](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787016#overview) - [[Antigo]] <br>
-[Webapp – Acessar o Protheus pelo navegador ficou mais fácil!](https://userfunction.com.br/infraestrutura/webapp/) - [[Antigo]] <br>
 [WebApp - Acesse o Protheus sem instalar o Smartclient](https://www.youtube.com/watch?v=pAf_4duJem8) - [[Funciona]] <br>
-
 [Configurado o WebApp](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787016#overview) <br>
 [Aula 006 - WebApp, configuração de SSL/TLS, link seguro para acessos do Protheus Server](https://www.youtube.com/watch?v=jYTG4SoHpPY) <br>
 [TOTVS - Configurando o WebApp com Conexão Segura - SSL ](https://www.youtube.com/watch?v=eHo2DdqmdR0) <br>
