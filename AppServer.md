@@ -2,6 +2,7 @@
 
 [Doc Application Server](https://tdn.totvs.com/display/tec/Application+Server) <br>
 [Doc AppServer resumida](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001996172-AppServer) <br>
+[Doc Framework - Appserver]([Servidor de Aplicação - Appserver](https://tdn.totvs.com/pages/viewpage.action?pageId=271169380)) <br>
 
 [AppServer – Compilação e desfragmentação por linha de comando](https://sempreju.com.br/appserver-compilacao-e-desfmentacao-por-linha-de-comando/)<br>
 [RH - Linha Protheus - GPE - Como configurar a execução do LogProfiler através do appserver.ini](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046967894-RH-Linha-Protheus-GPE-Como-configurar-a-execu%C3%A7%C3%A3o-do-LogProfiler-atrav%C3%A9s-do-appserver-ini)<br>
