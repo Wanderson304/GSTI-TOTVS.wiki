@@ -1,5 +1,7 @@
 **Atualização - Pacotes**
 
+Associado a [T-Cloud/Pacotes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Atualiza%C3%A7%C3%A3o-%E2%80%90-Pacotes) <br>
+
 [Doc ????]() <br>
 
 [Aplicação de pacotes em lotes - UPDBATCH](https://www.youtube.com/watch?v=JNhhUVa5s2M) <br>
