@@ -13,5 +13,11 @@
 
 **Documentos Eletrônicos Protheus**
 
-[Doc Eletrônicos Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533661-Documentos-Eletr%C3%B4nicos-Protheus) <BR>
+[Doc Eletrônicos Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533661-Documentos-Eletr%C3%B4nicos-Protheus) <br>
+
+[INSTALAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) <br>
+[Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
+
+
+
 
