@@ -5,6 +5,12 @@
 [Doc TAF](https://tdn.totvs.com/pages/releaseview.action?pageId=528452003) <br>
 [Doc base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 
+[Instalação do TAF - Bruno barbosa](https://www.youtube.com/watch?v=SGVwerI9w2I&list=PLbUic_lfGxD05z2wn1M22_Gsk1kqQVQCb) <br>
+[TOTVS Backoffice - Linha Protheus TAF](https://www.youtube.com/playlist?list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
+[]() <br>
+[]() <br>
+
+
 **TSS**
 
 [Doc TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000905802-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos) <br>
