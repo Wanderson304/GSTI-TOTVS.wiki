@@ -9,18 +9,12 @@
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [Carga de Dados no módulo TAF no Protheus](https://www.youtube.com/watch?v=fs6p5mEMZiQ) <br>
 
-
-
 **TSS**
 
 [Doc TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000905802-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos) <br>
-
-[Instalação do TSS](https://unit.edusense.app/#/player/814?trail_id=cursos_andamento&lesson_id=3918&viewall=true&origin=cursos_andamento) <br>
-
-**Documentos Eletrônicos Protheus**
-
 [Doc Eletrônicos Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533661-Documentos-Eletr%C3%B4nicos-Protheus) <br>
 
+[Instalação do TSS](https://unit.edusense.app/#/player/814?trail_id=cursos_andamento&lesson_id=3918&viewall=true&origin=cursos_andamento) <br>
 [INSTALAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) <br>
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
 
