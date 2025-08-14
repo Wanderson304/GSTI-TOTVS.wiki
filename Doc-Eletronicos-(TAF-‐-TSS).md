@@ -1,7 +1,5 @@
 **TAF**
 
-[Doc TAF]() <br>
-
 [Doc TAF](https://tdn.totvs.com/pages/releaseview.action?pageId=528452003) <br>
 [Doc base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
