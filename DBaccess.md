@@ -12,6 +12,7 @@
 
 [DBACCESS DISTRIBUIDO 1](https://unit.edusense.app/#/player/1180?lesson_id=4328) <br>
 [DBACCESS DISTRIBUIDO 2](https://tdn.totvs.com/plugins/viewsource/viewpagesrc.action?pageId=716349244) <br>
+[DBACCESS DISTRIBUIDO 3](https://augustopontin.com.br/protheus/dbaccess-distribuido/) <br>
 
 
 
