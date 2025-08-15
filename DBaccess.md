@@ -8,6 +8,7 @@
 [Cross Segmentos - TOTVS Backoffice (Linha RM) - Doc. Eletrônicos - Instalação e configuração do DBAccess](https://www.youtube.com/watch?v=qPU41MC0MXQ&list=PLEmgtFlL9D1M0CifyPF4WwEhpmDr-KpDI&index=4) <br>
 [Acesso a dados – DBAccess](https://siga0984.wordpress.com/2015/12/10/acesso-a-dados-dbaccess/) <br>
 [Criando serviços do Protehus](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787046?start=15#overview) - [[MUITO IMPORTANTE]]
+[DBACCESS DISTRIBUIDO](https://unit.edusense.app/#/player/1180?lesson_id=4328) 
 
 
 
