@@ -7,7 +7,9 @@
 [PROTHEUS :: TOP (DBACCESS) :: MACETES E BRINCADEIRAS](https://www.blacktdn.com.br/2011/12/protheus-top-dbaccess-macetes-e.html#google_vignette) <br>
 [Cross Segmentos - TOTVS Backoffice (Linha RM) - Doc. Eletrônicos - Instalação e configuração do DBAccess](https://www.youtube.com/watch?v=qPU41MC0MXQ&list=PLEmgtFlL9D1M0CifyPF4WwEhpmDr-KpDI&index=4) <br>
 [Acesso a dados – DBAccess](https://siga0984.wordpress.com/2015/12/10/acesso-a-dados-dbaccess/) <br>
-[Criando serviços do Protehus](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787046?start=15#overview) - [[MUITO IMPORTANTE]] <br>
+[Criando serviços do Protehus](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787046?start=15#overview) - [[[MUITO IMPORTANTE]] <br>
+[Como usar o dbAccess para migrar dados entre bancos do Protheus](https://www.youtube.com/watch?v=TCfgcxQM8zc) <br>
+
 [DBACCESS DISTRIBUIDO 1](https://unit.edusense.app/#/player/1180?lesson_id=4328) <br>
 [DBACCESS DISTRIBUIDO 2](https://tdn.totvs.com/plugins/viewsource/viewpagesrc.action?pageId=716349244) <br>
 
