@@ -10,9 +10,10 @@
 [Criando serviços do Protehus](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787046?start=15#overview) - [[[MUITO IMPORTANTE]] <br>
 [Como usar o dbAccess para migrar dados entre bancos do Protheus](https://www.youtube.com/watch?v=TCfgcxQM8zc) <br>
 
-[DBACCESS DISTRIBUIDO 1](https://unit.edusense.app/#/player/1180?lesson_id=4328) <br>
-[DBACCESS DISTRIBUIDO 2](https://tdn.totvs.com/plugins/viewsource/viewpagesrc.action?pageId=716349244) <br>
-[DBACCESS DISTRIBUIDO 3](https://augustopontin.com.br/protheus/dbaccess-distribuido/) <br>
+[DBACCESS DISTRIBUIDO 1](https://augustopontin.com.br/protheus/dbaccess-distribuido/) <br>
+[DBACCESS DISTRIBUIDO 2](https://unit.edusense.app/#/player/1180?lesson_id=4328) <br>
+[DBACCESS DISTRIBUIDO 3](https://tdn.totvs.com/plugins/viewsource/viewpagesrc.action?pageId=716349244) <br>
+
 
 
 
