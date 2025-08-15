@@ -2,7 +2,7 @@
 
 [Doc T-Cloud](https://tdn.totvs.com/display/GCT/Acesso+ao+Portal+Cloud) <br>
 
-[HOME](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki) <br>
+[HOME](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 [Webinar TOTVS CLOUD | ENTENDA COMO AUMENTAR SUA EFICIÊNCIA E DIMINUIR CUSTOS COM A TOTS CLOUD](https://www.youtube.com/watch?v=JlQht2KDIv8) <br>
 [Webinar TOTVS | 5 razões para usar seu produto TOTVS em nuvem #TOTVS_Cloud](https://www.youtube.com/watch?v=sXkrqX-zUNY) <br>
