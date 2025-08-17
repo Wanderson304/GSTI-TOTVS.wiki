@@ -19,7 +19,3 @@
 [Instalação do TSS](https://unit.edusense.app/#/player/814?trail_id=cursos_andamento&lesson_id=3918&viewall=true&origin=cursos_andamento) <br>
 [INSTALAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) <br>
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
-
-
-
-
