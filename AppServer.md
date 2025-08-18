@@ -8,3 +8,7 @@
 [RH - Linha Protheus - GPE - Como configurar a execução do LogProfiler através do appserver.ini](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360046967894-RH-Linha-Protheus-GPE-Como-configurar-a-execu%C3%A7%C3%A3o-do-LogProfiler-atrav%C3%A9s-do-appserver-ini)<br>
 [TDS-CLI (LS)](https://github.com/totvs/tds-ls/blob/master/TDS-CLi.md)<br>
 [Arquitetura](https://unit.edusense.app/#/player/1180?trail_id=cursos_andamento&lesson_id=4324&viewall=true&origin=cursos_andamento) <br>
+
+**Outros**
+
+[Como deixar os serviços do Protheus com serviços do Windows, executando automaticamente](https://www.youtube.com/watch?v=JFTKq0hJbUE) <br>
