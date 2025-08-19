@@ -34,3 +34,5 @@ c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree
 - Atualizar o RPO. <br>
 
 [Falha de conexão com o banco de dados](https://www.youtube.com/watch?v=p-6MjuG8DHA) - [[TOP]] <br>
+
+**Erro** - [WARNING: Environment MSSQL/PROTHEUS_2410 is not using the recommended collation](https://www.linkedin.com/feed/update/urn:li:activity:7363557011864567808/) <br>
