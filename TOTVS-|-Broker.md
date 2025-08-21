@@ -9,5 +9,6 @@
 [Como configurar o Broker Webservices](https://www.youtube.com/watch?v=E2e3WBWLjtA) <br>
 [Totvs Broker: Como configurar o balanceamento de carga no Protheus](https://www.youtube.com/watch?v=ZxRhmG4Lhss) - [[TOP]] <br>
 [TOTVS - Configurando o Broker HTTP com Conexão Segura](https://www.youtube.com/watch?v=7cpXAZ2uZnw) <br>
+[VERSÃO 12.2410 A SAGA - PARTE 2 - SMARTCLIENT HTML COM BROKER ](https://www.youtube.com/watch?v=PFivoTcAlx4) - [[TOP]] <br>
 
 
