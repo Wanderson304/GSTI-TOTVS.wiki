@@ -4,5 +4,4 @@
 
 [Curso APSDU](https://www.youtube.com/watch?v=Ju1tLB_Mz_g&list=PLD7zjq6sN4RejxVSXHcsseJpLrqVh8pvq&index=13) <br>
 [APSDU, como utilizar esse sistema com boas práticas](https://www.youtube.com/watch?v=PduDx_98_Dc) <br>
-[Curso APSDU](https://www.udemy.com/course/advp-tlpp-mvc/) <br>
 [Comandos secretos do APSDU Que ninguém te contou!](https://www.youtube.com/watch?v=WIOkmRjIlSY) <br>
