@@ -15,6 +15,8 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 [Central de Diagnóstico Protheus: desvendando suas funcionalidades avançadas](https://www.bmtecbrasil.com.br/a-central-de-diagnostico-protheus-desvendando-suas-funcionalidades-avancadas/) <br>
 [LOGs no Totvs Protheus Embedded Audit Trail](https://www.youtube.com/watch?v=RjhzKlZvn1M&list=PL4oHrOPCBYzbTxR0WIEth-aNURpRbv6pI&index=5) - [[Muito Importante]] <br>
 [Como realizar a análise do trace](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029088632--Cross-Segmentos-Linha-Protheus-Como-realizar-a-an%C3%A1lise-do-trace) <br>
+[TOTVS - TDS Replay 2.0](https://www.youtube.com/watch?v=iU2UOtQ6GGI) - [[TOP]] <br>
+[Linha Protheus - Como gerar o TOTVS Replay](https://centraldeatendimento.totvs.com/hc/pt-br/articles/12043028898199--Cross-Segmentos-Linha-Protheus-Como-gerar-o-TOTVS-Replay) <br>
 
 **Erros do dia a dia**
 
