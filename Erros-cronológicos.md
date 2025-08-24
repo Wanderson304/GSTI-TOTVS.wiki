@@ -36,3 +36,5 @@ c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree
 [Falha de conexão com o banco de dados](https://www.youtube.com/watch?v=p-6MjuG8DHA) - [[TOP]] <br>
 
 **Erro** - [WARNING: Environment MSSQL/PROTHEUS_2410 is not using the recommended collation](https://www.linkedin.com/feed/update/urn:li:activity:7363557011864567808/) <br>
+
+**Erro** - [COMPILEERROR-300, falha no acesso exclusivo para compilar ou rodar UPDDISTR? Como resolver](https://www.youtube.com/watch?v=FmY5lZRG6q0) <br> 
