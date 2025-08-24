@@ -9,6 +9,7 @@ Descrição e ferramentas e Aplicações que formam a arquitetura do Protheus. <
 É uma ferramenta de gerenciamento de base de dados para o TOTVS Protheus, tanto para tabelas em arquivos DBF/CTREE/BTRIEVE quanto para tabelas na base de dados SQL.
 
 [Como rodar o CheckDupl: Verificação de Duplicidade de Registros](https://www.youtube.com/watch?v=TY4zz11-qcw) <br>
+[ATUALIZAÇÃO LICENSE SERVER + UPDDISTR](https://www.youtube.com/watch?v=Ush1bSLWryk) <br>
 
 [Documentação]() <br>
 
