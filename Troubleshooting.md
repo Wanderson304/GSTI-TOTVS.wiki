@@ -24,6 +24,9 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 
 **Outros**
 
+Para abrir a Central de Diagnóstico no Protheus <br>
+_pressione a combinação de teclas Shift + F6_
+
 Local do log de erro e instalação do Protheus <br>
 _protheus\protheus_data\system\error.log_
 
