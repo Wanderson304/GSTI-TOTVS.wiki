@@ -10,6 +10,7 @@ Descrição e ferramentas e Aplicações que formam a arquitetura do Protheus. <
 
 [Como rodar o CheckDupl: Verificação de Duplicidade de Registros](https://www.youtube.com/watch?v=TY4zz11-qcw) <br>
 [ATUALIZAÇÃO LICENSE SERVER + UPDDISTR](https://www.youtube.com/watch?v=Ush1bSLWryk) <br>
+[UPDDISTR Upgrade de Release do Protheus 12](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024584251--Framework-Linha-Protheus-Upgrade-de-Release-do-Protheus-12) <br>
 
 [Documentação]() <br>
 
