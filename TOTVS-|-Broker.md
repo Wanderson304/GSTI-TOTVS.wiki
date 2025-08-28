@@ -2,8 +2,8 @@
 
 [Doc TOTVS | Broker](https://tdn.totvs.com/display/tec/Broker) <br>
 
-[Balance | Protheus](https://unit.edusense.app/#/player/448?lesson_id=2693) <br>
-[O fim do Load Balance - Utilize o Broker no Protheus](https://www.youtube.com/watch?v=Fz16Ov6iAtk) <br>
+[Balance | Protheus](https://unit.edusense.app/#/player/448?lesson_id=2693) - OK<br>
+[O fim do Load Balance - Utilize o Broker no Protheus](https://www.youtube.com/watch?v=Fz16Ov6iAtk) - ... <br>
 [Como configurar o Broker HTTP](https://www.youtube.com/watch?v=XB0KeYAHsBk) <br>
 [Como configurar o Broker Monitor?](https://www.youtube.com/watch?v=WyAkA2YenLM) <br>
 [Como configurar o Broker Webservices](https://www.youtube.com/watch?v=E2e3WBWLjtA) <br>
