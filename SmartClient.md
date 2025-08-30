@@ -18,3 +18,4 @@
 [Aula 006 - WebApp, configuração de SSL/TLS, link seguro para acessos do Protheus Server](https://www.youtube.com/watch?v=jYTG4SoHpPY) <br>
 [WebApp perdendo conexão com o AppServer?](https://www.youtube.com/watch?v=dizvYNuSYZE) - [[TOP]]  <br>
 [TOTVS - Configurando o WebApp com Conexão Segura - SSL ](https://www.youtube.com/watch?v=eHo2DdqmdR0) - [[2025]] <br>
+[WebApp e WebAgent: ERP Protheus e o uso dos navegadores](https://www.youtube.com/watch?v=M-fpQlg3OaU) <br>
