@@ -10,6 +10,8 @@
 [INSTALAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) <br>
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) <br>
+[Instalando TSS - Udemy](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacaopratica/learn/lecture/8591992#overview) <br>
+[Instalando TSS - Totvs](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
 
 **TAF**
 
