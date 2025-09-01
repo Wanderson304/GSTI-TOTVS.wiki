@@ -1,9 +1,9 @@
 **TSS**
 
-[Doc TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000905802-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos) <br>
 [Doc Eletrônicos Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533661-Documentos-Eletr%C3%B4nicos-Protheus) <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771195) <br>
 [Doc TSS Transmissão de Documentos Eletrônicos - Migração para 12.1.2410 - (Instalação)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360038065954-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Migra%C3%A7%C3%A3o-para-12-1-2410-Instala%C3%A7%C3%A3o) - [[TOP]] <br>
+[Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000905802-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos) <br>
 
 [Instalando TSS - Totvs](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK <br>
 [Webinar TOTVS | Instalação e atualização do TSS](https://www.youtube.com/watch?v=Kq09N92ekDw) - [[TOP]] - OK <br>
