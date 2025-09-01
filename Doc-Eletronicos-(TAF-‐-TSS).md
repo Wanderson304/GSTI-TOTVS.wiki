@@ -10,7 +10,11 @@
 [INSTALAÇÃO e CONFIGURAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) - [[BASE]] - ... <br>
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) <br>
-[TSS0063_Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229) <br>
+
+[Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229) <br>
+[How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
+[Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) <br>
+[Configurar certificado para TSS](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>
 
 **TAF**
 
