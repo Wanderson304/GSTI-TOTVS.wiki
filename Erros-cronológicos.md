@@ -38,3 +38,12 @@ c:\totvs\ambientes\p12\padrao\protheus_data\system\totvsp02.dtc: Rebuild - Ctree
 **Erro** - [WARNING: Environment MSSQL/PROTHEUS_2410 is not using the recommended collation](https://www.linkedin.com/feed/update/urn:li:activity:7363557011864567808/) <br>
 
 **Erro** - [COMPILEERROR-300, falha no acesso exclusivo para compilar ou rodar UPDDISTR? Como resolver](https://www.youtube.com/watch?v=FmY5lZRG6q0) <br> 
+
+**Erro:** "O tipo do ambiente encontrado está inválido" no Protheus indica que o tipo de ambiente (produção, desenvolvimento, etc.) não foi definido corretamente ou está incorreto no módulo Configurador (SIGACFG). Para resolver"
+
+Solução:
+
+- Acesse o Configurador: No sistema Protheus, entre no módulo Configurador (SIGACFG).
+- Localize a definição do ambiente: Dentro do Configurador, procure a opção para definir o tipo de ambiente.
+- Selecione o tipo de ambiente correto: Escolha o tipo de ambiente adequado para o seu caso, como "Produção", "Homologação" ou "Desenvolvimento".
+- Salve as alterações: Confirme e salve a configuração para aplicar a mudança.
