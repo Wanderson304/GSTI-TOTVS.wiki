@@ -16,6 +16,7 @@
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) <br>
 [Configurar certificado para TSS](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>
+[TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
 
 **TAF**
 
@@ -29,4 +30,10 @@
 [TOTVS Backoffice - Linha Protheus | TAF](https://www.youtube.com/playlist?list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [Carga de Dados no módulo TAF no Protheus](https://www.youtube.com/watch?v=fs6p5mEMZiQ) <br>
+
+**Notas**
+
+????
+????
+
 
