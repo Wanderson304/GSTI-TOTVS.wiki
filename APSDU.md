@@ -8,3 +8,7 @@
 [APSDU, como utilizar esse sistema com boas práticas](https://www.youtube.com/watch?v=PduDx_98_Dc) <br>
 [Ferramenta APSDU do TOTVS Protheus](https://hotmart.com/pt-br/marketplace/produtos/apsdu-do-protheus-12/H71024470E?sck=HOTMART_PRODUCT_PAGE) <br>
 [Comandos secretos do APSDU Que ninguém te contou!](https://www.youtube.com/watch?v=WIOkmRjIlSY) <br>
+
+**Outros**
+
+[Como Substituir(Replicar) Dados do Tipo de Dado Data no APSDU](https://protheusadvpl.com.br/como-substituirreplicar-dados-do-tipo-de-dado-data-no-apsdu/#google_vignette) <br>
