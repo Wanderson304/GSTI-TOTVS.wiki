@@ -30,6 +30,7 @@
 [TOTVS Backoffice - Linha Protheus | TAF](https://www.youtube.com/playlist?list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [Carga de Dados no módulo TAF no Protheus](https://www.youtube.com/watch?v=fs6p5mEMZiQ) <br>
+[Doc Linha Protheus - TAF - eSocial - Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) - [[BASE]] <br>
 
 **Notas**
 
