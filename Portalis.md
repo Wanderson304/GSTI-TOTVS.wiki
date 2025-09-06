@@ -6,6 +6,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 
 [Doc Meu RH](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360005048113-Meu-RH) <br>
 [Doc de Referência Meu RH](https://tdn.totvs.com/pages/releaseview.action?pageId=284477421) <br> 
+[Doc Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
 
 [Doc Linha Protheus - MEU RH - O que devo configurar para acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050243093-RH-Linha-Protheus-MEU-RH-O-que-devo-configurar-para-acessar-o-MEU-RH) - [[BASE]]<br>
 [RH - Linha Protheus - MEU RH - Como configurar o APPSERVER.INI e PROPERTIES.JSON para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044715514-RH-Linha-Protheus-MEU-RH-Como-configurar-o-APPSERVER-INI-e-PROPERTIES-JSON-para-acesso-ao-MEU-RH) <br>
