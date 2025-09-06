@@ -11,6 +11,7 @@ Descrição e ferramentas e Aplicações que formam a arquitetura do Protheus. <
 [UPDDISTR Upgrade de Release do Protheus 12](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024584251--Framework-Linha-Protheus-Upgrade-de-Release-do-Protheus-12) <br>
 [Rodando a rotina CheckUnique](https://www.youtube.com/watch?v=x8vq96eSeGk) <br>
 [Rodar FWREBUILDINDICE](https://centraldeatendimento.totvs.com/hc/es/articles/360060291254-FRAMEWORK-Framework-L%C3%ADnea-Protheus-MI-Uso-de-comando-FwRebuildIndex) <br>
+[SRVWIZARD](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) - Rotina para configurar portais <br>
 
 [Conheça os principais códigos de erros do SmartClient – TOTVS  Microsiga Protheus](https://www.2fconsultoria.com.br/2017/09/conhea-os-cdigos-de-erros-totvs-smartclient-microsiga-protheus/) <br>
  
