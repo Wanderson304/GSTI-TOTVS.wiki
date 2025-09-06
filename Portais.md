@@ -1,5 +1,9 @@
 **Portal**
 
+**Ggeral**
+
+[Linha Protheus - Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
+
 **Meu RH**
 
 Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki/2.0-Forma%C3%A7%C3%A3o-m%C3%B3dulos) <br>
