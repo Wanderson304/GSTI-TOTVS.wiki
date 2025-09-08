@@ -15,3 +15,4 @@
 [Como Substituir(Replicar) Dados do Tipo de Dado Data no APSDU](https://protheusadvpl.com.br/como-substituirreplicar-dados-do-tipo-de-dado-data-no-apsdu/#google_vignette) <br>
 [Dropar e Realizar Backup de Tabela usando o APSDU](https://www.youtube.com/watch?v=s6rMT2TckiI&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=18) <br>
 [Como fazer backup de tabela no Protheus (enviar tabela ao suporte)](https://mastersiga.tomticket.com/kb/apsdu-mpsdu/como-fazer-backup-de-tabela-no-protheus-enviar-tabela-ao-suporte-skip-to-end-of-metadata) <br>
+[Como importar um arquivo txt ou csv via APSDU](https://terminaldeinformacao.com/2021/08/19/como-importar-um-arquivo-txt-ou-csv-via-apsdu/) <br>
