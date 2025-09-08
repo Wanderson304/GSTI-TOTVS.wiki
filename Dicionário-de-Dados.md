@@ -7,3 +7,7 @@
 [DESVENDANDO O CONFIGURADOR DO PROTHEUS - LIVE DIA DO ANALISTA DE SUPORTE](https://www.youtube.com/watch?v=3NaLjc7P5-k) <br>
 [Dicionário de dados Protheus](https://medium.com/@fabricioereche/dicionario-de-dados-protheus-c28187f091a0) <br>
 [Dicionário de Dados](https://www.youtube.com/watch?v=wblC0e2Mu0o&list=PLxc8RRHPfc_eFxDEoNiblMk5V1MM7Saxw) <br>
+
+**Consultas Padrão**
+
+[????]() <br>
