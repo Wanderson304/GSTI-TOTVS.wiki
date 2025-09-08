@@ -21,3 +21,4 @@
 [TOTVS - Configurando o WebApp com Conexão Segura - SSL ](https://www.youtube.com/watch?v=eHo2DdqmdR0) - [[2025]] <br>
 [WebApp e WebAgent: ERP Protheus e o uso dos navegadores](https://www.youtube.com/watch?v=M-fpQlg3OaU) <br>
 [TOTVS - Configurando o WebApp com Conexão Segura](https://www.youtube.com/watch?v=eHo2DdqmdR0) - Gerar SSL  <br>
+[WebApp perdendo conexão com o AppServer?](https://www.youtube.com/watch?v=dizvYNuSYZE) - Solução) <br>
