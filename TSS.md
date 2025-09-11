@@ -34,6 +34,13 @@
 
 [Linha Protheus - TAF - eSocial - FUNCIONALIDADES - Como exportar ou realizar backup das tabelas do TAF via APSDU](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360035612814-RH-Linha-Protheus-TAF-eSocial-FUNCIONALIDADES-Como-exportar-ou-realizar-backup-das-tabelas-do-TAF-via-APSDU) <br>
 
+**TAF eSocial**
+
+[Doc Geral](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
+????
+????
+
+
 **TOTVS Transmite**
 
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) <br>
