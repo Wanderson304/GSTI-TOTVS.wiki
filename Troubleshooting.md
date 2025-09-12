@@ -8,7 +8,8 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 [Base de Conhecimento II](https://totvscst.zendesk.com/hc/pt-br/categories/115002257328-Documenta%C3%A7%C3%B5es) <br>
 [Central de Diagnóstico - Protheus](https://tdn.totvs.com/pages/viewpage.action?pageId=776533163) <br>
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
-
+[Como gerar o LogProfiler e Dbtrace no Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360019902592-Cross-Segmento-Backoffice-Linha-Protheus-SIGAEST-Como-gerar-o-LogProfiler-e-Dbtrace) <br>
+[Como Habilitar LogProfiler](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500003512722-MP-FIS-Como-Habilitar-LogProfiler)  - [[TOP]] <br>
 
 [Novidade 2310: Central de Diagnóstico Protheus](https://www.youtube.com/watch?v=YGIBvQdEZ1I) <br>
 [Central de Diagnóstico Protheus: Versão antiga](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29787066#overview) <br>
