@@ -12,3 +12,4 @@
 **Outros**
 
 [Como deixar os serviços do Protheus com serviços do Windows, executando automaticamente](https://www.youtube.com/watch?v=JFTKq0hJbUE) <br>
+[LogTimeStamp](https://tdn.totvs.com/display/tec/LogTimeStamp) <br>
