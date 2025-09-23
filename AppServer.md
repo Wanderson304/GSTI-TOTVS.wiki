@@ -15,3 +15,4 @@
 [LogTimeStamp](https://tdn.totvs.com/display/tec/LogTimeStamp) <br>
 [ServerMemoryLimit](https://tdn.totvs.com/display/tec/ServerMemoryLimit) - Controle de memória <br>
 [WriteConsoleLog](https://tdn.totvs.com/display/tec/WriteConsoleLog) <br>
+[TraceTransaction](https://tdn.totvs.com/display/tec/TraceTransaction) - habilitar um mecanismo de rastreio de transações <br>
