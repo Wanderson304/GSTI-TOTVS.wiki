@@ -1,6 +1,6 @@
 **AppServer**
 
-[Doc Application Server](https://tdn.totvs.com/display/tec/Application+Server) - [Parei AQUI](https://tdn.totvs.com/display/tec/%5BLicenseServer%5D+Enable) - ... <br>
+[Doc Application Server](https://tdn.totvs.com/display/tec/Application+Server) - [Parei AQUI](https://tdn.totvs.com/pages/viewpage.action?pageId=6064851) - ... <br>
 [Doc AppServer resumida](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001996172-AppServer) <br>
 [Doc Framework - AppsSrver](https://tdn.totvs.com/pages/viewpage.action?pageId=271169380) <br>
 
