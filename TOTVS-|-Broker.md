@@ -1,6 +1,7 @@
 **TOTVS | Broker**
 
 [Doc TOTVS | Broker](https://tdn.totvs.com/display/tec/Broker) <br>
+[Doc Técnica](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360040589613-Framework-Linha-Protheus-Como-realizar-uma-configura%C3%A7%C3%A3o-b%C3%A1sica-de-Broker) <br>
 
 [Balance | Protheus](https://unit.edusense.app/#/player/448?lesson_id=2693) - OK<br>
 [O fim do Load Balance - Utilize o Broker no Protheus](https://www.youtube.com/watch?v=Fz16Ov6iAtk) - [[BASE]] <br>
