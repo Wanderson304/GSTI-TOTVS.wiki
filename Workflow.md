@@ -11,7 +11,7 @@
 
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 
-===================================================================================================
+=======================================================================================
 
 **Schedule**
 
