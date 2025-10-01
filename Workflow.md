@@ -11,6 +11,8 @@
 
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 
+===================================================================================================
+
 **Schedule**
 
 [Doc geral](https://tdn.totvs.com/pages/releaseview.action?pageId=271167961) <br>
