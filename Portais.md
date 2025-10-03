@@ -22,3 +22,4 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 
 [RH - Linha Protheus - MEU RH - Como configurar o APPSERVER.INI e PROPERTIES.JSON para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044715514-RH-Linha-Protheus-MEU-RH-Como-configurar-o-APPSERVER-INI-e-PROPERTIES-JSON-para-acesso-ao-MEU-RH) <br>
 [RH - Linha Protheus - MEU RH - Como configurar a URL do QR Code para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/33108226401175-RH-Linha-Protheus-MEU-RH-Como-configurar-a-URL-do-QR-Code-para-acesso-ao-MEU-RH) <br>
+[RH - Linha Protheus - MEU RH - Como configurar o SSL/HTTPS para acesso externo ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360042649133-RH-Linha-Protheus-MEU-RH-Como-configurar-o-SSL-HTTPS-para-acesso-externo-ao-MEU-RH) - [[TOP]] <br>
