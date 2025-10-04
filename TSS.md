@@ -55,5 +55,6 @@
 
 **Imagens**
 
-<img width="785" height="263" alt="image" src="https://github.com/user-attachments/assets/4c6f6549-d83c-4aa7-bb52-3d194c53597b" />
+<img width="785" height="263" alt="image" src="https://github.com/user-attachments/assets/4c6f6549-d83c-4aa7-bb52-3d194c53597b" /> <br>
+Fonte: GTP <br>
 
