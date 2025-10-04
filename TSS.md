@@ -48,4 +48,6 @@
 [Monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
 [Conheça todas as novidades do TOTVS Transmite para NFS-e e demais modelos](https://www.youtube.com/watch?v=eej9sMq8cAg) <br>
 
+**Outros**
 
+[Explicação TSS, TAF R Trasmite](https://chatgpt.com/share/68e1a961-47bc-8001-9d69-74337a959360) <br> 
