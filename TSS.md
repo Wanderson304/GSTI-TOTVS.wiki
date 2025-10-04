@@ -51,3 +51,9 @@
 **Outros**
 
 [Explicação TSS, TAF R Trasmite](https://chatgpt.com/share/68e1a961-47bc-8001-9d69-74337a959360) <br> 
+[]() <br>
+
+**Imagens**
+
+<img width="785" height="263" alt="image" src="https://github.com/user-attachments/assets/4c6f6549-d83c-4aa7-bb52-3d194c53597b" />
+
