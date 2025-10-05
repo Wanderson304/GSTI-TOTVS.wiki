@@ -5,3 +5,7 @@
 
 - Pressione Shift + F6 para exibir a versão do Protheus [Saiba mais](http://www.masteradvpl.com.br/index.php/forum/2-advpl/14661-versao-do-protheus-onde-vejo-a-exata-versao-tipo-11-5-11-8) <br>
 - Acesse o modulo myrelease para ver detalhes da release atual <br>
+
+**Outros**
+
+[Linha Protheus - Tema do Protheus 12](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360000828167-Framework-Linha-Protheus-Tema-do-Protheus-12) <br>
