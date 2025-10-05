@@ -26,6 +26,8 @@
 [Como configurar Schedule no Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/como-configurar-schedule-no-protheus/) <br>
 [Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) <br>
 
+**Jobs**
+
 [Executando Jobs em AdvPL](https://siga0984.wordpress.com/2018/09/09/executando-jobs-em-advpl/) <br>
 [Como agendar rotinas para executar automaticamente no Protheus](https://terminaldeinformacao.com/2022/08/17/como-agendar-rotinas-para-executar-automaticamente-no-protheus/) <br>
 [O QUE É UM JOB?| TOTVS Protheus Advpl](https://www.youtube.com/watch?v=S2czT7mo3cM) <br>
