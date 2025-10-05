@@ -22,7 +22,7 @@
 
 [Framework - Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) <br>
 [Minhas primeiras impressões sobre o Smart Schedule do Protheus](https://www.youtube.com/watch?v=NSHIgFAHa3o) - OK <br>
-[Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) - ... <br>
+[Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) - [[TOP]] - ... <br>
 [Como configurar Schedule no Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/como-configurar-schedule-no-protheus/) <br>
 [Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) <br>
 
