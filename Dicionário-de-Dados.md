@@ -11,3 +11,7 @@
 **Consultas Padrão**
 
 [????]() <br>
+
+**Outros**
+
+[Diagnóstico de Dicionários](https://userfunction.com.br/produtividade/novidade-protheus-diagnostico-de-dicionarios/) <br>
