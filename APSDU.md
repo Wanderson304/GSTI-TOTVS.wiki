@@ -19,3 +19,7 @@
 [Dropar e Realizar Backup de Tabela usando o APSDU](https://www.youtube.com/watch?v=s6rMT2TckiI&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=18) <br>
 [Como fazer backup de tabela no Protheus (enviar tabela ao suporte)](https://mastersiga.tomticket.com/kb/apsdu-mpsdu/como-fazer-backup-de-tabela-no-protheus-enviar-tabela-ao-suporte-skip-to-end-of-metadata) <br>
 [Como importar um arquivo txt ou csv via APSDU](https://terminaldeinformacao.com/2021/08/19/como-importar-um-arquivo-txt-ou-csv-via-apsdu/) <br>
+[Como importar um arquivo txt ou csv via APSDU para o Protheus](https://terminaldeinformacao.com/2021/08/19/como-importar-um-arquivo-txt-ou-csv-via-apsdu/) <br>
+[Como exportar dados de tabelas em formato dtc](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23348408366103-Manufatura-Linha-Protheus-SIGAPCP-Como-exportar-dados-de-tabelas-em-formato-dtc) <br>
+[Como abrir um arquivo DTC (Ctree) no Excel (importando arquivo texto)](https://terminaldeinformacao.com/2021/06/24/como-abrir-um-arquivo-dtc-ctree-no-excel/) <br>
+[Como abrir um arquivo .dat ou .txt no Excel](https://terminaldeinformacao.com/2017/07/19/como-abrir-um-arquivo-dat-ou-txt-excel/) <br>
