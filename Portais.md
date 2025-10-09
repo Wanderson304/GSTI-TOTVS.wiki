@@ -14,6 +14,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 [Doc Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
 [Doc Linha Protheus - MEU RH - Onde baixo a versão mais recente e como atualizar os arquivos do Portal Meu RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043729034-RH-Linha-Protheus-MEU-RH-Onde-baixo-a-vers%C3%A3o-mais-recente-e-como-atualizar-os-arquivos-do-Portal-Meu-RH) - [[TOP]] <br>
 
+[Demonstração app Meu RH](https://www.youtube.com/watch?v=RimFsFRyk1Q) <br>
 [RH - Linha Protheus - MEU RH - Requisitos para utilizar o APP MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024773993-RH-Linha-Protheus-MEU-RH-Requisitos-para-utilizar-o-APP-MEU-RH) - [[BASE]] <br>
 [RH - Linha Protheus - MEU RH - Como fazer a implantação do MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360036164214-RH-Linha-Protheus-MEU-RH-Como-fazer-a-implanta%C3%A7%C3%A3o-do-MEU-RH) - [[Base]] <br>
 [Doc Linha Protheus - MEU RH - O que devo configurar para acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050243093-RH-Linha-Protheus-MEU-RH-O-que-devo-configurar-para-acessar-o-MEU-RH) - [[BASE]]<br>
