@@ -24,3 +24,4 @@
 [Como exportar dados de tabelas em formato dtc](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23348408366103-Manufatura-Linha-Protheus-SIGAPCP-Como-exportar-dados-de-tabelas-em-formato-dtc) <br>
 [Como abrir um arquivo DTC (Ctree) no Excel (importando arquivo texto)](https://terminaldeinformacao.com/2021/06/24/como-abrir-um-arquivo-dtc-ctree-no-excel/) <br>
 [Como abrir um arquivo .dat ou .txt no Excel](https://terminaldeinformacao.com/2017/07/19/como-abrir-um-arquivo-dat-ou-txt-excel/) <br>
+[Como criar uma tabela genérica no Protheus - Arquivo SX5](https://www.youtube.com/watch?v=J45GZD-mCks&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=13) <br>
