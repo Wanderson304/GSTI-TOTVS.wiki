@@ -19,6 +19,7 @@
 [Consulta padrão X Tabelas genéricas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026975212-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Consulta-padr%C3%A3o-X-Tabelas-gen%C3%A9ricas) <br>
 [Criar consulta padrão Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/criar-consulta-padrao-protheus/) <br>
 [Crie Consultas de forma fácil no TOTVS Protheus - Genérico Relacional - Módulo Financeiro](https://www.youtube.com/watch?v=MOrsufKBAYI) <br>
+[Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) - [[TOP]] <br>
 
 **Outros**
 
