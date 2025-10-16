@@ -24,7 +24,6 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 
 **Outros**
 
-
 [RH - Linha Protheus - MEU RH - Como configurar o APPSERVER.INI e PROPERTIES.JSON para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044715514-RH-Linha-Protheus-MEU-RH-Como-configurar-o-APPSERVER-INI-e-PROPERTIES-JSON-para-acesso-ao-MEU-RH) - [[BASE]] <br>
 [RH - Linha Protheus - MEU RH - Como configurar a URL do QR Code para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/33108226401175-RH-Linha-Protheus-MEU-RH-Como-configurar-a-URL-do-QR-Code-para-acesso-ao-MEU-RH) <br>
 [RH - Linha Protheus - MEU RH - Como configurar o SSL/HTTPS para acesso externo ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360042649133-RH-Linha-Protheus-MEU-RH-Como-configurar-o-SSL-HTTPS-para-acesso-externo-ao-MEU-RH) - [[TOP]] <br>
@@ -33,6 +32,8 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 [RH - Linha Protheus - MEU RH - O que fazer quando não consigo acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050238493-RH-Linha-Protheus-MEU-RH-O-que-fazer-quando-n%C3%A3o-consigo-acessar-o-MEU-RH) <br>
 
 **Portal PP e Portal RH
+
+[Doc Framework - Linha Protheus - Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
 
 [Portal de Gestão de Capital Humano - Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/206960887-Portal-de-Gest%C3%A3o-de-Capital-Humano) <br>
 [Ao logar no portal ocorre o erro AUTHENTICATION: USER NOT AUTHORIZED](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360053279274-RH-Linha-Protheus-PORTAL-GCH-Ao-logar-no-portal-ocorre-o-erro-AUTHENTICATION-USER-NOT-AUTHORIZED) <br>
