@@ -20,6 +20,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 [Doc Linha Protheus - MEU RH - O que devo configurar para acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050243093-RH-Linha-Protheus-MEU-RH-O-que-devo-configurar-para-acessar-o-MEU-RH) - [[BASE]]<br>
 [Doc RH - Linha Protheus - MEU RH - Como configurar o APPSERVER.INI e PROPERTIES.JSON para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044715514-RH-Linha-Protheus-MEU-RH-Como-configurar-o-APPSERVER-INI-e-PROPERTIES-JSON-para-acesso-ao-MEU-RH) <br>
 [Doc de exemplo - configurar INI meu RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044715514-RH-Linha-Protheus-MEU-RH-Como-configurar-o-APPSERVER-INI-e-PROPERTIES-JSON-para-acesso-ao-MEU-RH) <br>
+[MEU RH - Como cadastrar um Usuário do Protheus via Configurador para acesso ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043729194-RH-Linha-Protheus-MEU-RH-Como-cadastrar-um-Usu%C3%A1rio-do-Protheus-via-Configurador-para-acesso-ao-MEU-RH) - [[BASE]] 
 
 **Outros**
 
