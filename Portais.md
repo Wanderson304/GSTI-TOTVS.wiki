@@ -9,7 +9,7 @@ Associado a [Servidor Web - HTTP](https://github.com/Wanderson304/GSTI-TOTVS/wik
 
 Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki/2.0-Forma%C3%A7%C3%A3o-m%C3%B3dulos) <br>
 
-[Doc Meu RH](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360005048113-Meu-RH) <br>
+[Doc Meu RH - Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360005048113-Meu-RH) <br>
 [Doc de Referência Meu RH](https://tdn.totvs.com/pages/viewpage.action?pageId=654098131) <br> 
 [Doc Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
 [Doc Linha Protheus - MEU RH - Onde baixo a versão mais recente e como atualizar os arquivos do Portal Meu RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043729034-RH-Linha-Protheus-MEU-RH-Onde-baixo-a-vers%C3%A3o-mais-recente-e-como-atualizar-os-arquivos-do-Portal-Meu-RH) - [[TOP]] <br>
