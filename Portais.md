@@ -31,6 +31,16 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 [RH - Linha Protheus - MEU RH - Configuração para Login no MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044227453-RH-Linha-Protheus-MEU-RH-Configura%C3%A7%C3%A3o-para-Login-no-MEU-RH) <br>
 [RH - Linha Protheus - MEU RH - O que fazer quando não consigo acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050238493-RH-Linha-Protheus-MEU-RH-O-que-fazer-quando-n%C3%A3o-consigo-acessar-o-MEU-RH) <br>
 
+**Portal PP e Portal RH
+
+?????
+?????
+
+**Portal**
+
+?????
+?????
+
 **Erros**
 
 [Erro no Schedule: SX6 not open for GetMV](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4433646785303-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Erro-no-Schedule-SX6-not-open-for-GetMV) <br>
