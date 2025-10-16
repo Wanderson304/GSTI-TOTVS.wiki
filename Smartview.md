@@ -4,3 +4,23 @@
 [Doc Referencias SmartView](https://tdn.totvs.com/pages/viewpage.action?pageId=774621419) <br>
 
 [SmartView: o fantástico gerador de relatórios do Protheus](https://userfunction.com.br/produtividade/conheca-o-totvs-smart-view/) <br>
+[Curso Básico SmartView](https://www.youtube.com/watch?v=8ElaUz8QrcY&list=PL7RfYAMtUtqkL5bd97MtqTd8MD1jLclxX) <br>
+[Webinar TOTVS | Smart View](https://www.youtube.com/watch?v=Beftg07pjFk) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[Criando meu Primeiro Relatório no SmartView](https://www.youtube.com/watch?v=QdR83Qx-CRo) <br>
+[Personalize relatórios padrões Protheus com o SmartView](https://www.youtube.com/watch?v=VJZ08JDx2lE) <br>
+[SmartView na Prática - Desenvolvendo relatório utilizando Objetos de Negócio Padrão (Parte 1)](https://www.youtube.com/watch?v=Ug730_LXeUc) <br>
+[SmartView na Prática - Desenvolvendo relatório utilizando Objetos de Negócio Padrão (Parte 2)](https://www.youtube.com/watch?v=QCy0kkuRfP8) <br>
+[Curso Protheus Smart View - Totvs Protheus Release 2410 e Release 2510](https://hotmart.com/pt-br/marketplace/produtos/brust-treinamento-smart-view-totvs-protheus/H95383096M) <br>
+
+**Instalação**
+
+[????]() <br>
+[????]() <br>
+
+**Outros**
+
+[????]() <br>
+[????]() <br>
