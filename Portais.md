@@ -33,8 +33,8 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 
 **Portal PP e Portal RH
 
-?????
-?????
+[Portal de Gestão de Capital Humano](https://centraldeatendimento.totvs.com/hc/pt-br/sections/206960887-RH-Portal-de-Gest%C3%A3o-de-Capital-Humano) <br>
+[Ao logar no portal ocorre o erro AUTHENTICATION: USER NOT AUTHORIZED](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360053279274-RH-Linha-Protheus-PORTAL-GCH-Ao-logar-no-portal-ocorre-o-erro-AUTHENTICATION-USER-NOT-AUTHORIZED) <br>
 
 **Portal**
 
