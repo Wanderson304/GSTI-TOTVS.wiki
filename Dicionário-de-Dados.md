@@ -12,6 +12,7 @@
 [Entendendo o SX5 – Tabelas Genéricas do Protheus](https://sempreju.com.br/entendendo-o-sx5-tabelas-genericas-do-protheus/#google_vignette) <br>
 [Arquivo SXA, pastas cadastrais](https://www.youtube.com/watch?v=Sp071P0DtRQ&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=14) <br>
 [Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) <br>
+[Tabela SX6, como criar e usar parâmetros do Protheus](https://www.youtube.com/watch?v=fTaeX4gGlZA&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=17) <br>
 
 **Consultas Padrão**
 
