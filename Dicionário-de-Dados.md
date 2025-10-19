@@ -1,6 +1,7 @@
 **Dicionário de Dados**
 
 [Doc Dicionário de Dados Protheus](https://tdn.totvs.com/pages/releaseview.action?pageId=364926893) <br>
+[Doc Dicionário de Dados - Referência](https://tdn.totvs.com/pages/releaseview.action?pageId=384571374) <br>
 
 [Dicionário de Dados parte I](https://unit.edusense.app/#/player/1180?lesson_id=4332) <br> 
 [Dicionário de Dados parte II](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29786694#overview) <br>
