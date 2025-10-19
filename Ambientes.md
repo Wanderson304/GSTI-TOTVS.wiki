@@ -1,5 +1,7 @@
 **Ambientes**
 
+Associado a [Instalação](https://github.com/Wanderson304/GSTI-TOTVS/wiki/3.0-Instala%C3%A7%C3%A3o) <br>
+
 [Doc Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) <br>
 [Definição de Tipo de Ambiente – Protheus 2310](https://userfunction.com.br/sigacfg/definicao-de-tipo-de-ambiente-protheus-2310/) <br>
 [Webinar - Gestão de ambientes PROTHEUS (20/01/2023)](https://www.youtube.com/watch?v=69bQ62d3GMg) <br>
