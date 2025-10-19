@@ -1,4 +1,4 @@
-**Workflow**
+**Workflow/Schedule**
 
 [Doc Protheus WorkFlow](https://tdn.totvs.com.br/display/public/PROT/Workflow) <br>
 [Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
