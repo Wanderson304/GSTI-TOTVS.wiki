@@ -1,4 +1,6 @@
-**Workflow/Schedule**
+**Workflow e Schedule**
+
+Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos) <br>
 
 **Workflow**
 
