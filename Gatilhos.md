@@ -1,5 +1,7 @@
 **Gatilhos**
 
+Associado a [Workflow e Schedule](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Workflow-e-Schedule) <br>
+
 [Doc Gatilhos](https://tdn.totvs.com/pages/viewpage.action?pageId=312157626) <br>
 [Doc SX7 - Gatilhos de Campos](https://tdn.totvs.com/display/framework/SX7+-+Gatilhos+de+Campos) <br>
 
