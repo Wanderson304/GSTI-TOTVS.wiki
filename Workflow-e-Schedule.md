@@ -21,7 +21,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 **Schedule**
 
 [Doc geral Schedule](https://tdn.totvs.com/pages/releaseview.action?pageId=271167961) <br>
-[Doc técnica](https://tdn.totvs.com/display/public/framework/Schedule+Protheus) <br>
+[Doc geral Smart Schedule](https://tdn.totvs.com/display/public/framework/Schedule+Protheus) <br>
 [Doc sessão OnStart](https://tdn.totvs.com/pages/viewpage.action?pageId=6064856) <br>
 
 [Framework - Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) <br>
