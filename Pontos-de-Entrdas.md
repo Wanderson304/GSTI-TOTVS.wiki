@@ -1,2 +1,0 @@
-**Pontos de Entrdas**
-
