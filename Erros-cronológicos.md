@@ -47,3 +47,5 @@ Solução:
 - Localize a definição do ambiente: Dentro do Configurador, procure a opção para definir o tipo de ambiente.
 - Selecione o tipo de ambiente correto: Escolha o tipo de ambiente adequado para o seu caso, como "Produção", "Homologação" ou "Desenvolvimento".
 - Salve as alterações: Confirme e salve a configuração para aplicar a mudança.
+
+[[Erro:]] [EYZ010: SetOrder - Index not found. on H_EICPO151(EICPO151.APH)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10082516030231-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-SIGAEIC-Como-corrigir-o-erro-EYZ010-SetOrder-Index-not-found-on-H-EICPO151-EICPO151-APH) <br>
