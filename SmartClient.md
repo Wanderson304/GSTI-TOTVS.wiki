@@ -5,6 +5,7 @@
 [Códigos de erros do TOTVS SmartClient](https://tdn.totvs.com/pages/viewpage.action?pageId=6066071) <br>
 
 [Parameetros de de ultilização do SmartClient](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/8581952#overview)<br>
+[Configurar ambientes no Smartcliente](https://www.youtube.com/watch?v=_KD7goQBVc4&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=24) <br>
 
 **SmartClient Web**
 
