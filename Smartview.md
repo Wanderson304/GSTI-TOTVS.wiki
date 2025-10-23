@@ -12,6 +12,7 @@
 [SmartView na Prática - Desenvolvendo relatório utilizando Objetos de Negócio Padrão (Parte 1)](https://www.youtube.com/watch?v=Ug730_LXeUc) <br>
 [SmartView na Prática - Desenvolvendo relatório utilizando Objetos de Negócio Padrão (Parte 2)](https://www.youtube.com/watch?v=QCy0kkuRfP8) <br>
 [Curso Protheus Smart View - Totvs Protheus Release 2410 e Release 2510](https://hotmart.com/pt-br/marketplace/produtos/brust-treinamento-smart-view-totvs-protheus/H95383096M) <br>
+[Treinamento SmartView - Protheus](https://www.youtube.com/watch?v=-MXNdP3F9pQ) <br>
 
 **Instalação**
 
