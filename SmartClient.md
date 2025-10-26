@@ -12,6 +12,7 @@
 [Doc SmartClient HTML](https://tdn.totvs.com/display/tec/SmartClient+HTML) <br>
 [Doc SmartClient HTML](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360002319731-SmartClient-HTML) <br>
 [Doc WebApP WebAgent](https://tdn.totvs.com/display/tec/2.+WebApp+-+WebAgent) <br>
+[Como validar a versao e execução do WebAgent](https://www.youtube.com/watch?v=JAAv2B_8TYA) - [[TOP]] <br>
 
 [Configuração Webagent](https://tdn.totvs.com/pages/viewpage.action?pageId=725729913) <br>
 [WebAgent - Expanda as funcionalidades do WebApp](https://www.youtube.com/watch?v=GQm3kOwpGQc) <br>
