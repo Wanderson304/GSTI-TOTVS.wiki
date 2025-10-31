@@ -10,3 +10,4 @@
 **Outros**
 
 [Linha Protheus - Tema do Protheus 12](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360000828167-Framework-Linha-Protheus-Tema-do-Protheus-12) <br>
+[Como colocar o LOGOTIPO da sua empresa no TOTVS PROTHEUS](https://www.youtube.com/watch?v=xnLjIcxSGbc) <br>
