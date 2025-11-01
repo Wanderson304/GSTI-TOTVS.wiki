@@ -5,6 +5,7 @@
 [Rei do apsdu](https://www.youtube.com/@reidoapsdu) <br>
 [Userfunction](https://userfunction.com.br/) - Treinamentos e Youtube<br>
 [Terminaldeinformacao](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) - Vários cursos Tops e Baratos<br>
+[ProtheusAdvpl](https://www.youtube.com/@ProtheusAdvpl) <br>
 [Universidade TOTVS](https://www.youtube.com/watch?v=u41W-ihat40&list=PL22BuVvWohArVEcqw2RInIkzEfaNf5027&index=3) - Treinamentos<br>
 [Academia ProERP](https://academiaproerp.com/) <br>
 
