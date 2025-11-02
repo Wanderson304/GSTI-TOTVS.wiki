@@ -6,7 +6,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 [Doc Protheus WorkFlow](https://tdn.totvs.com.br/display/public/PROT/Workflow) <br>
 [Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
-[Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001550762-BI-Business-Intelligence-Workflow) <br>
+[Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001550762-BI-Business-Intelligence-Workflow) - [[TOP]] <br>
 
 [Workflow no Protheus que a Barbie apaixonaria! Você sabe o que é Workflow no Protheus?](https://www.youtube.com/watch?v=_R-tyGLYycQ) <br>
 [Parâmetros de Workflow Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/parametros-de-workflow-protheus/) <br>
