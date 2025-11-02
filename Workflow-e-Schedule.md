@@ -15,6 +15,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 **Outros**
 
+[Configuração do ini WorKFlow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020911512-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Configura%C3%A7%C3%A3o-do-ini-WorKFlow) - [[base]] <br>
 [Configurar E-mail/SMTP no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4446748107159-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-para-uso-o-Workflow-via-Configurador) <br>
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 
