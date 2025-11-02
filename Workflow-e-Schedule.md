@@ -14,6 +14,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 **Outros**
 
+[Configurar E-mail/SMTP no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4446748107159-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-para-uso-o-Workflow-via-Configurador) <br>
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 
 ==========================================================================
