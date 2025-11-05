@@ -18,6 +18,10 @@
 [Configurar certificado para TSS](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>
 [TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
 
+**Outros**
+
+[Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) <br>
+
 **TAF**
 
 [Doc TAF](https://tdn.totvs.com/pages/releaseview.action?pageId=528452003) <br>
