@@ -17,3 +17,4 @@
 [ServerMemoryLimit](https://tdn.totvs.com/display/tec/ServerMemoryLimit) - Controle de memória <br>
 [WriteConsoleLog](https://tdn.totvs.com/display/tec/WriteConsoleLog) <br>
 [TraceTransaction](https://tdn.totvs.com/display/tec/TraceTransaction) - habilitar um mecanismo de rastreio de transações <br>
+[Como configurar a porta MultiProtocolo](https://cursos.doity.com.br/analista-protheus-instalacao-infraestrutura-gestao-manutencao-migracao-de-release-e-modulo-configura/aulas) - [[BASE]] <br> 
