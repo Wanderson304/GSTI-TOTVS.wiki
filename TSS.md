@@ -25,9 +25,10 @@
 **TAF**
 
 [Doc TAF Geral](https://tdn.totvs.com/pages/releaseview.action?pageId=528452003) - [[BASE]] <br>
+[Doc Instalador do TAF - Processo Completo](https://tdn.totvs.com/display/TAF/Instalador+do+TAF+-+Processo+Completo) - [[TOP]] <br>
+[Doc Automação Fiscal - Geral](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 [Doc base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
-[Doc Instalador do TAF - Processo Completo](https://tdn.totvs.com/display/TAF/Instalador+do+TAF+-+Processo+Completo) - [[TOP]] <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
 
 [TOTVS Backoffice (Linha Protheus) | TAF - Fiscal | Abertura](https://www.youtube.com/watch?v=dcai9miw-dE&list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
