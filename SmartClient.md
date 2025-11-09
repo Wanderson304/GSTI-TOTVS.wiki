@@ -25,3 +25,4 @@
 [TOTVS - Configurando o WebApp com Conexão Segura](https://www.youtube.com/watch?v=eHo2DdqmdR0) - Gerar SSL  <br>
 [WebApp perdendo conexão com o AppServer?](https://www.youtube.com/watch?v=dizvYNuSYZE) - Solução <br>
 [Como gerar e instalar o certificado digital no appserver para usar link seguro no WebApp](https://www.youtube.com/watch?v=nGQEd6o0Xjc) - [[2025]] <br>
+[Configurar Webagente e Smartcliente HTML](https://www.youtube.com/watch?v=kYRbj9CpjhM&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=34) - [[BASE]] <br>
