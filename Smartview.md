@@ -2,6 +2,7 @@
 
 [Doc SmartView](https://tdn.totvs.com/display/public/framework/Smart+View+no+Protheus) <br> 
 [Doc Referencias SmartView](https://tdn.totvs.com/pages/viewpage.action?pageId=774621419) <br>
+[Framework | SmartView](https://tdn.totvs.com/display/framework/Framework+%7C+SmartView) <br>
 
 [SmartView: o fantástico gerador de relatórios do Protheus](https://userfunction.com.br/produtividade/conheca-o-totvs-smart-view/) <br>
 [Curso Básico SmartView](https://www.youtube.com/watch?v=8ElaUz8QrcY&list=PL7RfYAMtUtqkL5bd97MtqTd8MD1jLclxX) <br>
