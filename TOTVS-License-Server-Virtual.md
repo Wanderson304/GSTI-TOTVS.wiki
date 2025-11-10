@@ -6,6 +6,7 @@ Associado a [Gestão de Licenças](https://github.com/Wanderson304/GSTI-TOTVS/wi
 [Doc Seção [LicenseServer]](https://tdn.totvs.com/pages/viewpage.action?pageId=6064842) <br>
 [Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360000075428-License-Sever-Virtual) <br>
 
+[Como instalar e configurar o Totvs License Server](https://www.youtube.com/watch?v=WeTuaconQgI) <br>
 [Como atualizar o License Server do Protheus?](https://www.youtube.com/watch?v=BC_gyD96GXY) <br>
 [Como atualizar o License Server do Protheus](https://www.youtube.com/watch?v=JK-cranXY-s) <br>
 
