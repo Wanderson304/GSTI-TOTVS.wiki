@@ -16,6 +16,8 @@
 [DBACCESS DISTRIBUIDO 2](https://unit.edusense.app/#/player/1180?lesson_id=4328) <br>
 [DBACCESS DISTRIBUIDO 3](https://tdn.totvs.com/plugins/viewsource/viewpagesrc.action?pageId=716349244) <br>
 
+**Outros**
 
+[Como usar o dbAccess para migrar dados entre bancos do Protheus](https://www.youtube.com/watch?v=TCfgcxQM8zc) <br>
 
 
