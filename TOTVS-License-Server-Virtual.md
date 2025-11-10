@@ -9,5 +9,6 @@ Associado a [Gestão de Licenças](https://github.com/Wanderson304/GSTI-TOTVS/wi
 [Como atualizar o License Server do Protheus?](https://www.youtube.com/watch?v=BC_gyD96GXY) <br>
 [Como atualizar o License Server do Protheus](https://www.youtube.com/watch?v=JK-cranXY-s) <br>
 
+**Outros**
 
-
+[SpecialKey](https://tdn.totvs.com/display/public/framework/SpecialKey) <br>
