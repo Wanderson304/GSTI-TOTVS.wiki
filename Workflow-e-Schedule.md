@@ -12,7 +12,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Parâmetros de Workflow Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/parametros-de-workflow-protheus/) <br>
 [Criando um Gatilho no Totvs Microsiga Protheus](https://www.youtube.com/watch?v=9ZbvPHQWWGw) <br>
 [Curso – Integração com eMails e Workflows](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) <br>
-[SIGACOM - Como configurar e utilizar o novo fluxo de compras do Protheus](https://www.youtube.com/watch?v=_ksM0P2sZ-8) - [[BASE]] <br>
+
 
 **Outros**
 
@@ -20,6 +20,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Configurar E-mail/SMTP no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4446748107159-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-para-uso-o-Workflow-via-Configurador) <br>
 [Configurar E-mail/SMTP no Workflow - Proxy](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
 [Configurar E-mail/SMTP no Workflow - Configuração geral](https://www.youtube.com/watch?v=tk2OsZYNnyw) - [[BASE]] <br> 
+[Configurar E-mail/SMTP no Workflow - Configuração geral - Novo fluxo de compras](https://www.youtube.com/watch?v=_ksM0P2sZ-8) - [[BASE]] <br>
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 
 ==========================================================================
