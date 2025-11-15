@@ -12,6 +12,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Parâmetros de Workflow Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/parametros-de-workflow-protheus/) <br>
 [Criando um Gatilho no Totvs Microsiga Protheus](https://www.youtube.com/watch?v=9ZbvPHQWWGw) <br>
 [Curso – Integração com eMails e Workflows](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) <br>
+[Ativar Logs de erros no SMTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19429764987159-RH-Linha-Protheus-Meu-RH-Como-evidenciar-nos-logs-os-elementos-de-disparo-de-e-mail) - [[TOP]] <br>
 
 
 **Outros**
