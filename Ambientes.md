@@ -9,4 +9,6 @@ Associado a [Instalação](https://github.com/Wanderson304/GSTI-TOTVS/wiki/3.0-I
 [Como criar ambientes distintos no Protheus: Prod, Homolog e Desenv](https://www.youtube.com/watch?v=xg7eF5TN1wA) <br>
 [Configurações - Como criar um appserver exclusivo](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25623475431575-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%B5es-Como-criar-um-appserver-exclusivo) <br>
 [Mudar tema do Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360000828167-Framework-Linha-Protheus-Tema-do-Protheus-12) <br>
+[Desconectar usuário inativos no Protheus - InactiveTimeOut - Parte 1](https://tdn.totvs.com/pages/releaseview.action?pageId=344465614) <br>
+[Desconectar usuário inativos no Protheus - InactiveTimeOut - Parte 2](https://userfunction.com.br/infraestrutura/inactive-timeout-desconecte-usuarios/) <br>
 
