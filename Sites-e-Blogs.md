@@ -8,6 +8,7 @@
 [ProtheusAdvpl](https://www.youtube.com/@ProtheusAdvpl) <br>
 [Universidade TOTVS](https://www.youtube.com/watch?v=u41W-ihat40&list=PL22BuVvWohArVEcqw2RInIkzEfaNf5027&index=3) - Treinamentos<br>
 [Academia ProERP](https://academiaproerp.com/) <br>
+[Principia Consultoria e Treinamento](https://www.youtube.com/@PrincipiaConsultoria) - [[TOP]] <br>
 
 [Rogerio Onishi Candisani - Ninja protheus](https://www.youtube.com/@RogerioOnishiCandisani) - Treinamentos - [[TOP]] <br>
 [Rogerio Onishi Candisani - Lista de cursos ](https://protheusdozeroaninja.bitrix24.site/formacao_protheus/) <br>
