@@ -21,6 +21,7 @@
 **Outros**
 
 [Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) <br>
+[Tabelas TSS (SPED) Protheus](https://mastersiga.tomticket.com/kb/framework-202105310247/tabelas-tss-sped-protheus) <br>
 
 **TAF**
 
