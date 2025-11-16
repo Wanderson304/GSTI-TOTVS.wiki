@@ -51,3 +51,9 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [How To | SIGAFIN - FINA713 - Configuração do Job](https://www.youtube.com/watch?v=OIRUMDfMtSY) <br>
 [Configurando os Jobs via .INI](https://docs.appfacile.com.br/xmle/instalacao/configura-jobs/) <br>
 [Como agendar rotinas para executar automaticamente no Protheus](https://terminaldeinformacao.com/2022/08/17/como-agendar-rotinas-para-executar-automaticamente-no-protheus/) <br>
+
+**Outros**
+
+Tabelas no APSDU do schedule XX0 e XX1 <br>
+Tabelas no APSDU do smartschedule SCHDTSK <br>
+
