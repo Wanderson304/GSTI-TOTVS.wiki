@@ -10,6 +10,7 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
 [Como gerar o LogProfiler e Dbtrace no Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360019902592-Cross-Segmento-Backoffice-Linha-Protheus-SIGAEST-Como-gerar-o-LogProfiler-e-Dbtrace) <br>
 [Como Habilitar LogProfiler](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500003512722-MP-FIS-Como-Habilitar-LogProfiler)  - [[TOP]] <br>
+[dentificando e corrigindo alguns erros causados ao abrir o programa inicial no SmartClient](https://terminaldeinformacao.com/2024/12/11/identificando-e-corrigindo-alguns-erros-causados-ao-abrir-o-programa-inicial-no-smartclient/) - [[BASE]] <br>
 
 [Explorando as Configurações do NetTest no TOTVS | SmartClient e Application Server](https://www.bmtecbrasil.com.br/explorando-as-configuracoes-do-nettest-no-totvs-smartclient-e-application-server/) <br>
 [Novidade 2310: Central de Diagnóstico Protheus](https://www.youtube.com/watch?v=YGIBvQdEZ1I) <br>
