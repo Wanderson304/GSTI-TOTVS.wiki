@@ -11,6 +11,7 @@
 [Cross Segmentos - TSS Transmissão de Documentos Eletrônicos- Como acessar o TSS via APSDU para extração de tabelas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500004954381-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-acessar-o-TSS-via-APSDU-para-extra%C3%A7%C3%A3o-de-tabelas) <br>
 [Dominando a APSDU no Protheus: Funções Poderosas para Facilitar seu Dia a Dia!](https://www.linkedin.com/pulse/dominando-apsdu-protheus-fun%C3%A7%C3%B5es-poderosas-para-seu-thiago-uawff/) <br>
 [MACETES DO APSDU NO PROTHEUS](https://www.sistematizei.com/post/13-macetes-do-apsdu-no-protheus) <br>
+[Curso APSDU](https://terminaldeinformacao.com/2020/07/30/curso-apsdu/) - [[TOP]] <br>
 
 **Outros**
 
