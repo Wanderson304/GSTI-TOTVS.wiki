@@ -22,9 +22,5 @@
 [DbAccess Códigos de erro](https://mastersiga.tomticket.com/kb/dbaccess/codigos-de-erro) - [[BASE]] <br>
 [DbAccess Códigos de erro - 2](https://tdn.totvs.com/pages/viewpage.action?pageId=6064500) - [[BASE]] <br>
 
-**Histórico de versões**
-
-<img width="1208" height="678" alt="image" src="https://github.com/user-attachments/assets/41c6c8fb-c53d-41e6-ac65-bd8034d22aeb" /> <br>
-Fonte: Universidade Totvs
 
 
