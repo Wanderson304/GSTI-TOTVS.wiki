@@ -20,5 +20,6 @@
 
 [Como usar o dbAccess para migrar dados entre bancos do Protheus](https://www.youtube.com/watch?v=TCfgcxQM8zc) <br>
 [DbAccess Códigos de erro](https://mastersiga.tomticket.com/kb/dbaccess/codigos-de-erro) - [[BASE]] <br>
+[DbAccess Códigos de erro - 2](https://tdn.totvs.com/pages/viewpage.action?pageId=6064500) - [[BASE]] <br>
 
 
