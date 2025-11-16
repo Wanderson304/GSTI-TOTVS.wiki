@@ -55,5 +55,5 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 **Outros**
 
 Tabelas no APSDU do schedule XX0 e XX1 <br>
-Tabelas no APSDU do smartschedule SCHDTSK <br>
+Tabelas no APSDU do smartschedule SCHDTSK - Exibe o histórico de Execuções <br>
 
