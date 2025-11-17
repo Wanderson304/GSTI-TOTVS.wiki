@@ -25,5 +25,5 @@
 
 **Outros**
 
-[????]() <br>
+[Configurar o SmartView no Banco de Dados e TOTVS RM (Gerador de Relatórios da TOTVS)](https://www.youtube.com/watch?v=E57WbvFLLYg) <br>
 [????]() <br>
