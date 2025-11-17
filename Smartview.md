@@ -19,7 +19,9 @@
 **Instalação**
 
 [Instalação do Smart View | Guia Rápido e Sem Erros](https://www.youtube.com/watch?v=qyfLTj4Yr5s) - [[BASE]] <br>
-[????]() <br>
+[How To | MP - SIGAFAT - Configuração do Smart View - Parte 1/3](https://www.youtube.com/watch?v=YIwdqo1Ix9s) <br>
+[How To | MP - SIGAFAT - Configuração do Smart View - Parte 2/3](https://www.youtube.com/watch?v=QAiWcWKwjyk) <br>
+[How To | MP - SIGAFAT - Configuração do Smart View - Parte 3/3](https://www.youtube.com/watch?v=-Ui6W2gc3Pg) <br>
 
 **Outros**
 
