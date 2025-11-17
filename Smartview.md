@@ -18,6 +18,8 @@
 
 **Instalação**
 
+[Doc Smart View – Realizar a instalação do Smart View de forma simplificada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/27279756921495-Framework-Cross-Smart-View-Realizar-a-instala%C3%A7%C3%A3o-do-Smart-View-de-forma-simplificada) <br>
+
 [Instalação do Smart View | Guia Rápido e Sem Erros](https://www.youtube.com/watch?v=qyfLTj4Yr5s) - [[BASE]] <br>
 [How To | MP - SIGAFAT - Configuração do Smart View - Parte 1/3](https://www.youtube.com/watch?v=YIwdqo1Ix9s) <br>
 [How To | MP - SIGAFAT - Configuração do Smart View - Parte 2/3](https://www.youtube.com/watch?v=QAiWcWKwjyk) <br>
