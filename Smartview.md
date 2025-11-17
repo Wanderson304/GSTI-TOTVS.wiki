@@ -30,3 +30,8 @@
 
 [Configurar o SmartView no Banco de Dados e TOTVS RM (Gerador de Relatórios da TOTVS)](https://www.youtube.com/watch?v=E57WbvFLLYg) <br>
 [????]() <br>
+
+**Comandos** <br>
+
+Link para colocar no smartview e conseguir conectar ao protheus via REST <br>
+http://127.0.0.1:portta_do_rest/rest/.well-known/treports/security
