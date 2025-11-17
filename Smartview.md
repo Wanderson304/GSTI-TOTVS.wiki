@@ -18,7 +18,7 @@
 
 **Instalação**
 
-[????]() <br>
+[Instalação do Smart View | Guia Rápido e Sem Erros](https://www.youtube.com/watch?v=qyfLTj4Yr5s) - [[BASE]] <br>
 [????]() <br>
 
 **Outros**
