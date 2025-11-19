@@ -29,7 +29,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 [RH - Linha Protheus - MEU RH - Como configurar o SSL/HTTPS para acesso externo ao MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360042649133-RH-Linha-Protheus-MEU-RH-Como-configurar-o-SSL-HTTPS-para-acesso-externo-ao-MEU-RH) - [[TOP]] <br>
 [RH - Linha Protheus - Configuração do QRCode](https://youtu.be/So04KtVsHMc) <br>
 [RH - Linha Protheus - MEU RH - Configuração para Login no MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044227453-RH-Linha-Protheus-MEU-RH-Configura%C3%A7%C3%A3o-para-Login-no-MEU-RH) <br>
-[RH - Linha Protheus - MEU RH - O que fazer quando não consigo acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050238493-RH-Linha-Protheus-MEU-RH-O-que-fazer-quando-n%C3%A3o-consigo-acessar-o-MEU-RH) <br>
+[RH - Linha Protheus - MEU RH - O que fazer quando não consigo acessar o MEU RH](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360050238493-RH-Linha-Protheus-MEU-RH-O-que-fazer-quando-n%C3%A3o-consigo-acessar-o-MEU-RH) - Solução de problemas [[BASE]]  <br>
 
 **Portal PP e Portal RH
 
