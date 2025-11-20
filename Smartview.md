@@ -15,6 +15,8 @@
 [Curso Protheus Smart View - Totvs Protheus Release 2410 e Release 2510](https://hotmart.com/pt-br/marketplace/produtos/brust-treinamento-smart-view-totvs-protheus/H95383096M) <br>
 [Treinamento SmartView - Protheus](https://www.youtube.com/watch?v=-MXNdP3F9pQ) <br>
 [Framework | Protheus Integrado ao Smart View](https://unit.edusense.app/#/player/2645?lesson_id=36396) - Universidade Totvs <br>
+[Webinar TOTVS | Smat View | RH ](https://www.youtube.com/watch?v=d_U75PNryE4) <br>
+[Webinar TOTVS | Smart View | RH](https://www.youtube.com/watch?v=Beftg07pjFk) <br>
 
 **Instalação**
 
