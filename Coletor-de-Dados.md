@@ -8,6 +8,8 @@
 [Cross Segmento - Backoffice (Linha Protheus) - SIGAACD - Como configurar o App Meu Coletor de Dados?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/30317999783703-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-Como-configurar-o-App-Meu-Coletor-de-Dados) - [[BASE]] <br>
 [Como é configurada a integração do SIGAACD?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016476392-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-Como-%C3%A9-configurada-a-integra%C3%A7%C3%A3o-do-SIGAACD) - [[BASE]] <br>
 [SIGAACD - Configuração do REST Mobile no App meu Coletor](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043179314-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-Configura%C3%A7%C3%A3o-do-REST-Mobile) - [[BASE]] <br>
+[Treinamento SIGAACD TOTVS Protheus gratuito](https://www.youtube.com/watch?v=LF1F9u7XV6Y) <br>
+[Ativação e Parametrização da Integração com SIGAACD](https://www.youtube.com/watch?v=dgGVf03BjqU) - Ativar modulo ADC - [[BASE]] <br>
 
 **Outros**
 
