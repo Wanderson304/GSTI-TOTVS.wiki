@@ -15,4 +15,4 @@
 **Outros**
 
 [Emuladores Telnet para dispositivos móveis](https://www.saidata.com.br/emuladores-telnet/) <br>
-[Vizializado de Etiquetas](https://labelary.com/viewer.html) <br>
+[Vizializado de Etiquetas](https://labelary.com/viewer.html) - [[TOP]] <br>
