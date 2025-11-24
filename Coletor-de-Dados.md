@@ -12,11 +12,12 @@
 [Treinamento SIGAACD TOTVS Protheus gratuito](https://www.youtube.com/watch?v=LF1F9u7XV6Y) <br>
 [Ativação e Parametrização da Integração com SIGAACD](https://www.youtube.com/watch?v=dgGVf03BjqU) - Ativar modulo ADC - [[BASE]] <br>
 
-**8MSCBSPOOL**
+**MSCBSPOOL**
 
 [How To | MP-SIGAEST- Configuração de parâmetro da rotina MSCBSPOOL|](https://www.youtube.com/watch?v=4GTmQTWVMRM) - [[BASE]] <br>
 [SIGAEST - Impressão Etiquetas via Gerenciador de Impressão](https://www.youtube.com/watch?v=V1NaT0196Yg&t=185s) <br>
 [Como imprimir etiquetas personalizadas no Protheus12](https://www.youtube.com/watch?v=sLjV1wYFaXQ) - Gerador de Etiquetas<br>
+[Imprimindo etiqueta em impressora térmica com MSCBPrinter - Maratona AdvPL e TL++ 358](https://www.youtube.com/watch?v=9k5EANxSHEw) <br>
 
 **Outros**
 
