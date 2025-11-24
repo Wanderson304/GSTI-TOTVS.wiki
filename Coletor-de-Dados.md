@@ -18,6 +18,7 @@
 [SIGAEST - Impressão Etiquetas via Gerenciador de Impressão](https://www.youtube.com/watch?v=V1NaT0196Yg&t=185s) <br>
 [Como imprimir etiquetas personalizadas no Protheus12](https://www.youtube.com/watch?v=sLjV1wYFaXQ) - Gerador de Etiquetas<br>
 [Imprimindo etiqueta em impressora térmica com MSCBPrinter - Maratona AdvPL e TL++ 358](https://www.youtube.com/watch?v=9k5EANxSHEw) <br>
+[SIGAACD - MSCBSPOOL apagando os parâmetros. Como corrigir?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/9652312385047-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-MSCBSPOOL-apagando-os-par%C3%A2metros-Como-corrigir) <br>
 
 **Outros**
 
