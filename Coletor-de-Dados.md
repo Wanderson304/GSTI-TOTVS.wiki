@@ -20,9 +20,12 @@
 [Imprimindo etiqueta em impressora térmica com MSCBPrinter - Maratona AdvPL e TL++ 358](https://www.youtube.com/watch?v=9k5EANxSHEw) <br>
 [SIGAACD - MSCBSPOOL apagando os parâmetros. Como corrigir?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/9652312385047-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-MSCBSPOOL-apagando-os-par%C3%A2metros-Como-corrigir) <br>
 
-**Outros**
+**Erros**
 
 [SIGAACD - App Meu Coletor de Dados - Internal Server Error](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26897075935511-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-App-Meu-Coletor-de-Dados-Internal-Server-Error) <br>
+
+**Outros**
+
 [Emuladores Telnet para dispositivos móveis](https://www.saidata.com.br/emuladores-telnet/) <br>
 [Vizializado de Etiquetas](https://labelary.com/viewer.html) - [[TOP]] <br>
 [SIGAACD - Configuração do REST Mobile](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043179314-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-Configura%C3%A7%C3%A3o-do-REST-Mobile) <br>
