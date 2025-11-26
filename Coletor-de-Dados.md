@@ -22,5 +22,7 @@
 
 **Outros**
 
+[SIGAACD - App Meu Coletor de Dados - Internal Server Error](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26897075935511-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-App-Meu-Coletor-de-Dados-Internal-Server-Error) <br>
 [Emuladores Telnet para dispositivos móveis](https://www.saidata.com.br/emuladores-telnet/) <br>
 [Vizializado de Etiquetas](https://labelary.com/viewer.html) - [[TOP]] <br>
+[SIGAACD - Configuração do REST Mobile](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043179314-Cross-Segmento-Backoffice-Linha-Protheus-SIGAACD-Configura%C3%A7%C3%A3o-do-REST-Mobile) <br>
