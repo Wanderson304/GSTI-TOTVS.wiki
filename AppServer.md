@@ -13,6 +13,7 @@
 **Outros**
 
 [Como deixar os serviços do Protheus com serviços do Windows, executando automaticamente](https://www.youtube.com/watch?v=JFTKq0hJbUE) <br>
+[Como Configurar o TOTVS AppServer(appserver.ini) e Executar em Modo Console e Serviço do Windows](https://www.youtube.com/watch?v=v1kh4wM18I0&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=27) <br>
 [LogTimeStamp](https://tdn.totvs.com/display/tec/LogTimeStamp) <br>
 [ServerMemoryLimit](https://tdn.totvs.com/display/tec/ServerMemoryLimit) - Controle de memória <br>
 [WriteConsoleLog](https://tdn.totvs.com/display/tec/WriteConsoleLog) <br>
