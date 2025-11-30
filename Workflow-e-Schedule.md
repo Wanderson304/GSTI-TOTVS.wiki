@@ -44,7 +44,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 **Jobs**
 
 [Exemplo de strutura de Sessão Job](https://tdn.totvs.com/display/tec/Jobs) - [[BASE]] <br>
-[Executando Jobs em AdvPL](https://siga0984.wordpress.com/2018/09/09/executando-jobs-em-advpl/) - [[BASE]] <br>
+[Executando Jobs em AdvPL](https://siga0984.wordpress.com/2018/09/09/executando-jobs-em-advpl/) - [[BASE]] / Passagem de parâmetros ao JOB <br>
 [Como agendar rotinas para executar automaticamente no Protheus](https://terminaldeinformacao.com/2022/08/17/como-agendar-rotinas-para-executar-automaticamente-no-protheus/) <br>
 [O QUE É UM JOB?| TOTVS Protheus Advpl](https://www.youtube.com/watch?v=S2czT7mo3cM) <br>
 [Aula 047 - Como preparar sua User Function para rodar via JOB ou Schedule do Protheus](https://www.youtube.com/watch?v=tAgIRg9dZvw) <br>
