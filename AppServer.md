@@ -24,3 +24,4 @@ Siga para [DBaccess](https://github.com/Wanderson304/GSTI-TOTVS/wiki/DBaccess) <
 [TraceTransaction](https://tdn.totvs.com/display/tec/TraceTransaction) - habilitar um mecanismo de rastreio de transações <br>
 [Como configurar a porta MultiProtocolo](https://cursos.doity.com.br/analista-protheus-instalacao-infraestrutura-gestao-manutencao-migracao-de-release-e-modulo-configura/aulas) - [[BASE]] <br> 
 [Criar serviço no Windows via Console](https://tdn.totvs.com/pages/viewpage.action?pageId=6064864) <br>
+[Como subir o Protheus via Serviço do Windows](https://www.youtube.com/watch?v=g4sz0opUWVE) - [[BASE]]  <br>
