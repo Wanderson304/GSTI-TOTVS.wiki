@@ -6,3 +6,6 @@ Associado a [Portais](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Portais) <
 
 [O Protheus como servidor HTTP – Parte 01](https://siga0984.wordpress.com/2018/11/11/o-protheus-como-servidor-http-parte-01/) <br>
 [O Protheus como servidor HTTP – Parte 02](https://siga0984.wordpress.com/2018/11/11/o-protheus-como-servidor-http-parte-02/) <br>
+[O Protocolo HTTP – Parte 04](https://siga0984.wordpress.com/2021/01/25/o-protocolo-http-parte-04/) <br>
+[O Protocolo HTTP – Parte 05](https://siga0984.wordpress.com/2021/01/30/o-protocolo-http-parte-05/) <br>
+[O Protocolo HTTP – Parte 06](https://siga0984.wordpress.com/2021/11/27/o-protocolo-http-parte-06/) <br>
