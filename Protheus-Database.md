@@ -13,7 +13,7 @@
 
 **Oracle SQL**
 
-[????]() <br>
+[Banco de dados Oracle para ERP TOTVS Protheus: Tutorial completo!!](https://www.youtube.com/watch?v=RHn3KuP8EEc) <br>
 [????]() <br>
 
 **PostgeSQL**
