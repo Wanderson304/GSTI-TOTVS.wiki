@@ -1,6 +1,7 @@
 **GridServer**
 
 [Doc Geral](https://tdn.totvs.com/display/framework/GridServer+-+Como+configurar)
+[Doc  Wizard para criação de ambiente com GRID](https://tdn.totvs.com/pages/releaseview.action?pageId=707369936) <br>
 
 [RH - Linha Protheus - GPE - Implementação de GRID no Fechamento de Período](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19124711142679-RH-Linha-Protheus-GPE-Implementa%C3%A7%C3%A3o-de-GRID-no-Fechamento-de-Per%C3%ADodo) <br>
 [RHPAG-47080 DT Cálculo com multiprocessamento](https://tdn.totvs.com/pages/viewpage.action?pageId=624622730) <br>
