@@ -37,3 +37,7 @@ _protheus\protheus_data\system\error.log_
 
 Log de erro do DBAccess <br>
 _TOTVSDBAccess\windows\dbaccess_
+
+Consolelog=1: Ativa a gravação do log de console. <br>
+LogProfiler=1: Habilita o LogProfiler para rastreamento detalhado (na seção do ambiente). <br>
+ConsoleFile=C:\Caminho\console.log: (Opcional) Define um caminho e nome de arquivo diferente para o log. <br>
