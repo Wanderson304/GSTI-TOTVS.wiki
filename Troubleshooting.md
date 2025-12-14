@@ -9,7 +9,8 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 [Central de Diagnóstico - Protheus](https://tdn.totvs.com/pages/viewpage.action?pageId=776533163) <br>
 [Doc TOTVS | Log Management](https://tdn.totvs.com/display/tec/Log+Management) <br>
 [Como gerar o LogProfiler e Dbtrace no Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360019902592-Cross-Segmento-Backoffice-Linha-Protheus-SIGAEST-Como-gerar-o-LogProfiler-e-Dbtrace) <br>
-[Como Habilitar LogProfiler](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500003512722-MP-FIS-Como-Habilitar-LogProfiler)  - [[TOP]] <br>
+[Como Habilitar LogProfiler - parte 1](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500003512722-MP-FIS-Como-Habilitar-LogProfiler)  - [[TOP]] <br>
+[Como Habilitar LogProfiler - parte 2](https://tdn.totvs.com/pages/releaseview.action?pageId=286741031) <br>
 [dentificando e corrigindo alguns erros causados ao abrir o programa inicial no SmartClient](https://terminaldeinformacao.com/2024/12/11/identificando-e-corrigindo-alguns-erros-causados-ao-abrir-o-programa-inicial-no-smartclient/) - [[BASE]] <br>
 
 [Explorando as Configurações do NetTest no TOTVS | SmartClient e Application Server](https://www.bmtecbrasil.com.br/explorando-as-configuracoes-do-nettest-no-totvs-smartclient-e-application-server/) <br>
