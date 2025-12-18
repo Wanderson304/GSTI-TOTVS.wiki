@@ -54,8 +54,9 @@
 ???? <br>
 ????
 
-
 **TOTVS Transmite**
+
+[Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/18588678252311-TOTVS-Transmite) <br>
 
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) - [[TOP]] <br>
 [Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
