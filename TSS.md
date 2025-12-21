@@ -48,20 +48,40 @@
 
 [Linha Protheus - TAF - eSocial - FUNCIONALIDADES - Como exportar ou realizar backup das tabelas do TAF via APSDU](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360035612814-RH-Linha-Protheus-TAF-eSocial-FUNCIONALIDADES-Como-exportar-ou-realizar-backup-das-tabelas-do-TAF-via-APSDU) <br>
 
-**TAF eSocial**
+**TAF**
 
 [Doc Geral](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
-???? <br>
-????
 
 **TOTVS Transmite**
 
 [Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/18588678252311-TOTVS-Transmite) <br>
 
+[How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) - [[TOP]] <br>
+
+[Webinar TOTVS | Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
 [Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
 [Monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
+[Gerencie, monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite 1](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
+
 [Conheça todas as novidades do TOTVS Transmite para NFS-e e demais modelos](https://www.youtube.com/watch?v=eej9sMq8cAg) <br>
+[How to | Integração do TOTVS Transmite com o Importador XML](https://www.youtube.com/watch?v=vwt-av8dGw8) <br>
+[How To | Sincronia de NF emitidas e recebidas no TOTVS Transmite](https://www.youtube.com/watch?v=XwOXPVgmhUg) <br>
+[How To | Como configurar e utilizar o TOTVS Transmite para NFSe](https://www.youtube.com/watch?v=xrWRO1jYeMo) <br>
+[How To | Configurações de integração: XML x TOTVS Transmite-Parte 1](https://www.youtube.com/watch?v=ONp9szAff_A) <br>
+[How To | Usabilidade da integração: XML x TOTVS Transmite-Parte 2](https://www.youtube.com/watch?v=5dc9P1Wezp4) <br>
+[How to | TOTVS Transmite X Importador XML](https://www.youtube.com/watch?v=F-0ZM1kFZZU) <br>
+
+[How To | SIGACOM - Importador XML X Totvs Transmite](https://www.youtube.com/watch?v=tiTTVw8rESc) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 1](https://www.youtube.com/watch?v=lJ_n6zHJ8AM) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 2](https://www.youtube.com/watch?v=JeyVLUuqcKk) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 3](https://www.youtube.com/watch?v=PTSZFYLohAI) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 4](https://www.youtube.com/watch?v=WWU7cMlx-qE) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 5](https://www.youtube.com/watch?v=TGiN9Ln36bI) <br>
+[How To | SIGACOM - Importador XML x Transmite - Parte 6](https://www.youtube.com/watch?v=HK-Ha9bZXB4) <br>
+
+[How To | Veja como criar e gerenciar usuários no TOTVS Transmite](https://www.youtube.com/watch?v=3DYXPMlWe2U) <br>
+[How to | TOTVS Transmite - Como Gerar Relatórios Dinâmicos](https://www.youtube.com/watch?v=nzFFP7asgqc) <br>
 
 **Outros**
 
