@@ -4,7 +4,7 @@
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771195) - [[Coma]] <br>
 [Doc TSS Transmissão de Documentos Eletrônicos - Migração para 12.1.2410 - (Instalação)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360038065954-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Migra%C3%A7%C3%A3o-para-12-1-2410-Instala%C3%A7%C3%A3o) - [[TOP]] <br>
 [Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500000905802-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos) <br>
-[Doc Instalação e atualização do TSS 12.1.2410](https://centraldeatendimento.totvs.com/hc/pt-br/articles/18590720143639-Cross-Segmentos-TOTVS-Backoffice-Linha-RM-Doc-Eletr%C3%B4nicos-Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-do-TSS-12-1-2410) <br>
+[Doc Instalação e atualização do TSS 12.1.2410](https://centraldeatendimento.totvs.com/hc/pt-br/articles/18590720143639-Cross-Segmentos-TOTVS-Backoffice-Linha-RM-Doc-Eletr%C3%B4nicos-Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o-do-TSS-12-1-2410) - [[TOP]] <br>
 
 [Instalando TSS - Totvs](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK <br>
 [Webinar TOTVS | Instalação e atualização do TSS](https://www.youtube.com/watch?v=Kq09N92ekDw) - [[TOP]] - OK <br>
