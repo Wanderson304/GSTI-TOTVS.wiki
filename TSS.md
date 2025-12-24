@@ -21,6 +21,7 @@
 
 **Outros**
 
+[Instalação Protheus/TSS em Linux - Modo Texto #12.1.2410](https://www.youtube.com/watch?v=9g8-iprOTyQ) <br>
 [Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) <br>
 [Tabelas TSS (SPED) Protheus](https://mastersiga.tomticket.com/kb/framework-202105310247/tabelas-tss-sped-protheus) <br>
 
