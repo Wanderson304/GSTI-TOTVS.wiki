@@ -37,6 +37,7 @@
 [Doc base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
+[Importacao certificado digital Totvs taf Youtube](https://www.youtube.com/watch?v=rSpb47FO25g) - [[BASE]] <br>
 
 [TOTVS Backoffice (Linha Protheus) | TAF - Fiscal | Abertura](https://www.youtube.com/watch?v=dcai9miw-dE&list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
@@ -51,10 +52,6 @@
 [Doc Linha Protheus - TAF - eSocial - Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) - [[BASE]] <br>
 
 [Linha Protheus - TAF - eSocial - FUNCIONALIDADES - Como exportar ou realizar backup das tabelas do TAF via APSDU](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360035612814-RH-Linha-Protheus-TAF-eSocial-FUNCIONALIDADES-Como-exportar-ou-realizar-backup-das-tabelas-do-TAF-via-APSDU) <br>
-
-**TAF**
-
-[Doc Geral](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
 
 **TOTVS Transmite**
 
