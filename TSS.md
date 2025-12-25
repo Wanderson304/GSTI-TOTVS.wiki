@@ -37,6 +37,7 @@
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
 
+[Doc TAF - eSocial - Configuração - TSS - Certificado Digital A1 - Como Efetuar Preparação do Certificado Digital e Configurá-lo no TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034159554-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-TSS-Certificado-Digital-A1-Como-Efetuar-Prepara%C3%A7%C3%A3o-do-Certificado-Digital-e-Configur%C3%A1-lo-no-TAF) <br>
 [Importacao certificado digital Totvs taf - Opção 01](https://www.youtube.com/watch?v=rSpb47FO25g) - [[BASE]] <br>
 [Importacao certificado digital Totvs taf - Opção 02](https://www.youtube.com/watch?v=iud-nInmaoM) - [[BASE]] <br>
 
