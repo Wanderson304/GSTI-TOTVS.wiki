@@ -8,8 +8,8 @@
 
 [Instalando TSS - Totvs](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK <br>
 [Webinar TOTVS | Instalação e atualização do TSS](https://www.youtube.com/watch?v=Kq09N92ekDw) - [[TOP]] - OK <br>
-[INSTALAÇÃO e CONFIGURAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) - [[BASE]] - ... <br>
-[Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
+[INSTALAÇÃO e CONFIGURAÇÃO TSS DO ZERO TRANSMISSÃO NFE PROTHEUS](https://www.youtube.com/watch?v=5PYWV0v0zO8) - [[BASE]] - OK <br>
+[Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) - ... <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) <br>
 
 [CONFIGURANDO O TSS](https://www.youtube.com/watch?v=U64YR6sTRxM) - [[BASE]] <br>
