@@ -12,8 +12,8 @@
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) - [[Base]] - OK <br>
 
-[CONFIGURANDO O TSS](https://www.youtube.com/watch?v=U64YR6sTRxM) - [[BASE]] <br>
-[Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229) <br>
+[CONFIGURANDO O TSS](https://www.youtube.com/watch?v=U64YR6sTRxM) - Certificado e conexão ODBC [[BASE]] - OK <br>
+[Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229)  - ... <br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) <br>
 [Doc TAF - eSocial - Configuração - TSS - Certificado Digital A1 - Como Efetuar Preparação do Certificado Digital e Configurá-lo no TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034159554-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-TSS-Certificado-Digital-A1-Como-Efetuar-Prepara%C3%A7%C3%A3o-do-Certificado-Digital-e-Configur%C3%A1-lo-no-TAF) <br>
