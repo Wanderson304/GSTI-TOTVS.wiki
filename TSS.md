@@ -12,7 +12,7 @@
 [Instalação TSS e TAF](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) - [[Base]] - OK <br>
 
-[CONFIGURANDO O TSS](https://www.youtube.com/watch?v=U64YR6sTRxM) - Certificado e conexão ODBC [[BASE]] - OK <br>
+[CONFIGURANDO O TSS](https://www.youtube.com/watch?v=U64YR6sTRxM) - Certificado e conexão ODBC - [[BASE]] - OK <br>
 [Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229)  - ... <br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) <br>
