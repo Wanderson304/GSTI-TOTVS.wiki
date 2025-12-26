@@ -40,6 +40,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) <br>
 [1º Schedule no Protheus](https://www.youtube.com/watch?v=VhTaFSe38NY) <br>
 
+[Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
 [TAF - eSocial - Configuração - Como configurar o TAF para transmitir eventos automaticamente (Schedule) para o eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23472097356439-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-configurar-o-TAF-para-transmitir-eventos-automaticamente-Schedule-para-o-eSocial) <br>
 
 **Jobs**
