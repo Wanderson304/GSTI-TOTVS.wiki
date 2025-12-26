@@ -65,8 +65,8 @@
 
 [Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/18588678252311-TOTVS-Transmite) <br>
 
+[TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) - [[BASE]] - OK<br>
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) - [[BASE]] - OK<br>
-[TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) <br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) - [[BASE]] - OK<br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) - [[TOP]] <br>
