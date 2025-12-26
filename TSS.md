@@ -16,6 +16,7 @@
 [Configurando_TSS_com_autenticação](https://tdn.totvs.com.br/pages/viewpage.action?pageId=593238229) <br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) <br>
+[Doc TAF - eSocial - Configuração - TSS - Certificado Digital A1 - Como Efetuar Preparação do Certificado Digital e Configurá-lo no TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034159554-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-TSS-Certificado-Digital-A1-Como-Efetuar-Prepara%C3%A7%C3%A3o-do-Certificado-Digital-e-Configur%C3%A1-lo-no-TAF) <br>
 [Configurar certificado para TSS](https://tdn.totvs.com/pages/viewpage.action?pageId=548376390) <br>
 [TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
 
