@@ -111,6 +111,13 @@
 [TSS - Consultar validade de certificado digital](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058392933-Cross-Segmentos-TSS-Consultar-validade-de-certificado-digital) - [[TOP]]<br>
 [TSS - Reprocesso para envio de e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360057909674-Cross-Segmentos-TSS-Reprocesso-para-envio-de-e-mail) - Ativar a tentativa de envios de E-mails <br>
 [TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
+[Cross Segmentos - Backoffice Protheus - TSS - NFSe - Configuração do NewNfse](https://centraldeatendimento.totvs.com/hc/pt-br/articles/16784834285847-Cross-Segmentos-Backoffice-Protheus-TSS-NFSe-Configura%C3%A7%C3%A3o-do-NewNfse) <br>
+
+[TSS - AUTDSTMAIL in AppMap](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409202028823-Cross-Segmentos-Backoffice-Protheus-TSS-AUTDSTMAIL-in-AppMap) <br>
+[TSS - Como enviar DANFE e XML por e-mail via TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043007793-Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-enviar-DANFE-e-XML-por-e-mail-via-TSS?source=search) <br>
+[TSS - Envio de e-mail do danfe gerado pelo erp (customização disponível via rdMake)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360041452974-Cross-Segmentos-Backoffice-Protheus-TSS-Envio-de-e-mail-do-danfe-gerado-pelo-erp-customiza%C3%A7%C3%A3o-dispon%C3%ADvel-via-rdMake) <br>
+[Distribuição de DANFE Protheus automática](https://tdn.totvs.com/pages/viewpage.action?pageId=498696242) <br>
+
 
 **Imagens**
 
