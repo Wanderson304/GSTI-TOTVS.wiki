@@ -110,6 +110,7 @@
 [TSS - Configuração de proxy](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360056653873-Cross-Segmentos-TSS-Configura%C3%A7%C3%A3o-de-proxy) - [[TOP]] <br>
 [TSS - Consultar validade de certificado digital](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058392933-Cross-Segmentos-TSS-Consultar-validade-de-certificado-digital) - [[TOP]]<br>
 [TSS - Reprocesso para envio de e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360057909674-Cross-Segmentos-TSS-Reprocesso-para-envio-de-e-mail) - Ativar a tentativa de envios de E-mails <br>
+[TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
 
 **Imagens**
 
