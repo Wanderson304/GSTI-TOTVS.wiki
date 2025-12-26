@@ -103,6 +103,10 @@
 [TSS - Instalação TSS OFFLINE - Parte 2](https://tdn.totvs.com.br/pages/viewpage.action?pageId=274324712) <br>
 [TSS - Procedimento para ativar os logs de comunicação do TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500007834222-Cross-Segmentos-TSS-Procedimento-para-ativar-os-logs-de-comunica%C3%A7%C3%A3o-do-TSS) - Ativar chave XMLSAVEALL=1 <br>
 [TSS Transmissão de Documentos Eletrônicos -Configuração TSS com autenticação - Chave TSSSECURITY](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4412593739287-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Configura%C3%A7%C3%A3o-TSS-com-autentica%C3%A7%C3%A3o-Chave-TSSSECURITY) <br>
+[TSS - Erro no console log, por falta do arquivo Printer](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360048828614-Cross-Segmentos-TSS-Erro-no-console-log-por-falta-do-arquivo-Printer) <br>
+[TSS - Configuração de proxy](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360056653873-Cross-Segmentos-TSS-Configura%C3%A7%C3%A3o-de-proxy) - [[TOP]] <br>
+[TSS - Consultar validade de certificado digital](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058392933-Cross-Segmentos-TSS-Consultar-validade-de-certificado-digital) - [[TOP]]<br>
+[TSS - Reprocesso para envio de e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360057909674-Cross-Segmentos-TSS-Reprocesso-para-envio-de-e-mail) - Ativar a tentativa de envios de E-mails <br>
 
 **Imagens**
 
