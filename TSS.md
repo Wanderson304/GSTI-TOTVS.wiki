@@ -112,11 +112,16 @@
 [TSS - Reprocesso para envio de e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360057909674-Cross-Segmentos-TSS-Reprocesso-para-envio-de-e-mail) - Ativar a tentativa de envios de E-mails <br>
 [TSS - Configurar o TSS para utilizar a comunicação HTTPS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500002745522-Cross-Segmentos-TSS-Configurar-o-TSS-para-utilizar-a-comunica%C3%A7%C3%A3o-HTTPS) <br>
 [Cross Segmentos - Backoffice Protheus - TSS - NFSe - Configuração do NewNfse](https://centraldeatendimento.totvs.com/hc/pt-br/articles/16784834285847-Cross-Segmentos-Backoffice-Protheus-TSS-NFSe-Configura%C3%A7%C3%A3o-do-NewNfse) <br>
+[TSS Transmissão de Documentos Eletrônicos - Consulta Chave CTEOS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360015997531-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Consulta-Chave-CTEOS) <br>
+[TSS Transmissão de Documentos Eletrônicos - no free working threads for job JOB_WS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360018011132-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-no-free-working-threads-for-job-JOB-WS) <br>
+[TSS Transmissão de Documentos Eletrônicos - Funcionalidades dos JOBs do TSS 3.0](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360018584232-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Funcionalidades-dos-JOBs-do-TSS-3-0) <br>
+[TSS Transmissão de Documentos Eletrônicos - Recriar tabela do TSS - Open Index error](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020726352-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Recriar-tabela-do-TSS-Open-Index-error) <br>
 
 [TSS - AUTDSTMAIL in AppMap](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409202028823-Cross-Segmentos-Backoffice-Protheus-TSS-AUTDSTMAIL-in-AppMap) <br>
 [TSS - Como enviar DANFE e XML por e-mail via TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043007793-Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-enviar-DANFE-e-XML-por-e-mail-via-TSS?source=search) <br>
 [TSS - Envio de e-mail do danfe gerado pelo erp (customização disponível via rdMake)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360041452974-Cross-Segmentos-Backoffice-Protheus-TSS-Envio-de-e-mail-do-danfe-gerado-pelo-erp-customiza%C3%A7%C3%A3o-dispon%C3%ADvel-via-rdMake) <br>
 [Distribuição de DANFE Protheus automática](https://tdn.totvs.com/pages/viewpage.action?pageId=498696242) <br>
+
 
 
 **Imagens**
