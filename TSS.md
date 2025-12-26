@@ -101,6 +101,8 @@
 [TSS - Como aplicar patch no TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/24560205471383-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-aplicar-patch-no-TSS) - [[BASE]] <br>
 [TSS - Instalação TSS OFFLINE - Parte 1](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23538725442583-Cross-Segmentos-Backoffice-Protheus-TSS-Instala%C3%A7%C3%A3o-TSS-OFFLINE) <br>
 [TSS - Instalação TSS OFFLINE - Parte 2](https://tdn.totvs.com.br/pages/viewpage.action?pageId=274324712) <br>
+[TSS - Instalação TSS OFFLINE - Parte 2 - Tabela de contingencia automática](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500000099061-Cross-Segmentos-TSS-Tabela-de-contingencia-autom%C3%A1tica) <br>
+
 [TSS - Procedimento para ativar os logs de comunicação do TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500007834222-Cross-Segmentos-TSS-Procedimento-para-ativar-os-logs-de-comunica%C3%A7%C3%A3o-do-TSS) - Ativar chave XMLSAVEALL=1 <br>
 [TSS Transmissão de Documentos Eletrônicos -Configuração TSS com autenticação - Chave TSSSECURITY](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4412593739287-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Configura%C3%A7%C3%A3o-TSS-com-autentica%C3%A7%C3%A3o-Chave-TSSSECURITY) <br>
 [TSS - Erro no console log, por falta do arquivo Printer](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360048828614-Cross-Segmentos-TSS-Erro-no-console-log-por-falta-do-arquivo-Printer) <br>
