@@ -98,7 +98,7 @@
 **Outros**
 
 [Explicação TSS, TAF R Trasmite](https://chatgpt.com/share/68e1a961-47bc-8001-9d69-74337a959360) <br> 
-[TSS Transmissão de Documentos Eletrônicos - Como aplicar patch no TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/24560205471383-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-aplicar-patch-no-TSS) <br>
+[TSS - Como aplicar patch no TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/24560205471383-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-aplicar-patch-no-TSS) - [[BASE]] <br>
 
 **Imagens**
 
