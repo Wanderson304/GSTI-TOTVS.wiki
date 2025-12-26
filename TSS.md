@@ -24,8 +24,8 @@
 
 [Instalação Protheus/TSS em Linux - Modo Texto #12.1.2410](https://www.youtube.com/watch?v=9g8-iprOTyQ) - OK <br>
 [APRENDA como ATUALIZAR O TOTVS TSS, simples e rápido!](https://www.youtube.com/watch?v=QjC_M7_pbZk) - [[BASE]] - OK<br>
-[Preparar o TSS release 2310 para configuração com Transmite](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) - ... <br>
-[Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) <br>
+[Preparar o TSS release 2310 para configuração com Transmite](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) - ok <br>
+[Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) - ... <br>
 [Tabelas TSS (SPED) Protheus](https://mastersiga.tomticket.com/kb/framework-202105310247/tabelas-tss-sped-protheus) <br>
 [Error - TOPCONN - No connection: -2 - NO_CONNECTION]() - erro se referi ao Appserver destualizado<br>
 
