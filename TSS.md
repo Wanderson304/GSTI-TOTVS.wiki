@@ -101,7 +101,7 @@
 [TSS - Como aplicar patch no TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/24560205471383-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-aplicar-patch-no-TSS) - [[BASE]] <br>
 [TSS - Instalação TSS OFFLINE - Parte 1](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23538725442583-Cross-Segmentos-Backoffice-Protheus-TSS-Instala%C3%A7%C3%A3o-TSS-OFFLINE) <br>
 [TSS - Instalação TSS OFFLINE - Parte 2](https://tdn.totvs.com.br/pages/viewpage.action?pageId=274324712) <br>
-[TSS - Procedimento para ativar os logs de comunicação do TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500007834222-Cross-Segmentos-TSS-Procedimento-para-ativar-os-logs-de-comunica%C3%A7%C3%A3o-do-TSS) <br>
+[TSS - Procedimento para ativar os logs de comunicação do TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/1500007834222-Cross-Segmentos-TSS-Procedimento-para-ativar-os-logs-de-comunica%C3%A7%C3%A3o-do-TSS) - Ativar chave XMLSAVEALL=1 <br>
 
 **Imagens**
 
