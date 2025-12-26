@@ -38,6 +38,9 @@
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
 
+[How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) - OK<br>
+[Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) - OK<br>
+
 [How To | Aprenda a instalar o TAF, TSS](https://www.youtube.com/watch?v=cjTU0ARwoyo) <br>
 [How To | Principais funcionalidades do TAF](https://www.youtube.com/watch?v=9lL8RGhYgi0) <br>
 [How To | Principais funcionalidades do TAF - Parte 2](https://www.youtube.com/watch?v=CGKOMrEDGFU) <br>
