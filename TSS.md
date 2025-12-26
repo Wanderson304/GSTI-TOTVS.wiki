@@ -117,6 +117,7 @@
 [TSS Transmissão de Documentos Eletrônicos - Funcionalidades dos JOBs do TSS 3.0](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360018584232-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Funcionalidades-dos-JOBs-do-TSS-3-0) <br>
 [TSS Transmissão de Documentos Eletrônicos - Recriar tabela do TSS - Open Index error](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020726352-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Recriar-tabela-do-TSS-Open-Index-error) <br>
 [TSS Transmissão de Documentos Eletrônicos - WSCERR047 / XML Error Start tag expected, '<' not found](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360039667893-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-WSCERR047-XML-Error-Start-tag-expected-not-found) <br>
+[TSS - Job tsstaskproc](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043282893-Cross-Segmentos-TSS-Job-tsstaskproc) <br>
 
 [TSS - AUTDSTMAIL in AppMap](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409202028823-Cross-Segmentos-Backoffice-Protheus-TSS-AUTDSTMAIL-in-AppMap) <br>
 [TSS - Como enviar DANFE e XML por e-mail via TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043007793-Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-enviar-DANFE-e-XML-por-e-mail-via-TSS?source=search) <br>
