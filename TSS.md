@@ -41,7 +41,7 @@
 [How To | Aprenda a instalar o TAF, TSS](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK<br>
 [TAF Protheus - Userfunction.com](https://www.youtube.com/playlist?list=PL6BCVu3mt1YQyQFuR5z7puS30Rj0Rib1C) - OK <br>
 [How To | Principais funcionalidades do TAF](https://www.youtube.com/watch?v=9lL8RGhYgi0) - [[BASE]] - ... <br>
-[How To | Principais funcionalidades do TAF - Parte 2](https://www.youtube.com/watch?v=CGKOMrEDGFU) - [[BASE]] - <br>
+[How To | Principais funcionalidades do TAF - Parte 2](https://www.youtube.com/watch?v=CGKOMrEDGFU) - [[BASE]] <br>
 [How To | Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
 
 [Doc TAF - eSocial - Configuração - TSS - Certificado Digital A1 - Como Efetuar Preparação do Certificado Digital e Configurá-lo no TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034159554-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-TSS-Certificado-Digital-A1-Como-Efetuar-Prepara%C3%A7%C3%A3o-do-Certificado-Digital-e-Configur%C3%A1-lo-no-TAF) <br>
