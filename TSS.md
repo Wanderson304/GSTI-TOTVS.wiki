@@ -49,7 +49,7 @@
 [Importacao certificado digital Totvs taf - Opção 01](https://www.youtube.com/watch?v=rSpb47FO25g) - [[BASE]] <br>
 [Importacao certificado digital Totvs taf - Opção 02](https://www.youtube.com/watch?v=iud-nInmaoM) - [[BASE]] <br>
 
-[TOTVS Backoffice (Linha Protheus) | TAF - Fiscal | Abertura](https://www.youtube.com/watch?v=dcai9miw-dE&list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
+[TOTVS Backoffice (Linha Protheus) | TAF - Fiscal | Abertura](https://www.youtube.com/watch?v=dcai9miw-dE&list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) - ...<br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [TOTVS Backoffice (Linha Protheus) | TAF - Contábil | Abertura](https://www.youtube.com/watch?v=abtT_Dqdo54&list=PL22BuVvWohArZ_KjjCsje5W22cII0Jzxz) <br>
 
