@@ -3,6 +3,8 @@
 Associado a [Instalação](https://github.com/Wanderson304/GSTI-TOTVS/wiki/3.0-Instala%C3%A7%C3%A3o) <br>
 
 [Doc Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) <br>
+
+[Como replicar o Protheus de produção (aplicação e db) para usar como desenv ou homolog](https://www.youtube.com/watch?v=PoWCAQgiInw) <br>
 [Definição de Tipo de Ambiente – Protheus 2310](https://userfunction.com.br/sigacfg/definicao-de-tipo-de-ambiente-protheus-2310/) <br>
 [Webinar - Gestão de ambientes PROTHEUS (20/01/2023)](https://www.youtube.com/watch?v=69bQ62d3GMg) <br>
 [Criando um servidor Protheus para atualização e desenvolvimento para configurar no VsCode](https://cursos.doity.com.br/analista-protheus-instalacao-infraestrutura-gestao-manutencao-migracao-de-release-e-modulo-configura/aulas) - [[BASE]] <br> 
