@@ -32,6 +32,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Doc geral Smart Schedule](https://tdn.totvs.com/display/public/framework/Schedule+Protheus) <br>
 [Doc sessão OnStart](https://tdn.totvs.com/pages/viewpage.action?pageId=6064856) <br>
 
+[Todas as tabelas](https://helperp.blogspot.com/2014/03/tabelas-xx-do-protheus.html) - Tabelas do Schedule - [[TOP]] <br>
 [Criando um agendamento que gera PDF com gráfico e manda eMail (Aula 16 Curso de Jobs no Protheus)](https://www.youtube.com/watch?v=0-FiBNJYIrI) <br>
 [Framework - Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) <br>
 [Minhas primeiras impressões sobre o Smart Schedule do Protheus](https://www.youtube.com/watch?v=NSHIgFAHa3o) - OK <br>
@@ -56,6 +57,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 **Outros**
 
-Tabelas no APSDU do schedule XX0, XX1, XX9 e XXA<br>
+Tabelas no APSDU do schedule XX0, XX1, XX9 e XXA - <br>
 Tabelas no APSDU do smartschedule SCHDTSK - Exibe o histórico de Execuções <br>
+
 
