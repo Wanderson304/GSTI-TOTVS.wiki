@@ -39,8 +39,8 @@
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
 
 [How To | Aprenda a instalar o TAF, TSS](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK<br>
-[TAF Protheus - Userfunction.com](https://www.youtube.com/playlist?list=PL6BCVu3mt1YQyQFuR5z7puS30Rj0Rib1C) - ... <br>
-[How To | Principais funcionalidades do TAF](https://www.youtube.com/watch?v=9lL8RGhYgi0) <br>
+[TAF Protheus - Userfunction.com](https://www.youtube.com/playlist?list=PL6BCVu3mt1YQyQFuR5z7puS30Rj0Rib1C) - OK <br>
+[How To | Principais funcionalidades do TAF](https://www.youtube.com/watch?v=9lL8RGhYgi0) - ... <br>
 [How To | Principais funcionalidades do TAF - Parte 2](https://www.youtube.com/watch?v=CGKOMrEDGFU) <br>
 [How To | Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
 
