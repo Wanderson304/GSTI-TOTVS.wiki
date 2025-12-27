@@ -21,3 +21,8 @@
 
 [????]() <br>
 [????]() <br>
+
+**Outros**
+
+[SIGAEST - Como instalar a nova gestão de procedures e as procedures?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/8388802894615-Cross-Segmento-Backoffice-Linha-Protheus-SIGAEST-Como-instalar-a-nova-gest%C3%A3o-de-procedures-e-as-procedures) <br>
+[PEST06018 - MATA330 - Stored Procedures utilizadas no produto Estoque e Custos](https://tdn.totvs.com/display/PROT/PEST06018+-+MATA330+-+Stored+Procedures+utilizadas+no+produto+Estoque+e+Custos) <br>
