@@ -37,6 +37,7 @@
 [Doc base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
 [Doc base de conhecimento eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/sections/22558578381847-TAF-eSocial) <br>
 [Doc Página de release](https://tdn.totvs.com/pages/viewpage.action?pageId=203771174) <br>
+[Doc Manual essocial](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-0-final-publicada-revisada.pdf) - [[BASE]] <br>
 
 [How To | Aprenda a instalar o TAF, TSS](https://www.youtube.com/watch?v=cjTU0ARwoyo) - OK<br>
 [TAF Protheus - Userfunction.com](https://www.youtube.com/playlist?list=PL6BCVu3mt1YQyQFuR5z7puS30Rj0Rib1C) - OK <br>
