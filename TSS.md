@@ -75,8 +75,8 @@
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) - [[BASE]] - OK<br>
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) - [[BASE]] - OK<br>
 
-[Webinar TOTVS | Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) - ... <br>
-[Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
+[Webinar TOTVS | Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) - OK <br>
+[Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) - ... <br>
 [Monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
 [Gerencie, monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite 1](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
 [OTVS Transmite – Como incluir e configurar uma nova empresa no Transmite?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5019014984599-Cross-Segmentos-TOTVS-Transmite-Como-incluir-e-configurar-uma-nova-empresa-no-Transmite?source=search) <br>
