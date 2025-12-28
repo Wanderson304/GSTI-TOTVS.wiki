@@ -63,6 +63,8 @@
 [Doc Linha Protheus - TAF - eSocial - Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) - [[BASE]] <br>
 [Linha Protheus - TAF - eSocial - FUNCIONALIDADES - Como exportar ou realizar backup das tabelas do TAF via APSDU](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360035612814-RH-Linha-Protheus-TAF-eSocial-FUNCIONALIDADES-Como-exportar-ou-realizar-backup-das-tabelas-do-TAF-via-APSDU) <br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Extrator Fiscal](https://www.youtube.com/watch?v=nyER7FO87Sk&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve&index=7) - [[BASE]] <br>
+[REINF 2.1.2 Bloco 40 no Protheus da TOTVS: Passo a Passo e Novidades](https://www.youtube.com/watch?v=bKDi4t8n-F0) <br>
+[Webinar | MP - Tira Dúvidas Processo EFD REINF](https://www.youtube.com/watch?v=weW6MBcmGIY) <br>
 
 **TOTVS Transmite**
 
@@ -73,7 +75,7 @@
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) - [[BASE]] - OK<br>
 [How To | Veja como configurar o TOTVS Transmite-Ambiente TSS Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) - [[BASE]] - OK<br>
 
-[Webinar TOTVS | Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
+[Webinar TOTVS | Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) - ... <br>
 [Gerencie os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=um6zTxkDhQI) <br>
 [Monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
 [Gerencie, monitore e armazene os documentos fiscais eletrônicos com o novo TOTVS Transmite 1](https://www.youtube.com/watch?v=aQtWlrDeJPo) <br>
