@@ -61,8 +61,8 @@
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [Carga de Dados no módulo TAF no Protheus](https://www.youtube.com/watch?v=fs6p5mEMZiQ) <br>
 [Doc Linha Protheus - TAF - eSocial - Configuração - Como criar base de testes ou homologação para o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/5515961572247-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-criar-base-de-testes-ou-homologa%C3%A7%C3%A3o-para-o-TAF) - [[BASE]] <br>
-
 [Linha Protheus - TAF - eSocial - FUNCIONALIDADES - Como exportar ou realizar backup das tabelas do TAF via APSDU](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360035612814-RH-Linha-Protheus-TAF-eSocial-FUNCIONALIDADES-Como-exportar-ou-realizar-backup-das-tabelas-do-TAF-via-APSDU) <br>
+[TOTVS Backoffice (Linha Protheus) | REINF | Extrator Fiscal](https://www.youtube.com/watch?v=nyER7FO87Sk&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve&index=7) - [[BASE]] <br>
 
 **TOTVS Transmite**
 
