@@ -51,8 +51,8 @@
 [Importacao certificado digital Totvs taf - Opção 02](https://www.youtube.com/watch?v=iud-nInmaoM) - [[BASE]] <br>
 
 [TOTVS Backoffice (Linha Protheus) | TAF - Fiscal | Abertura](https://www.youtube.com/watch?v=dcai9miw-dE&list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) -[[BASE]] - OK<br>
-[TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) [[BASE]] <br>
-[TOTVS Backoffice (Linha Protheus) | TAF - Contábil | Abertura](https://www.youtube.com/watch?v=abtT_Dqdo54&list=PL22BuVvWohArZ_KjjCsje5W22cII0Jzxz) [[BASE]] <br>
+[TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) [[BASE]] - OK<br>
+[TOTVS Backoffice (Linha Protheus) | TAF - Contábil | Abertura](https://www.youtube.com/watch?v=abtT_Dqdo54&list=PL22BuVvWohArZ_KjjCsje5W22cII0Jzxz) [[BASE]] - ... <br>
 
 [Linha Protheus - TAF - eSocial - Como baixar o instalador do TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360033541434-RH-Linha-Protheus-TAF-eSocial-Como-baixar-o-instalador-do-TAF) <br>
 [TAF - eSocial - Instalação - INSTALADOR - Como instalar o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034116973-RH-Linha-Protheus-TAF-eSocial-Instala%C3%A7%C3%A3o-INSTALADOR-Como-instalar-o-TAF) <br>
