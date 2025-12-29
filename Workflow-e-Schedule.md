@@ -5,7 +5,6 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 **Workflow**
 
 [Doc Protheus WorkFlow](https://tdn.totvs.com.br/display/public/PROT/Workflow) <br>
-[Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
 [Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001550762-BI-Business-Intelligence-Workflow) - [[TOP]] <br>
 
 [Workflow no Protheus que a Barbie apaixonaria! Você sabe o que é Workflow no Protheus?](https://www.youtube.com/watch?v=_R-tyGLYycQ) <br>
@@ -31,6 +30,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Doc geral Schedule](https://tdn.totvs.com/pages/releaseview.action?pageId=271167961) <br>
 [Doc geral Smart Schedule](https://tdn.totvs.com/display/public/framework/Schedule+Protheus) <br>
 [Doc sessão OnStart](https://tdn.totvs.com/pages/viewpage.action?pageId=6064856) <br>
+[Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
 
 [Todas as tabelas](https://helperp.blogspot.com/2014/03/tabelas-xx-do-protheus.html) - Tabelas do Schedule - [[TOP]] <br>
 [Status tabela XX1](https://www.thewebscrolls.com/2025/10/filtrando-tskstatus-tabela-schdtsk.html) - [[TOP]] <br>
