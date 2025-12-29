@@ -13,6 +13,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Curso – Integração com eMails e Workflows](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) <br>
 [Ativar Logs de erros no SMTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19429764987159-RH-Linha-Protheus-Meu-RH-Como-evidenciar-nos-logs-os-elementos-de-disparo-de-e-mail) - [[TOP]] <br>
 [Configurando e testando um Workflow na pratica](https://www.youtube.com/watch?v=LosTVts2YO0) - [[BASE]] <br>
+[Workflow no Protheus que a Barbie apaixonaria](https://www.youtube.com/watch?v=_R-tyGLYycQ) <br>
 
 **Outros**
 
