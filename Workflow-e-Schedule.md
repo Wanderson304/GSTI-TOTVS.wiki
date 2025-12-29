@@ -23,6 +23,10 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Configurar E-mail/SMTP no Workflow - Configuração geral - Novo fluxo de compras](https://www.youtube.com/watch?v=_ksM0P2sZ-8) - [[BASE]] <br>
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
 [Status de e-nvio de e-mail no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058322574-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Campo-WFA-Tipo-do-Workflow) <br>
+[Customizar a tela de aprovação do Workflow via Link](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360019796551-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Customizar-a-tela-de-aprova%C3%A7%C3%A3o-do-Workflow-via-Link) <br>
+
+
+[Erro Workflow "Variable is not array - Tipe [U]"](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360055850553-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Erro-Workflow-Variable-is-not-array-Tipe-U) <br>
 
 ==========================================================================
 
