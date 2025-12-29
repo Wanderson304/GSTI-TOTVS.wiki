@@ -13,7 +13,6 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Curso – Integração com eMails e Workflows](https://terminaldeinformacao.com/2024/01/13/curso-integracao-com-emails-e-workflows/) <br>
 [Ativar Logs de erros no SMTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19429764987159-RH-Linha-Protheus-Meu-RH-Como-evidenciar-nos-logs-os-elementos-de-disparo-de-e-mail) - [[TOP]] <br>
 
-
 **Outros**
 
 [Configuração do ini WorKFlow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020911512-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Configura%C3%A7%C3%A3o-do-ini-WorKFlow) - [[Base]] <br>
@@ -22,6 +21,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Configurar E-mail/SMTP no Workflow - Configuração geral](https://www.youtube.com/watch?v=tk2OsZYNnyw) - [[BASE]] <br> 
 [Configurar E-mail/SMTP no Workflow - Configuração geral - Novo fluxo de compras](https://www.youtube.com/watch?v=_ksM0P2sZ-8) - [[BASE]] <br>
 [Descontinuação de Rotinas de Cotação de Compras](https://userfunction.com.br/sigacom/novo-fluxo-de-compras-no-protheus/) <br>
+[Status de e-nvio de e-mail no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058322574-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Campo-WFA-Tipo-do-Workflow) <br>
 
 ==========================================================================
 
