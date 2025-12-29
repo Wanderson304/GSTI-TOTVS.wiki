@@ -33,6 +33,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Ativar/Scheduler do Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/21005984545175-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Scheduler-do-Workflow) - [[TOP]] 
 
 [Erro Workflow "Variable is not array - Tipe [U]"](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360055850553-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Erro-Workflow-Variable-is-not-array-Tipe-U) <br>
+[Invalid function call : WFLAUNCHER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/12044301643287-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Invalid-function-call-WFLAUNCHER) <br>
 
 ==========================================================================
 
