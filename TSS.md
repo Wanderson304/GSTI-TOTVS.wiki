@@ -70,8 +70,9 @@
 
 [Base de Conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/18588678252311-TOTVS-Transmite) <br>
 
-[TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite? - Parte 1](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) - [[BASE]] - OK<br>
-[TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite? - Parte 2](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
+[Parte 1 - TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/25679386604183-Cross-Segmentos-TOTVS-Transmite-Como-preparar-o-TSS-release-2310-para-configura%C3%A7%C3%A3o-com-Transmite) - [[BASE]] - OK<br>
+[Parte 2 - TOTVS Transmite - Como preparar o TSS release 2310 para configuração com Transmite - ambiente dedicado/Exclusivo](https://www.youtube.com/watch?v=iXAogNXg-tk) <br>
+[Parte 3 - TOTVS Transmite - Como preparar o TSS release 2310/2024 para configuração com Transmite - ambiente compartilhado/T-Cloud](https://www.youtube.com/watch?v=iIwmLWouOT8) <br>
 
 [Primeiros Passos - Integração TSS x TOTVS Transmite](https://tdn.totvs.com/pages/viewpage.action?pageId=611000373) - [[BASE]] - OK<br>
 [How To | Veja como configurar o TOTVS Transmite](https://www.youtube.com/watch?v=iXAogNXg-tk) - [[BASE]] - OK<br>
@@ -129,8 +130,6 @@
 [TSS - Como enviar DANFE e XML por e-mail via TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043007793-Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-enviar-DANFE-e-XML-por-e-mail-via-TSS?source=search) <br>
 [TSS - Envio de e-mail do danfe gerado pelo erp (customização disponível via rdMake)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360041452974-Cross-Segmentos-Backoffice-Protheus-TSS-Envio-de-e-mail-do-danfe-gerado-pelo-erp-customiza%C3%A7%C3%A3o-dispon%C3%ADvel-via-rdMake) <br>
 [Distribuição de DANFE Protheus automática](https://tdn.totvs.com/pages/viewpage.action?pageId=498696242) <br>
-
-
 
 **Imagens**
 
