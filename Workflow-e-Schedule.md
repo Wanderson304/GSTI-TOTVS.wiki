@@ -17,6 +17,8 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 [Protheus 12 Configure o envio de Relatorios por E-mail](https://www.youtube.com/watch?v=0beg8MYm6ik) <br>
 [Configuração do ini WorKFlow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020911512-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Configura%C3%A7%C3%A3o-do-ini-WorKFlow) - [[Base]] <br>
+[ Linha Protheus - Configurar o SMTP para envio de relatórios por e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
+
 [Como configurar um Workflow via Link](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020999472-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-um-Workflow-via-Link) <br>
 [Configurar E-mail/SMTP no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4446748107159-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-para-uso-o-Workflow-via-Configurador) <br>
 [Configurar E-mail/SMTP no Workflow - Proxy](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
