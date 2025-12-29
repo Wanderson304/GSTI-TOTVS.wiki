@@ -20,6 +20,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [ Linha Protheus - Configurar o SMTP para envio de relatórios por e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
 
 [Como configurar um Workflow via Link](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020999472-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-um-Workflow-via-Link) <br>
+[Configuração do Office 365 ao WorkFlow - Office365](https://tdn.totvs.com/pages/releaseview.action?pageId=271862893) <br>
 [Configurar E-mail/SMTP no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4446748107159-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Como-configurar-para-uso-o-Workflow-via-Configurador) <br>
 [Configurar E-mail/SMTP no Workflow - Proxy](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
 [Configurar E-mail/SMTP no Workflow - Configuração geral](https://www.youtube.com/watch?v=tk2OsZYNnyw) - [[BASE]] <br> 
