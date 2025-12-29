@@ -30,6 +30,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Status de e-nvio de e-mail no Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360058322574-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Campo-WFA-Tipo-do-Workflow) <br>
 [Customizar a tela de aprovação do Workflow via Link](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360019796551-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Customizar-a-tela-de-aprova%C3%A7%C3%A3o-do-Workflow-via-Link) <br>
 [v](https://centraldeatendimento.totvs.com/hc/pt-br/articles/20702050116247-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Arquivos-gerados-pelo-Workflow) <br>
+[Ativar/Scheduler do Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/21005984545175-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Scheduler-do-Workflow) - [[TOP]] 
 
 [Erro Workflow "Variable is not array - Tipe [U]"](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360055850553-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Erro-Workflow-Variable-is-not-array-Tipe-U) <br>
 
