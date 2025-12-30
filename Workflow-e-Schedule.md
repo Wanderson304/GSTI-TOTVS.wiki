@@ -46,6 +46,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Doc sessão OnStart](https://tdn.totvs.com/pages/viewpage.action?pageId=6064856) <br>
 [Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
 
+[1º Schedule no Protheus](https://www.youtube.com/watch?v=VhTaFSe38NY) - [[BASE]] - OK  <br>
 [Todas as tabelas](https://helperp.blogspot.com/2014/03/tabelas-xx-do-protheus.html) - Tabelas do Schedule - [[TOP]] <br>
 [Status tabela XX1](https://www.thewebscrolls.com/2025/10/filtrando-tskstatus-tabela-schdtsk.html) - [[TOP]] <br>
 [Criando um agendamento que gera PDF com gráfico e manda eMail (Aula 16 Curso de Jobs no Protheus)](https://www.youtube.com/watch?v=0-FiBNJYIrI) <br>
@@ -53,8 +54,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Minhas primeiras impressões sobre o Smart Schedule do Protheus](https://www.youtube.com/watch?v=NSHIgFAHa3o) - OK <br>
 [Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) - [[TOP]] - OK <br>
 [Como configurar Schedule no Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/como-configurar-schedule-no-protheus/) - OK<br>
-[1º Schedule no Protheus](https://www.youtube.com/watch?v=VhTaFSe38NY) - ... <br>
-[Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/)<br>
+[Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) - ... <br>
 
 
 [Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
