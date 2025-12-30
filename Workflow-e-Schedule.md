@@ -54,7 +54,7 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) - [[TOP]] - OK <br>
 [Como configurar Schedule no Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/como-configurar-schedule-no-protheus/) - OK<br>
 [1º Schedule no Protheus](https://www.youtube.com/watch?v=VhTaFSe38NY) - ... <br>
-[Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) - <br>
+[Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/)<br>
 
 
 [Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
