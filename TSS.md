@@ -47,7 +47,7 @@
 [How To | Configurando Grupo de Eventos](https://www.youtube.com/watch?v=CTwWFpxLIJo) OK <br>
 [How To | Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) - OK <br>
 
-[TAF do Futuro - Protheus - TOTVS](https://www.youtube.com/watch?v=dSt68rGMCyM) <br>
+[TAF do Futuro - Protheus - TOTVS](https://www.youtube.com/watch?v=dSt68rGMCyM) - [[BASE]] <br>
 [Doc TAF - eSocial - Como Efetuar Preparação do Certificado Digital e Configurá-lo no TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034159554-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-TSS-Certificado-Digital-A1-Como-Efetuar-Prepara%C3%A7%C3%A3o-do-Certificado-Digital-e-Configur%C3%A1-lo-no-TAF) - [[BASE]]  <br>
 [Importacao certificado digital Totvs taf - Opção 01](https://www.youtube.com/watch?v=rSpb47FO25g) - [[BASE]] <br>
 [Importacao certificado digital Totvs taf - Opção 02](https://www.youtube.com/watch?v=iud-nInmaoM) - [[BASE]] <br>
