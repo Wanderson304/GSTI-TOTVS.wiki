@@ -67,6 +67,7 @@
 [TOTVS Backoffice (Linha Protheus) | REINF | Extrator Fiscal](https://www.youtube.com/watch?v=nyER7FO87Sk&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve&index=7) - [[BASE]] <br>
 [REINF 2.1.2 Bloco 40 no Protheus da TOTVS: Passo a Passo e Novidades](https://www.youtube.com/watch?v=bKDi4t8n-F0) <br>
 [Webinar | MP - Tira Dúvidas Processo EFD REINF](https://www.youtube.com/watch?v=weW6MBcmGIY) <br>
+[TAF - eSocial - Configurações - Como acessar o complemento cadastral](TAF - eSocial - Configurações - Como acessar o complemento cadastral) - [[BASE]]<br>
 
 **TOTVS Transmite**
 
