@@ -31,6 +31,9 @@
 
 **TAF**
 
+[Doc eSocial versão S-1.1 Beta - Tabelas](https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/leiautes-esocial-v-1-1-beta/tabelas.html) <br>
+[Doc Eventos do eSocial: lista completa e atualizada](https://blog.tecnospeed.com.br/eventos-do-esocial-lista-completa/) <br>
+
 [Doc TAF Geral](https://tdn.totvs.com/pages/releaseview.action?pageId=528452003) - [[BASE]] <br>
 [Doc Instalador do TAF - Processo Completo](https://tdn.totvs.com/display/TAF/Instalador+do+TAF+-+Processo+Completo) - [[TOP]] <br>
 [Doc Automação Fiscal - Geral](https://centraldeatendimento.totvs.com/hc/pt-br/sections/1500001533341-Automa%C3%A7%C3%A3o-Fiscal) <br>
