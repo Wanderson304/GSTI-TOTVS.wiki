@@ -37,8 +37,6 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 
 [Erro Workflow "Variable is not array - Tipe [U]"](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360055850553-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Erro-Workflow-Variable-is-not-array-Tipe-U) <br>
 [Invalid function call : WFLAUNCHER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/12044301643287-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Invalid-function-call-WFLAUNCHER) <br>
-[Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) <br>
-[Job para Cancelamento de NFe e/ou NFSe, Evite Retrabalhos!](https://www.youtube.com/watch?v=zARO4QeHbp4) <br>
 
 ==========================================================================
 
@@ -73,6 +71,9 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [How To | SIGAFIN - FINA713 - Configuração do Job](https://www.youtube.com/watch?v=OIRUMDfMtSY) <br>
 [Configurando os Jobs via .INI](https://docs.appfacile.com.br/xmle/instalacao/configura-jobs/) <br>
 [Como agendar rotinas para executar automaticamente no Protheus](https://terminaldeinformacao.com/2022/08/17/como-agendar-rotinas-para-executar-automaticamente-no-protheus/) <br>
+[Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) <br>
+[Job para Cancelamento de NFe e/ou NFSe, Evite Retrabalhos!](https://www.youtube.com/watch?v=zARO4QeHbp4) <br>
+[Job Atualização de Taxas Bacen](https://www.youtube.com/watch?v=Vf-Nm2OMU9o) <br>
 
 **Outros**
 
