@@ -9,4 +9,4 @@ Associado a [Portais](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Portais) <
 [O Protocolo HTTP – Parte 04](https://siga0984.wordpress.com/2021/01/25/o-protocolo-http-parte-04/) <br>
 [O Protocolo HTTP – Parte 05](https://siga0984.wordpress.com/2021/01/30/o-protocolo-http-parte-05/) <br>
 [O Protocolo HTTP – Parte 06](https://siga0984.wordpress.com/2021/11/27/o-protocolo-http-parte-06/) <br>
-[Protheus WebApp com Configuração HTTPS e Certificado SSL PASSO A PASSO](https://www.youtube.com/watch?v=6YwC_paYWLg) <br>
+[Protheus WebApp com Configuração HTTPS e Certificado SSL PASSO A PASSO](https://www.youtube.com/watch?v=6YwC_paYWLg) - [[BASE]] <br>
