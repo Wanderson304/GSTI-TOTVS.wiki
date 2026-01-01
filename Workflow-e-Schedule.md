@@ -33,9 +33,12 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 [v](https://centraldeatendimento.totvs.com/hc/pt-br/articles/20702050116247-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Arquivos-gerados-pelo-Workflow) <br>
 [Ativar/Scheduler do Workflow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/21005984545175-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Scheduler-do-Workflow) - [[TOP]]  <br>
 [Automatizar a limpeza dos WF já finalizados nas pastas "inbox", "outbox" e "sent" ](https://centraldeatendimento.totvs.com/hc/pt-br/articles/18705483812887-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Fun%C3%A7%C3%A3o-WFCLEANUP) <br>
+[How To | Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
 
 [Erro Workflow "Variable is not array - Tipe [U]"](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360055850553-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Erro-Workflow-Variable-is-not-array-Tipe-U) <br>
 [Invalid function call : WFLAUNCHER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/12044301643287-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Invalid-function-call-WFLAUNCHER) <br>
+[Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) <br>
+[Job para Cancelamento de NFe e/ou NFSe, Evite Retrabalhos!](https://www.youtube.com/watch?v=zARO4QeHbp4) <br>
 
 ==========================================================================
 
