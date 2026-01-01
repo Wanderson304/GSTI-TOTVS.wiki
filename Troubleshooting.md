@@ -30,6 +30,8 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 
 **Outros**
 
+[Estrutura do Error.log](https://unit.edusense.app/#/player/228?lesson_id=1943) <br>
+
 Para abrir a Central de Diagnóstico no Protheus <br>
 _pressione a combinação de teclas Shift + F6_
 
