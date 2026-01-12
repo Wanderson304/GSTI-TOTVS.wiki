@@ -28,6 +28,8 @@
 [Tabelas TSS - SPED](https://mundoadvpl.blogspot.com/2014/07/tabelas-tss-sped.html) - OK <br>
 [Tabelas TSS (SPED) Protheus](https://mastersiga.tomticket.com/kb/framework-202105310247/tabelas-tss-sped-protheus) - OK <br>
 [Error - TOPCONN - No connection: -2 - NO_CONNECTION]() - erro se referi ao Appserver destualizado - OK <br>
+[TSS - Para que serve o TSS OFFLINE ?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360062042954-Cross-Segmentos-Backoffice-Protheus-TSS-Classifica%C3%A7%C3%A3o-dos-servi%C3%A7os-do-tss-offline) <br>
+[TSS - Instalação TSS OFFLINE](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23538725442583-Cross-Segmentos-Backoffice-Protheus-TSS-Instala%C3%A7%C3%A3o-TSS-OFFLINE) <br>
 
 **TAF**
 
