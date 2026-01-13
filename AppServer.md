@@ -3,8 +3,8 @@
 Associado a [Windows Server / gerenciar Serviços](https://github.com/Wanderson304/Windows-Server/wiki/Gerenciar-Servi%C3%A7os) <br>
 
 [Doc Application Server](https://tdn.totvs.com/display/tec/Application+Server) - OK <br>
-[Doc AppServer resumida](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001996172-AppServer) - ... <br>
-[Doc Framework - AppsSrver](https://tdn.totvs.com/pages/viewpage.action?pageId=271169380) - [[BASE]] <br>
+[Doc AppServer resumida](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360001996172-AppServer) - OK <br>
+[Doc Framework - AppsSrver](https://tdn.totvs.com/pages/viewpage.action?pageId=271169380) - [[BASE]] - ... <br>
 [Doc Seção SSLConfigure](https://tdn.totvs.com/pages/viewpage.action?pageId=6064865) <br>
 [Application Server - Command Line](https://tdn.totvs.com/display/tec/Application+Server+-+Command+Line) <br>
 
