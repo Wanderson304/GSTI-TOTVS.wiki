@@ -6,6 +6,7 @@
 [LogClient](https://tdn.totvs.com/pages/viewpage.action?pageId=203756751) <br>
 [LockServer](https://tdn.totvs.com/pages/viewpage.action?pageId=6064850) <br>
 
-**Outros**
+**Outros** <br>
+
 [Como configurar um servidor de locks em ambiente balanceado](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360022537271-TEC-APPSERVER-Como-configurar-um-servidor-de-locks-em-ambiente-balanceado) <br>
 
