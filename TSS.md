@@ -31,6 +31,7 @@
 [Error - TOPCONN - No connection: -2 - NO_CONNECTION]() - erro se referi ao Appserver destualizado - OK <br>
 [TSS - Para que serve o TSS OFFLINE ?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360062042954-Cross-Segmentos-Backoffice-Protheus-TSS-Classifica%C3%A7%C3%A3o-dos-servi%C3%A7os-do-tss-offline) <br>
 [TSS - Instalação TSS OFFLINE](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23538725442583-Cross-Segmentos-Backoffice-Protheus-TSS-Instala%C3%A7%C3%A3o-TSS-OFFLINE) <br>
+[Como enviar DANFE e XML por e-mail via TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360043007793-Cross-Segmentos-Backoffice-Protheus-Doc-Eletr%C3%B4nicos-Como-enviar-DANFE-e-XML-por-e-mail-via-TSS) <br>
 
 **TAF**
 
