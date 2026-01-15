@@ -33,4 +33,4 @@
 [Diagnóstico de Dicionários](https://userfunction.com.br/produtividade/novidade-protheus-diagnostico-de-dicionarios/) <br>
 [A importância do atributo X2_UNICO](https://www.youtube.com/watch?v=UbyIAY7mw6s&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=11) <br>
 [Como inserir chave única numa tabela customizada do Protheus que já possui dados](https://www.youtube.com/watch?v=s6rMT2TckiI&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=11) <br>
-[Configurador Protheus: Compartilhamento de tabelas](https://www.youtube.com/watch?v=vsKTbRoxNuc&list=PLH-kxDidTnSEYKwehYk0oeGnHObVM8OMA&index=6) <br>
+[Configurador Protheus: Compartilhamento de tabelas](https://www.youtube.com/watch?v=vsKTbRoxNuc&list=PLH-kxDidTnSEYKwehYk0oeGnHObVM8OMA&index=6) - [[BASE]] <br>
