@@ -16,7 +16,7 @@
 **Outros**
 
 [COMO ABRIR E FECHAR UMA TABELA NO APSDU](https://www.youtube.com/watch?v=fvZLykbrofo) - [[TOP]] <br>
-[Como copiar dados via APSDU](https://www.youtube.com/watch?v=AgRT1uUvWV4) <br>
+[Como copiar e exportar dados via APSDU](https://www.youtube.com/watch?v=AgRT1uUvWV4) <br>
 [Como Substituir(Replicar) Dados em Registros Com a Ferramenta APSDU do TOTVS Protheus](https://www.youtube.com/watch?v=MvBBkIBY64E) - [[TOP]] <br>
 [Como Substituir(Replicar) Dados do Tipo de Dado Data no APSDU](https://protheusadvpl.com.br/como-substituirreplicar-dados-do-tipo-de-dado-data-no-apsdu/#google_vignette) <br>
 [Dropar e Realizar Backup de Tabela usando o APSDU](https://www.youtube.com/watch?v=s6rMT2TckiI&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=18) <br>
