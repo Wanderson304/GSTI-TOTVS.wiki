@@ -15,7 +15,7 @@
 **Oracle SQL**
 
 [Banco de dados Oracle para ERP TOTVS Protheus: Tutorial completo!!](https://www.youtube.com/watch?v=RHn3KuP8EEc) <br>
-[????]() <br>
+[Configurar Fonte de Dados (OCI) (Windows)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360016077371-Framework-Linha-Protheus-Configurar-Fonte-de-Dados-OCI-Windows) <br>
 
 **PostgeSQL**
 
