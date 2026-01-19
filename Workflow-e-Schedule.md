@@ -80,6 +80,6 @@ Associado a [Gatilhos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Gatilhos)
 Tabelas no APSDU do schedule XX0, XX1, XX9, XXA e SXH (Tbl de eventos) <br>
 Tabelas no APSDU do smartschedule SCHDTSK - Exibe o histórico de Execuções <br>
 [TOTVS Backoffice Linha Protheus - GoodData/Fast Analytics - Como configurar o Agendador de Tarefas do Windows para executar o Agent](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360053134154-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-GoodData-Fast-Analytics-Como-configurar-o-Agendador-de-Tarefas-do-Windows-para-executar-o-Agent) <br>
-[RpcSetEnv](https://tdn.totvs.com/display/framework/RpcSetEnv) <br>
+[RpcSetEnv](https://tdn.totvs.com/display/framework/RpcSetEnv) - Usado para criar jobs em ADVPL <br>
 
 
