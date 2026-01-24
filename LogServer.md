@@ -1,5 +1,7 @@
 **LogServer**
 
+Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-Monitoramento) <br>
+
 [Doc LogServer](https://tdn.totvs.com/display/tec/Log+Management) <br>
 
 [Como configurar um servidor de logs](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360021047812-TEC-APPSERVER-Como-configurar-um-servidor-de-logs) <br>
