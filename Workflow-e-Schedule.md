@@ -58,7 +58,7 @@ Tabelas no APSDU do Workflow SX2 (Tabela de eventos)
 [Schedule, como configurar rotinas agendadas no Protheus](https://www.youtube.com/watch?v=PUsRpLkXKaI) - [[TOP]] - OK <br>
 [Como configurar Schedule no Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/como-configurar-schedule-no-protheus/) - OK<br>
 [Curso – Jobs e Agendamentos automáticos no Protheus](https://terminaldeinformacao.com/2023/06/01/curso-jobs-e-agendamentos-automaticos-no-protheus/) - Aula 14 - ... <br>
-
+[Fazendo o agendamento pelo Windows](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/BOnjlVZbOR?access_source=hub_home_product_card) - [[TOP]] <br>
 
 [Schedule para transmissão de eventos](https://www.youtube.com/watch?v=o6UiRyUp8yM) <br>
 [TAF - eSocial - Configuração - Como configurar o TAF para transmitir eventos automaticamente (Schedule) para o eSocial](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23472097356439-RH-Linha-Protheus-TAF-eSocial-Configura%C3%A7%C3%A3o-Como-configurar-o-TAF-para-transmitir-eventos-automaticamente-Schedule-para-o-eSocial) <br>
