@@ -3,6 +3,7 @@
 Associado a [Erros cronológicos](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Erros-cronol%C3%B3gicos) <br>
 Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Performance) <br>
 Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-Monitoramento) <br>
+Assocoado a [LogServer](https://github.com/Wanderson304/GSTI-TOTVS/wiki/LogServer) <br>
 
 [Como abrir a Central de Diagnóstico](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024518391-Cross-Segmentos-Linha-Protheus-Como-gerar-arquivo-com-a-data-de-todos-os-fontes-do-RPO) <br>
 [Base de Conhecimento I](https://help.totvs.com/?productLine=PROTHEUS&idSegment=5&version=12_1_221&module=Configurador&codModule=SIGACFG&country=BRA&lang=pt&serie=T) <br>
