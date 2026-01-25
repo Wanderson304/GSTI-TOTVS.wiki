@@ -5,11 +5,10 @@ Associado a [Workflow e Schedule](https://github.com/Wanderson304/GSTI-TOTVS/wik
 [Doc Gatilhos](https://tdn.totvs.com/pages/viewpage.action?pageId=312157626) <br>
 [Doc SX7 - Gatilhos de Campos](https://tdn.totvs.com/display/framework/SX7+-+Gatilhos+de+Campos) <br>
 
-[Gatilhos no Protheus, o arquivo SX7!](https://www.youtube.com/watch?v=0NIFGuYYEfk&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=18) <br>
+[Gatilhos no Protheus, o arquivo SX7!](https://www.youtube.com/watch?v=0NIFGuYYEfk) - [[BASE]] <br>
 [CRIANDO GATILHOS NO TOTVS PROTHEUS](https://www.youtube.com/watch?v=-SS7FUH-jAQ) <br>
 [Como criar gatilhos no Protheus](https://terminaldeinformacao.com/2021/07/08/como-criar-gatilhos-no-protheus/) <br>
 [Como Criar Gatilhos no TOTVS Protheus?](https://www.youtube.com/watch?v=w-iPBQ0-MoQ) <br>
-
 
 **Outros**
 
