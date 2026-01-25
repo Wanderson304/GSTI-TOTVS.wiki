@@ -9,8 +9,8 @@
 
 [Dicionário de Dados parte I](https://unit.edusense.app/#/player/1180?lesson_id=4332) - OK <br> 
 [Dicionário de Dados parte II](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29786694#overview) - OK <br>
-[Dicionário de dados Protheus](https://medium.com/@fabricioereche/dicionario-de-dados-protheus-c28187f091a0) - ... <br>
-[Dicionário de Dados](https://www.youtube.com/watch?v=wblC0e2Mu0o&list=PLxc8RRHPfc_eFxDEoNiblMk5V1MM7Saxw) <br>
+[Dicionário de dados Protheus](https://medium.com/@fabricioereche/dicionario-de-dados-protheus-c28187f091a0) - OK <br>
+[Dicionário de Dados](https://www.youtube.com/watch?v=wblC0e2Mu0o&list=PLxc8RRHPfc_eFxDEoNiblMk5V1MM7Saxw) - <br>
 [Principais Tabelas do Protheus SYS_COMPANY, SYS_USR, SYS_GRP_GROUP após migração para o Banco de Dados SQL Server](https://academiaproerp.com/principais-tabelas-do-protheus-sys_company-sys_usr-sys_grp_group-apos-migracao-para-o-banco-de-dados-sql-server/#:~:text=Exemplo%20de%20Consulta:,-Para%20listar%20todos&text=WHERE%20USR_STATUS%20=%20'A';,%2C%20nomes%20e%20e%2Dmails.) <br>
 [As principais tabelas do Protheus, obrigatório saber!](https://www.youtube.com/watch?v=UqJy3R9rsf0&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=7) <br>
 [Entendendo o SX5 – Tabelas Genéricas do Protheus](https://sempreju.com.br/entendendo-o-sx5-tabelas-genericas-do-protheus/#google_vignette) <br>
