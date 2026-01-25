@@ -4,7 +4,7 @@
 [Doc Dicionário de Dados - Referência](https://tdn.totvs.com/pages/releaseview.action?pageId=384571374) <br>
 
 [Quer saber como funciona o relacionamento das tabelas do Protheus? Sabia que ele não usa pelo Banco?](https://www.youtube.com/watch?v=boIVe6X9uqM) - OK <br>
-[Desvendando a Estrutura do Dicionário de Dados Protheus](https://www.youtube.com/watch?v=RhmvK020LJQ) - OK <br>
+[Desvendando a Estrutura do Dicionário de Dados Protheus](https://www.youtube.com/watch?v=RhmvK020LJQ) [[BASE]] - OK <br>
 
 
 [Dicionário de Dados parte I](https://unit.edusense.app/#/player/1180?lesson_id=4332) <br> 
