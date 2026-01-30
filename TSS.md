@@ -114,7 +114,7 @@
 
 **Outros**
 
-[Qual a melhor maneira de Identificar um banco de TSS de um banco de TAF](https://chatgpt.com/share/697c5c3b-0a2c-8001-b85c-0565073f23b1) - [[BASE]] <br>
+[Resumo TSS e TAF](https://chatgpt.com/share/697c5c3b-0a2c-8001-b85c-0565073f23b1) <br>
 [Explicação TSS, TAF R Trasmite](https://chatgpt.com/share/68e1a961-47bc-8001-9d69-74337a959360) <br> 
 [TSS - Como aplicar patch no TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/24560205471383-Cross-Segmentos-TSS-Transmiss%C3%A3o-de-Documentos-Eletr%C3%B4nicos-Como-aplicar-patch-no-TSS) - [[BASE]] <br>
 [TSS - Instalação TSS OFFLINE - Parte 1](https://centraldeatendimento.totvs.com/hc/pt-br/articles/23538725442583-Cross-Segmentos-Backoffice-Protheus-TSS-Instala%C3%A7%C3%A3o-TSS-OFFLINE) <br>
