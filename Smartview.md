@@ -1,5 +1,7 @@
 **SmartView**
 
+Associado a [Relatórios](https://github.com/Wanderson304/TOTVS-ADVPL/wiki/Relat%C3%B3rios) <br>
+
 [Doc SmartView](https://tdn.totvs.com/display/public/framework/Smart+View+no+Protheus) <br> 
 [Doc Referencias SmartView](https://tdn.totvs.com/pages/viewpage.action?pageId=774621419) <br>
 [Framework | SmartView](https://tdn.totvs.com/display/framework/Framework+%7C+SmartView) <br>
