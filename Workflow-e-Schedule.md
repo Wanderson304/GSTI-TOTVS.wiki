@@ -16,6 +16,7 @@ Tabelas no APSDU do Workflow SX2 (Tabela de eventos)
 [Ativar Logs de erros no SMTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19429764987159-RH-Linha-Protheus-Meu-RH-Como-evidenciar-nos-logs-os-elementos-de-disparo-de-e-mail) - [[TOP]] <br>
 [Configurando e testando um Workflow na pratica](https://www.youtube.com/watch?v=LosTVts2YO0) - [[BASE]] <br>
 [Workflow no Protheus que a Barbie apaixonaria](https://www.youtube.com/watch?v=_R-tyGLYycQ) <br>
+[Curso WorkFlow e Integração](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/o4ER8GWjez) <br>
 
 **Outros**
 
