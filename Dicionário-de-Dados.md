@@ -27,6 +27,12 @@
 [Crie Consultas de forma fácil no TOTVS Protheus - Genérico Relacional - Módulo Financeiro](https://www.youtube.com/watch?v=MOrsufKBAYI) <br>
 [Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) - [[TOP]] <br>
 
+**Tabelas**
+
+[Como Criar Tabelas no TOTVS - Parte 1](https://www.youtube.com/watch?v=5D9RDZyS5wA&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=42) <br>
+[Como Criar Tabelas no TOTVS - Parte 2](https://www.youtube.com/watch?v=1vzfmkrjKDU&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=40) <br>
+[Como Criar Tabelas no TOTVS - Parte 3 - Tabela Genérica](https://www.youtube.com/watch?v=EMdF2KKt1o0&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=43) <br>
+
 **Outros**
 
 [Diagnóstico de Dicionários](https://userfunction.com.br/produtividade/novidade-protheus-diagnostico-de-dicionarios/) <br>
