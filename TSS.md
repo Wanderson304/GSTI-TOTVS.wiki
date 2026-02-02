@@ -75,6 +75,7 @@
 [REINF 2.1.2 Bloco 40 no Protheus da TOTVS: Passo a Passo e Novidades](https://www.youtube.com/watch?v=bKDi4t8n-F0) <br>
 [Webinar | MP - Tira Dúvidas Processo EFD REINF](https://www.youtube.com/watch?v=weW6MBcmGIY) <br>
 [TAF - eSocial - Configurações - Como acessar o complemento cadastral](https://www.youtube.com/watch?v=uCITYtRI_Rk) - [[BASE]]<br>
+[TAF do Futuro - Protheus - TOTVS](https://www.youtube.com/watch?v=dSt68rGMCyM) - [[BASE]] 
 
 **TOTVS Transmite**
 
