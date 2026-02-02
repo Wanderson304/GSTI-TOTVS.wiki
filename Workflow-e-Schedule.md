@@ -20,6 +20,7 @@ Tabelas no APSDU do Workflow SX2 (Tabela de eventos)
 
 **Outros**
 
+[Como Configurar Envio de Relatório por E-mail no TOTVS Protheus](https://www.youtube.com/watch?v=9aJZK6JC2fU&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=41) <br>
 [Protheus 12 Configure o envio de Relatorios por E-mail](https://www.youtube.com/watch?v=0beg8MYm6ik) <br>
 [Configuração do ini WorKFlow](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360020911512-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-BI-Configura%C3%A7%C3%A3o-do-ini-WorKFlow) - [[Base]] <br>
 [ Linha Protheus - Configurar o SMTP para envio de relatórios por e-mail](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360025393071-Framework-Linha-Protheus-Configurar-o-SMTP-para-envio-de-relat%C3%B3rios-por-e-mail) <br>
