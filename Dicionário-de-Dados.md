@@ -21,6 +21,7 @@
 
 **Consultas Padrão**
 
+[Como Criar Consulta Padrão(SXB) com Tabela Genérica(SX5) no TOTVS Protheus](https://www.youtube.com/watch?v=EMdF2KKt1o0&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=43) <br>
 [CRIANDO CONSULTA PADRÃO | TOTVS PROTHEUS](https://www.youtube.com/watch?v=HrziBrVCr4Y) <br>
 [Consulta padrão X Tabelas genéricas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026975212-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Consulta-padr%C3%A3o-X-Tabelas-gen%C3%A9ricas) <br>
 [Criar consulta padrão Protheus](http://www.fbsolutions.com.br/erp-totvs-protheus/criar-consulta-padrao-protheus/) <br>
