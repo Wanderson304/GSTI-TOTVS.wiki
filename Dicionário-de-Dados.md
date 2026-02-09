@@ -6,7 +6,6 @@
 [Quer saber como funciona o relacionamento das tabelas do Protheus? Sabia que ele não usa pelo Banco?](https://www.youtube.com/watch?v=boIVe6X9uqM) - OK <br>
 [Desvendando a Estrutura do Dicionário de Dados Protheus](https://www.youtube.com/watch?v=RhmvK020LJQ) [[BASE]] - OK <br>
 
-
 [Dicionário de Dados parte I](https://unit.edusense.app/#/player/1180?lesson_id=4332) - OK <br> 
 [Dicionário de Dados parte II](https://www.udemy.com/course/protheus-12-arquitetura-e-instalacao-na-pratica/learn/lecture/29786694#overview) - OK <br>
 [Dicionário de dados Protheus](https://medium.com/@fabricioereche/dicionario-de-dados-protheus-c28187f091a0) - OK <br>
@@ -21,6 +20,7 @@
 
 **Tabelas Internas do Protheus**
 
+[Conheça as mudanças de tabelas no Protheus Lobo Guará](https://terminaldeinformacao.com/2019/08/06/conheca-as-mudancas-de-tabelas-no-protheus-lobo-guara/) - Artigo de 2019 mas ajuda bastante a entender as tabelas internas do Protheus <br>
 
 **Consultas Padrão**
 
