@@ -18,6 +18,7 @@
 [Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) <br>
 [Tabela SX6, como criar e usar parâmetros do Protheus](https://www.youtube.com/watch?v=fTaeX4gGlZA&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=17) - [[BASE]] <br>
 [Quais são as Tabelas do Protheus?](https://academiaproerp.com/quais-sao-as-tabelas-do-protheus/) - [[TOP]] <br>
+[Conheça as mudanças de tabelas no Protheus Lobo Guará](https://terminaldeinformacao.com/2019/08/06/conheca-as-mudancas-de-tabelas-no-protheus-lobo-guara/) - Artigo de 2019 mas ajuda bastante a entender as tabelas internas do Protheus <br>
 
 **Consultas Padrão**
 
