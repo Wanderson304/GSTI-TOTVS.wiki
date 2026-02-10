@@ -65,7 +65,7 @@
 
 [Linha Protheus - TAF - eSocial - Como baixar o instalador do TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360033541434-RH-Linha-Protheus-TAF-eSocial-Como-baixar-o-instalador-do-TAF) <br>
 [TAF - eSocial - Instalação - INSTALADOR - Como instalar o TAF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360034116973-RH-Linha-Protheus-TAF-eSocial-Instala%C3%A7%C3%A3o-INSTALADOR-Como-instalar-o-TAF) <br>
-[Instalação do TAF - Bruno barbosa](https://www.youtube.com/watch?v=SGVwerI9w2I&list=PLbUic_lfGxD05z2wn1M22_Gsk1kqQVQCb) <br>
+[Instalação do TAF - Bruno barbosa](https://www.youtube.com/watch?v=SGVwerI9w2I&list=PLbUic_lfGxD05z2wn1M22_Gsk1kqQVQCb)  Aula 02 - ... <br>
 [TOTVS Backoffice - Linha Protheus | TAF](https://www.youtube.com/playlist?list=PL22BuVvWohArcThKr0x6loNHoKM6EHtJa) <br>
 [TOTVS Backoffice (Linha Protheus) | REINF | Abertura](https://www.youtube.com/watch?v=xViALdGGupM&list=PL22BuVvWohArG5xJC2Hzspe1d0dxg9kve) <br>
 [Carga de Dados no módulo TAF no Protheus](https://www.youtube.com/watch?v=fs6p5mEMZiQ) <br>
