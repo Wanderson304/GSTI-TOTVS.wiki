@@ -14,4 +14,5 @@ Associado a [Gestão de Licenças](https://github.com/Wanderson304/GSTI-TOTVS/wi
 **Outros**
 
 [SpecialKey](https://tdn.totvs.com/display/public/framework/SpecialKey) - [[BASE]] <br>
+[Emitir alerta ao identificar SpecialKeys distintos no mesmo Protheus Data](https://tdn.totvs.com/display/framework/DFRM1-38351+DT+Emitir+alerta+ao+identificar+SpecialKeys+distintos+no+mesmo+Protheus+Data) - [[BASE] <br>
 [Códigos de erro](https://tdn.totvs.com/pages/viewpage.action?pageId=150635438) <br>
