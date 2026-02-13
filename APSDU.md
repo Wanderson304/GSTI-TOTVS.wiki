@@ -1,6 +1,7 @@
 **APSDU**
 
 [Doc APSDU]() <br>
+[DOC APSDU - Backup, Drop e Append de tabela](https://tdn.totvs.com/display/framework/APSDU+-+Backup%2C+Drop+e+Append+de+tabela) <br>
 
 É uma ferramenta de gerenciamento de base de dados para o TOTVS Protheus, tanto para tabelas em arquivos DBF/CTREE/BTRIEVE quanto para tabelas na base de dados SQL.
 
