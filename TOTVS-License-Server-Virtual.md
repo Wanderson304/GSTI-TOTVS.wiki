@@ -13,5 +13,5 @@ Associado a [Gestão de Licenças](https://github.com/Wanderson304/GSTI-TOTVS/wi
 
 **Outros**
 
-[SpecialKey](https://tdn.totvs.com/display/public/framework/SpecialKey) <br>
+[SpecialKey](https://tdn.totvs.com/display/public/framework/SpecialKey) - [[BASE]] <br>
 [Códigos de erro](https://tdn.totvs.com/pages/viewpage.action?pageId=150635438) <br>
