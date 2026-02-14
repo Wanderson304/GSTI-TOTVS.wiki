@@ -51,6 +51,7 @@ Tabelas no APSDU do Workflow SX2 (Tabela de eventos)
 [Doc sessão OnStart](https://tdn.totvs.com/pages/viewpage.action?pageId=6064856) <br>
 [Doc Linha Protheus - AppServer dedicado para o Schedule](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360029081192-Framework-Linha-Protheus-AppServer-dedicado-para-o-Schedule) - [[TOP]] <br>
 
+[Agendamentos TOTVS Protheus 11](https://www.youtube.com/watch?v=iF2C3rzuHXQ) <br>
 [1º Schedule no Protheus](https://www.youtube.com/watch?v=VhTaFSe38NY) - [[BASE]] - OK  <br>
 [Todas as tabelas](https://helperp.blogspot.com/2014/03/tabelas-xx-do-protheus.html) - Tabelas do Schedule - [[TOP]] <br>
 [Status tabela XX1](https://www.thewebscrolls.com/2025/10/filtrando-tskstatus-tabela-schdtsk.html) - [[TOP]] <br>
