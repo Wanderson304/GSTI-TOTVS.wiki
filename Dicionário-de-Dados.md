@@ -14,7 +14,7 @@
 [SX3 TABELAS - Dicionário de Dados Protheus](https://www.youtube.com/watch?v=UlAihv2Phso&list=PLxc8RRHPfc_eFxDEoNiblMk5V1MM7Saxw&index=8) - OK <br>
 [Entendendo o SX5 – Tabelas Genéricas do Protheus](https://sempreju.com.br/entendendo-o-sx5-tabelas-genericas-do-protheus/#google_vignette) - OK <br>
 [Arquivo SXA, pastas cadastrais](https://www.youtube.com/watch?v=Sp071P0DtRQ&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=14) - OK <br>
-[Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) - ... <br>
+[Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) - OK <br>
 [Tabela SX6, como criar e usar parâmetros do Protheus](https://www.youtube.com/watch?v=fTaeX4gGlZA&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=17) - [[BASE]] <br>
 [Quais são as Tabelas do Protheus?](https://academiaproerp.com/quais-sao-as-tabelas-do-protheus/) - [[TOP]] <br>
 
