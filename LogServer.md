@@ -12,6 +12,7 @@ Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-
 
 **Outros** <br>
 
+[Ativando e Consultando Log de Alteração de Tabelas, Parâmetros e Usuários](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/V7yJEnVmOJ?access_source=hub_home_product_card) <br>
 [Consultando esses antigos logs através da CFGX025](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/a4RJL2GL4n?access_source=hub_home_product_card) - [[BASE]] <br>
 [Como configurar um servidor de locks em ambiente balanceado](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360022537271-TEC-APPSERVER-Como-configurar-um-servidor-de-locks-em-ambiente-balanceado) <br>
 
