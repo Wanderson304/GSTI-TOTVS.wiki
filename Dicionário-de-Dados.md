@@ -5,6 +5,7 @@
 
 [Quer saber como funciona o relacionamento das tabelas do Protheus? Sabia que ele não usa pelo Banco?](https://www.youtube.com/watch?v=boIVe6X9uqM) - OK <br>
 [Desvendando a Estrutura do Dicionário de Dados Protheus](https://www.youtube.com/watch?v=RhmvK020LJQ) [[BASE]] - OK <br>
+[Quais são as Tabelas do Protheus?](https://academiaproerp.com/quais-sao-as-tabelas-do-protheus/) - [[BASE]] - OK <br>
 
 [Tabelas do Dicionário de Dados (SX2, SX9, SXA, SX3, etc)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/Pb4KLzRNeX?access_source=hub_home_product_card) <br>
 [Dicionário de Dados parte I](https://unit.edusense.app/#/player/1180?lesson_id=4332) - OK <br> 
@@ -16,7 +17,6 @@
 [Arquivo SXA, pastas cadastrais](https://www.youtube.com/watch?v=Sp071P0DtRQ&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=14) - OK <br>
 [Arquivo SXB, consulta padrão no Protheus](https://www.youtube.com/watch?v=NNdAATD2BBo&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=15) - OK <br>
 [Tabela SX6, como criar e usar parâmetros do Protheus](https://www.youtube.com/watch?v=fTaeX4gGlZA&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=17) - [[BASE]] - OK <br>
-[Quais são as Tabelas do Protheus?](https://academiaproerp.com/quais-sao-as-tabelas-do-protheus/) - [[BASE]] - OK <br>
 
 **Tabelas Internas do Protheus**
 
