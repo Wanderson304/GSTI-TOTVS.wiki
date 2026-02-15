@@ -1,6 +1,7 @@
 **LogServer**
 
 Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-Monitoramento) <br>
+Associado a [Auditoria](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.6--Auditoria) <br>
 
 [Doc LogServer](https://tdn.totvs.com/display/tec/Log+Management) <br>
 
