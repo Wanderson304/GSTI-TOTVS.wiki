@@ -8,6 +8,7 @@ Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-
 [LogClient](https://tdn.totvs.com/pages/viewpage.action?pageId=203756751) <br>
 [LockServer](https://tdn.totvs.com/pages/viewpage.action?pageId=6064850) <br>
 [Logs no Protheus - Terminal da informação](https://terminaldeinformacao.com/2023/10/04/curso-logs-no-protheus/) - [[TOP]] 
+[Consultando esses antigos logs através da CFGX025](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/a4RJL2GL4n?access_source=hub_home_product_card) - [[BASE]] <br>
 
 **Outros** <br>
 
