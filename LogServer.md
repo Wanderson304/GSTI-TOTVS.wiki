@@ -13,6 +13,9 @@ Associado a [Auditoria](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.6--Aud
 
 **Outros** <br>
 
+[Ativando Audit Trail](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/ROxp6dEBOD?access_source=hub_home_product_card) - [[Base]] <br>
+[Audit Trail - Consultando os Logs via Query (tabelas com o fim TTAT_LOG)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/a4RJLKLK4n?access_source=hub_home_product_card) <br>
+
 [Verificando quais rotinas os usuários estão usando através do Arquivo de Log no Configurador](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/oODvj5D6eP?access_source=hub_home_product_card) <br>
 [Ativando e Consultando Log de Alteração de Tabelas, Parâmetros e Usuários](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/V7yJEnVmOJ?access_source=hub_home_product_card) <br>
 [Consultando esses antigos logs através da CFGX025](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/a4RJL2GL4n?access_source=hub_home_product_card) - [[BASE]] <br>
