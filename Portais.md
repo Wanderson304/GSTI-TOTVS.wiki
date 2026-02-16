@@ -55,3 +55,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 **POrtal do Cliente**
 
 [Novo Portal do Cliente](https://www.youtube.com/watch?v=gpWliAK9fpA) <br>
+
+*Portal Gestão de Vendas**
+
+[Doc de referência](https://tdn.totvs.com/pages/releaseview.action?pageId=579468339#PortalGest%C3%A3odeVendas:GuiadeRefer%C3%AAncia-RELACIONADOS) <br>
