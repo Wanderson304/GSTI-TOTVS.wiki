@@ -58,4 +58,5 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 
 *Portal Gestão de Vendas**
 
+[Doc](Configuração TOTVS MINGLE para solicitação do ALIAS para acesso ao Portal Gestão de Vendas (PGV)) <br>
 [Doc de referência](https://tdn.totvs.com/pages/releaseview.action?pageId=579468339#PortalGest%C3%A3odeVendas:GuiadeRefer%C3%AAncia-RELACIONADOS) <br>
