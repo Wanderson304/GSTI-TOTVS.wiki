@@ -51,3 +51,7 @@ Associado a [Módulos/Modulo RH](https://github.com/Wanderson304/GSTI-TOTVS/wiki
 **Erros**
 
 [Erro no Schedule: SX6 not open for GetMV](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4433646785303-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-ADVPL-Erro-no-Schedule-SX6-not-open-for-GetMV) <br>
+
+**POrtal do Cliente**
+
+[Novo Portal do Cliente](https://www.youtube.com/watch?v=gpWliAK9fpA) <br>
