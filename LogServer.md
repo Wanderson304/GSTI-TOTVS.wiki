@@ -9,7 +9,7 @@ Associado a [Auditoria](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.6--Aud
 [LogClient](https://tdn.totvs.com/pages/viewpage.action?pageId=203756751) <br>
 [LockServer](https://tdn.totvs.com/pages/viewpage.action?pageId=6064850) <br>
 [Logs no Protheus - Terminal da informação](https://terminaldeinformacao.com/2023/10/04/curso-logs-no-protheus/) - [[TOP]] <br>
-
+[Gravação de Logs Customizados](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/Z72zrd167N?source=CLASS_MODULES_LIST) <br>
 
 **Outros** <br>
 
