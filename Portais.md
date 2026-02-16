@@ -6,7 +6,7 @@ Associado a [Servidor Web - HTTP](https://github.com/Wanderson304/GSTI-TOTVS/wik
 [Doc Configurar Portais e Webservices](https://tdn-homolog.totvs.com/display/framework/Configurar+Portais+e+Webservices) <br>
 [Doc Linha Protheus - PORTAL GCH - Como Atualizar os arquivos do Portal](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044250613-RH-Linha-Protheus-PORTAL-GCH-Como-Atualizar-os-arquivos-do-Portal) <br>
 
-[Curso Antigo – Portais do Protheus](https://terminaldeinformacao.com/2023/03/11/curso-portais-do-protheus/) <br>
+[Curso Antigo – Portais do Protheus](https://terminaldeinformacao.com/2023/03/11/curso-portais-do-protheus/) - [[BASE]] <br>
 [Criação de Portal do Vendedor via SRVWIZARD](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/M7GzDK6aew) <br>
 
 **Meu RH**
