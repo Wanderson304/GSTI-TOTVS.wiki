@@ -5,6 +5,8 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-Monitoramento) <br>
 Assocoado a [LogServer](https://github.com/Wanderson304/GSTI-TOTVS/wiki/LogServer) <br>
 
+[Doc LogProfiler - Como executar](https://tdn.totvs.com/display/framework/LogProfiler+-+Como+executar) - [[BASE]] <br>
+
 [Como abrir a Central de Diagnóstico](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024518391-Cross-Segmentos-Linha-Protheus-Como-gerar-arquivo-com-a-data-de-todos-os-fontes-do-RPO) <br>
 [Base de Conhecimento I](https://help.totvs.com/?productLine=PROTHEUS&idSegment=5&version=12_1_221&module=Configurador&codModule=SIGACFG&country=BRA&lang=pt&serie=T) <br>
 [Base de Conhecimento II](https://totvscst.zendesk.com/hc/pt-br/categories/115002257328-Documenta%C3%A7%C3%B5es) <br>
