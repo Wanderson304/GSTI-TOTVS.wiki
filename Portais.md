@@ -3,6 +3,8 @@
 Associado a [Servidor Web - HTTP](https://github.com/Wanderson304/GSTI-TOTVS/wiki/Servidor-Web-%E2%80%90-HTTP) <br>
 
 [Doc Linha Protheus - Configuração de Portais e WebServices](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026453811-Framework-Linha-Protheus-Configura%C3%A7%C3%A3o-de-Portais-e-WebServices) <br>
+[Doc Linha Protheus - Configuração de Portais e WebServices - 2](https://tdn.totvs.com/display/public/framework/Configurar+Portais+e+Webservices) <br>
+
 [Doc Configurar Portais e Webservices](https://tdn-homolog.totvs.com/display/framework/Configurar+Portais+e+Webservices) <br>
 [Doc Linha Protheus - PORTAL GCH - Como Atualizar os arquivos do Portal](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360044250613-RH-Linha-Protheus-PORTAL-GCH-Como-Atualizar-os-arquivos-do-Portal) <br>
 
