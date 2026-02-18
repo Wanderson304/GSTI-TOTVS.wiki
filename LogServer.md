@@ -2,8 +2,10 @@
 
 Associado a [Monitoramento](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.4-Monitoramento) <br>
 Associado a [Auditoria](https://github.com/Wanderson304/GSTI-TOTVS/wiki/9.6--Auditoria) <br>
+Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Performance) <br>
 
 [Doc LogServer](https://tdn.totvs.com/display/tec/Log+Management) <br>
+[Doc LogProfiler - Como executar](https://tdn.totvs.com/display/framework/LogProfiler+-+Como+executar) - [[BASE]] <br>
 
 [Como configurar um servidor de logs](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360021047812-TEC-APPSERVER-Como-configurar-um-servidor-de-logs) <br>
 [LogClient](https://tdn.totvs.com/pages/viewpage.action?pageId=203756751) <br>
