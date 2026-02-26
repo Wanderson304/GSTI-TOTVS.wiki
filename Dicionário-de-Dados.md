@@ -46,3 +46,4 @@
 [A importância do atributo X2_UNICO](https://www.youtube.com/watch?v=UbyIAY7mw6s&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=11) <br>
 [Como inserir chave única numa tabela customizada do Protheus que já possui dados](https://www.youtube.com/watch?v=s6rMT2TckiI&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=11) <br>
 [Configurador Protheus: Compartilhamento de tabelas](https://www.youtube.com/watch?v=vsKTbRoxNuc&list=PLH-kxDidTnSEYKwehYk0oeGnHObVM8OMA&index=6) - [[BASE]] <br>
+[Cirar tabela érsonalizada com numeração automática de campos](https://www.youtube.com/watch?v=5D9RDZyS5wA&list=PLEmgtFlL9D1MMbepI6fBP7oOYllvogJVt&index=43) - [[BASE]] <br>
