@@ -19,6 +19,7 @@
 
 **Outros**
 
+[como fazer backup de uma tabela](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/E4zKlwGwel?access_source=hub_home_product_card) <br>
 [COMO ABRIR E FECHAR UMA TABELA NO APSDU](https://www.youtube.com/watch?v=fvZLykbrofo) - [[TOP]] <br>
 [Como copiar e exportar dados via APSDU](https://www.youtube.com/watch?v=AgRT1uUvWV4) <br>
 [Como copiar dados via APSDU](https://www.youtube.com/watch?v=AgRT1uUvWV4&list=PLs_U_6Y_fR8GLbzQgDyrkXWMjcPc7H5aV&index=46) <br>
