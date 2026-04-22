@@ -13,6 +13,7 @@ Associado a [Performance](https://github.com/Wanderson304/GSTI-TOTVS/wiki/8.0-Pe
 [LockServer](https://tdn.totvs.com/pages/viewpage.action?pageId=6064850) <br>
 [Logs no Protheus - Terminal da informação](https://terminaldeinformacao.com/2023/10/04/curso-logs-no-protheus/) - [[TOP]] <br>
 [Gravação de Logs Customizados](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/Z72zrd167N?source=CLASS_MODULES_LIST) <br>
+[Como ativar o IXBLog e para que ele serve](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/meLE1kxA7n?access_source=hub_home_product_card) - Verificar se funções customizadas estão causando problemas e lentidão<br>
 
 **Outros** <br>
 
